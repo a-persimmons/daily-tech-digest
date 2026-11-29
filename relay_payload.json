@@ -1,10 +1,10 @@
 {
-  "date": "2026-11-28",
-  "date_label": "2026-11-28 · 星期六",
-  "url": "http://blog.codingforjoy.com/daily-tech-digest/%E4%BB%8A%E6%97%A5%E6%8A%80%E6%9C%AF%E7%83%AD%E7%82%B9%E9%80%9F%E8%A7%88_2026-11-28.html",
+  "date": "2026-11-29",
+  "date_label": "2026-11-29 · 星期日",
+  "url": "http://blog.codingforjoy.com/daily-tech-digest/%E4%BB%8A%E6%97%A5%E6%8A%80%E6%9C%AF%E7%83%AD%E7%82%B9%E9%80%9F%E8%A7%88_2026-11-29.html",
   "summary": [
-    "机会卡1｜独立站站长：热门购物站被植入 WebRTC 盗刷脚本（HN 511▲/266💬）+ 安全技能包 Claude-BugHunter 八连榜——做第三方脚本「每日 diff + 盗刷模式比对」CLI，几天能出 Show HN。",
-    "机会卡2｜AI 助手普通用户：租客被 AI 错误建议害到被驱逐（HN 163▲/120💬）——做「AI 建议附官方条款出处 + 时间戳」的单页存证工具，先覆盖延迟交租场景。",
-    "机会卡3｜全量用户：Passkey blues 抱怨绑死单设备换机即失联（HN 72▲/72💬）——做 passkey 清单 + 恢复演练清单 CLI，发帖评论区验证共鸣。"
+    "机会卡1｜数字内容买家：Audible 取消已购有声书下载（1316▲/485💬 全窗第一）+ Gmail Send as 停服——做 Audible/Kindle「已购数字资产可携带性体检」CLI，导出可下载/仅在线清单+备份指引，发 Show HN。",
+    "机会卡2｜本地跑模型开发者：Hugging Face 恶意 GGUF 模型坑 2400 人（305▲/93💬）——写下载前 GGUF 结构异常+恶意特征扫描器，附受害者帖发 Show HN 收样本。",
+    "机会卡3｜依赖模型 API 的开发者：「静默降级模型能力=蓄意破坏」（812▲/329💬）——写固定探针脚本每周测 2–3 个模型 API 画能力曲线，发 Show HN 收订阅邮箱。"
   ]
 }
