@@ -1,0 +1,114 @@
+[
+ {
+  "name": "elementalsouls/Claude-BugHunter",
+  "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+  "lang": "Python",
+  "today": 1221,
+  "total": 29056
+ },
+ {
+  "name": "obra/superpowers",
+  "desc": "An agentic skills framework & software development methodology that works.",
+  "lang": "Shell",
+  "today": 826,
+  "total": 330143
+ },
+ {
+  "name": "HKUDS/CLI-Anything",
+  "desc": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+  "lang": "Python",
+  "today": 622,
+  "total": 68419
+ },
+ {
+  "name": "jingyaogong/minimind",
+  "desc": "两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+  "lang": "Python",
+  "today": 353,
+  "total": 73235
+ },
+ {
+  "name": "cursor/plugins",
+  "desc": "Cursor plugin specification and official plugins",
+  "lang": "TypeScript",
+  "today": 175,
+  "total": 20460
+ },
+ {
+  "name": "firecrawl/firecrawl",
+  "desc": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+  "lang": "TypeScript",
+  "today": 655,
+  "total": 213208
+ },
+ {
+  "name": "nginx/nginx",
+  "desc": "The official NGINX Open Source repository.",
+  "lang": "C",
+  "today": 94,
+  "total": 33915
+ },
+ {
+  "name": "openvinotoolkit/openvino",
+  "desc": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+  "lang": "C++",
+  "today": 101,
+  "total": 13212
+ },
+ {
+  "name": "cathrynlavery/diagram-design",
+  "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+  "lang": "HTML",
+  "today": 530,
+  "total": 75713
+ },
+ {
+  "name": "mvanhorn/last30days-skill",
+  "desc": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+  "lang": "Python",
+  "today": 552,
+  "total": 77730
+ },
+ {
+  "name": "google-labs-code/stitch-skills",
+  "desc": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+  "lang": "TypeScript",
+  "today": 332,
+  "total": 14515
+ },
+ {
+  "name": "mjmirza/app-store-compliance",
+  "desc": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+  "lang": "Shell",
+  "today": 715,
+  "total": 9345
+ },
+ {
+  "name": "Tracer-Cloud/opensre",
+  "desc": "The open-source agent for CI/CD reliability.",
+  "lang": "Python",
+  "today": 309,
+  "total": 16802
+ },
+ {
+  "name": "toeverything/AFFiNE",
+  "desc": "There can be more than Notion and Miro. AFFiNE is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+  "lang": "TypeScript",
+  "today": 458,
+  "total": 80513
+ },
+ {
+  "name": "XiaoYouChR/Ghost-Downloader-3",
+  "desc": "The only downloader you need. 下载器的集大成者。",
+  "lang": "Python",
+  "today": 614,
+  "total": 21424
+ },
+ {
+  "name": "zhouxiaoka/autoclip",
+  "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案。",
+  "lang": "Python",
+  "today": 557,
+  "total": 18948
+ }
+]

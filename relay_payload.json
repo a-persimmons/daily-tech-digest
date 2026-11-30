@@ -1,10 +1,10 @@
 {
-  "date": "2026-11-29",
-  "date_label": "2026-11-29 · 星期日",
-  "url": "http://blog.codingforjoy.com/daily-tech-digest/%E4%BB%8A%E6%97%A5%E6%8A%80%E6%9C%AF%E7%83%AD%E7%82%B9%E9%80%9F%E8%A7%88_2026-11-29.html",
+  "date": "2026-11-30",
+  "date_label": "2026-11-30 · 星期一",
+  "url": "http://blog.codingforjoy.com/daily-tech-digest/%E4%BB%8A%E6%97%A5%E6%8A%80%E6%9C%AF%E7%83%AD%E7%82%B9%E9%80%9F%E8%A7%88_2026-11-30.html",
   "summary": [
-    "机会卡1｜数字内容买家：Audible 取消已购有声书下载（1316▲/485💬 全窗第一）+ Gmail Send as 停服——做 Audible/Kindle「已购数字资产可携带性体检」CLI，导出可下载/仅在线清单+备份指引，发 Show HN。",
-    "机会卡2｜本地跑模型开发者：Hugging Face 恶意 GGUF 模型坑 2400 人（305▲/93💬）——写下载前 GGUF 结构异常+恶意特征扫描器，附受害者帖发 Show HN 收样本。",
-    "机会卡3｜依赖模型 API 的开发者：「静默降级模型能力=蓄意破坏」（812▲/329💬）——写固定探针脚本每周测 2–3 个模型 API 画能力曲线，发 Show HN 收订阅邮箱。"
+    "机会卡1｜Google 封号帖一天两上热榜（575▲/366💬 + 513▲/258💬），没人做按原因分类的申诉模板库；本周把两帖与公开案例归类成单页，发 Show HN 收邮箱与案例。",
+    "机会卡2｜Antigravity custom-agent 每 token 吃 4 倍配额（629▲/306💬），AI 编码账单隐性消耗没人盯；本周写脚本接一家服务用量 CSV、标出异常倍率，发 Show HN 收 waitlist。",
+    "机会卡3｜20 亿凭证暴露 + 家庭共享 2FA 上热榜（373▲/132💬），亲人应急被锁在门外；本周做清单生成器单页，输出可打印交接模板 + 恢复码托管指引，发 Show HN 收反馈。"
   ]
 }
