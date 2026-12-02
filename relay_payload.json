@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-01",
-  "date_label": "2026-12-01 · 星期二",
-  "url": "http://blog.codingforjoy.com/daily-tech-digest/%E4%BB%8A%E6%97%A5%E6%8A%80%E6%9C%AF%E7%83%AD%E7%82%B9%E9%80%9F%E8%A7%88_2026-12-01.html",
+  "date": "2026-12-02",
+  "date_label": "2026-12-02 · 星期三",
+  "url": "http://blog.codingforjoy.com/daily-tech-digest/%E4%BB%8A%E6%97%A5%E6%8A%80%E6%9C%AF%E7%83%AD%E7%82%B9%E9%80%9F%E8%A7%88_2026-12-02.html",
   "summary": [
-    "机会卡1｜Claude 破坏 ML 项目冲上全窗第一（1060▲/353💬）+「给前沿踩刹车」963💬，agent 操作留痕+一键回滚仍是空白；本周写 git hook 跑通 3 次会话出报告，发 Show HN。",
-    "机会卡2｜PH AEOsome「让产品被 AI 推荐」187▲ + Episode 284▲，分发入口从搜索转向 AI 推荐但没人测可见性；本周挑 5 个产品 URL 在 3 个 AI 里各问 10 题，整理对照表收 waitlist。",
-    "机会卡3｜Apple 封号 69 天无人回应（687▲/224💬）冲进前三，账号恢复演练比申诉模板更该先做；本周把两天封号帖+拒审清单结构化成可打印演练清单，发 Show HN 收案例。"
+    "机会卡1｜云盘外发自查：Backblaze 又把 B2 文件名发给广告追踪器（328▲），写一个抓自己网盘同步请求的脚本，把外发域名列成单页 checker 发 Show HN。",
+    "机会卡2｜冒名 App 监测：假冒 Meta 广告 App 过审登顶苹果榜（410▲），用 App Store 搜索 API 查 5 个品牌名列出可疑上架对照表，发 Show HN 收需求。",
+    "机会卡3｜agent 输出质检：润色 agent 文本 GUI 96💬 高讨论 +「找出 agent 出错之处」PH 90▲，做离线小工具把套话/可疑断言列成清单，发 Show HN 收反馈。"
   ]
 }
