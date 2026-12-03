@@ -1,73 +1,86 @@
 {
-  "date": "2026-11-30",
-  "note_hf": "注：2026-11-30 为周一，Hugging Face Daily Papers 当日批次尚未发布（官方 API 直连被重置，镜像 API date=2026-11-30 返回 0 篇，服务端最新批次停留在 11-27）。按规范不套用历史批次，本板块如实呈现空窗。",
+  "date": "2026-12-03",
+  "note_hf": "注：2026-12-03 当日批次已发布。官方 API 直连超时且本机 7890 代理未开，经 hf-mirror.com 镜像页面（dateString=2026-12-03）取得当日批次 44 篇，按 upvotes 降序取前 12（合计 369 票，Top Beers 50▲）。",
   "hero": [
     {
-      "url": "https://news.ycombinator.com/item?id=50687973",
-      "meta": "机会卡 1/3 · 人群：把 Google 账号当基础设施的独立开发者/创作者 · 信号：HN「因 Gemini 被封」575▲/366💬 +「被 Google 封号？」513▲/258💬 双帖同窗",
-      "title": "Google 封号帖一天两上热榜：账号说没就没，申诉模板没人做",
-      "zh": "人群：靠 Google 账号（Gmail/Drive/YouTube/Cloud）吃饭的独立开发者与创作者。痛点：HN 今日「Google 账号因使用 Gemini 被封？」（575▲/366💬）与「被 Google 封号了？」（513▲/258💬）两帖同窗、合计 600+ 评论，用官方 AI 功能都可能被封，申诉路径不透明。现有凑合：去支持论坛翻帖、在社交平台发帖求助。缺口：按封号原因分类的申诉模板 + 成功案例库 + 事前风险清单。最小验证动作：做一个单页，把两帖与公开案例按原因归类、整理申诉模板，发 Show HN 收邮箱与案例。"
+      "url": "https://news.ycombinator.com/item?id=50730738",
+      "meta": "机会卡 1/3 · 人群：自己管域名/服务器的独立开发者与小团队 · 信号：HN NSA 后量子迁移 2145▲/1060💬 全窗第一 + WireGuard v2 736▲ + 联合声明 284▲ + OpenSSH PQ 235▲",
+      "title": "NSA 喊话「立即迁移」后量子加密，但没人帮你扫自家服务",
+      "zh": "人群：自己维护网站/API/SSH 的独立开发者与小团队。痛点：NSA 建议立即迁移后量子密码学（2145▲/1060💬 全窗第一），同窗还有解读帖（841▲/234💬）、后量子 WireGuard v2（736▲/159💬）、联合声明（284▲/207💬）、OpenSSH PQ（235▲/28💬）——方向明确，但个人开发者不知道自己的域名/服务器现在协商的是什么算法。现有凑合：逐个翻文档、手动看 curl -v 输出。缺口：一条命令扫 TLS/SSH 握手的 PQC 就绪度并出迁移清单。最小验证动作：写 CLI 输入域名列表，采集握手算法生成报告页，发 Show HN 收反馈。"
     },
     {
-      "url": "https://news.ycombinator.com/item?id=50686688",
-      "meta": "机会卡 2/3 · 人群：按 token 付费的 AI 编码工具用户 · 信号：HN Antigravity custom-agent 4x 配额 629▲/306💬 + PH Munito AI 109▲",
-      "title": "同一个 agent 每 token 吃 4 倍配额：AI 编码账单的隐性消耗没人盯",
-      "zh": "人群：用 Antigravity/Claude Code/Cursor 等按量付费工具、自己掏腰包的独立开发者。痛点：HN 今日「Google Antigravity ACP 用 custom-agent 每 token 消耗 4 倍配额」（629▲/306💬）冲到第三——换一种调用方式账单就翻几倍，用户往往月底才发现。现有凑合：手动翻用量页、事后找客服。缺口：把「用量→成本」按 agent/调用方式拆开、异常消耗即时告警的轻量探针。最小验证动作：写一个脚本接一家服务的用量导出（CSV），标出异常 token 倍率并出一张对照页，发 Show HN 收 waitlist。"
+      "url": "https://news.ycombinator.com/item?id=50728302",
+      "meta": "机会卡 2/3 · 人群：靠文字建立信任的人（求职/销售/内容） · 信号：HN 「别信任这样说话的人」995▲/422💬 + 「对 AI 的异议」479▲/693💬",
+      "title": "读者开始按「AI 腔」划人：995▲ 帖子背后是一个检测工具的空位",
+      "zh": "人群：靠文字建立信任的求职者、销售与独立创作者。痛点：HN 今日「别信任这样说话的人」995▲/422💬——读者用措辞特征识别 AI 代笔并直接降低信任；「对 AI 的异议」479▲/693💬 同步发酵。现有凑合：靠语感手动重写、逐句硬改。缺口：本地检测并逐条给改写建议的工具。最小验证动作：单页应用粘贴文本→标出 AI 腔特征（惯用句式/夸饰/结构癖）→给改写建议，发 Show HN 收真实文本样本。"
     },
     {
-      "url": "https://news.ycombinator.com/item?id=50687538",
-      "meta": "机会卡 3/3 · 人群：替家人管数字账户的人 · 信号：HN 家庭共享 2FA 373▲/132💬 + 近 20 亿凭证暴露 236▲/118💬",
-      "title": "20 亿凭证泄露当天，家庭 2FA 交接上了热榜：亲人被锁在门外没人管",
-      "zh": "人群：家里数字账户由一人打理、需要给配偶/父母做应急交接的普通人。痛点：HN 今日「你家应该有一个共享的双因素认证码」（373▲/132💬）与「近 20 亿份凭证暴露在公开数据库」（236▲/118💬）同窗——凭证一泄露就换密码，但 2FA 恢复码没交接，家人真出事时被锁在门外。现有凑合：密码写纸条、密码管理器开了却没应急方案。缺口：家庭数字账户应急交接清单（账号清单 + 恢复码安全托管 + 定期演练）。最小验证动作：做一个清单生成器单页，输出可打印的交接模板 + 恢复码托管指引，发 Show HN 收集家庭场景反馈。"
+      "url": "https://www.producthunt.com/products/wellows-3",
+      "meta": "机会卡 3/3 · 人群：想让 AI 推荐自己产品/服务的独立商家与创作者 · 信号：PH 12-02 榜 Wellows 2.0 357▲ #1 + Landbase 255▲ #4",
+      "title": "「被 AI 引用」做成 357▲ 榜首生意，免费自查入口还空着",
+      "zh": "人群：希望被 ChatGPT/Google AI 推荐的独立商家与创作者。痛点：PH 12-02 榜首 Wellows 2.0（357▲）卖「被 AI 引用并保持」，订阅制；Landbase（255▲/第 4）为 agent 供商业数据——「AI 引用」已是付费赛道，但普通人不知道自己现在的引用状态。现有凑合：自己开 AI 问一圈，无记录无基线。缺口：免费输入网址→输出「AI 如何描述你、有没有被引用」的自查报告。最小验证动作：脚本对 3 个主流 AI 各跑同一组品牌问题，生成对照报告页，发 Show HN 收 waitlist。"
     }
   ],
   "insights": [
     {
-      "title": "账号与访问权的脆弱性，正从安全议题变成可售产品",
-      "src": "HN × GitHub × PH",
-      "text": "Google 封号双帖（575▲/366💬 + 513▲/258💬）、近 20 亿凭证暴露（236▲/118💬）、家庭共享 2FA（373▲/132💬）同窗共振；PH GrayPass（226▲「agent 敏感操作前验控制权」）、GitHub app-store-compliance（+715★）分别从运行时与上架前补「访问控制」。可验证假设：普通用户愿意为「账号风险自查 + 申诉模板」停留甚至付费。本周动作：机会卡 1 的封号申诉单页做出来，发 Show HN 并在两帖评论区收案例。"
+      "title": "后量子密码学从论文议题变成运维待办",
+      "src": "HN × GitHub",
+      "text": "NSA 建议立即迁移（2145▲/1060💬 全窗第一）、解读帖（841▲）、WireGuard v2（736▲）、联合声明（284▲）、OpenSSH PQ（235▲）五帖同窗共振；nginx 官方仓库上榜（+132★）把部署面拉回视线。可验证假设：独立开发者一周内会开始自查自家服务的 PQC 就绪度并愿意用工具。本周动作：机会卡 1 的握手扫描 CLI 跑通 10 个真实域名，发 Show HN。"
     },
     {
-      "title": "AI 工具的隐性成本开始被用户盯上",
-      "src": "HN × GitHub × PH",
-      "text": "Antigravity custom-agent 每 token 4 倍配额（629▲/306💬）高居第三；PH Munito AI（109▲「欧盟推理 API、默认私密」）、GLM-5.4（123▲「为编码设计的 loop transformer」）把推理成本与编码能力同时摆上台面；GitHub CLI-Anything（+622★）、last30days-skill（+552★）让 agent 调用链更长、计费更不透明。可验证假设：按量付费用户会为「异常消耗告警」留资。本周动作：机会卡 2 的用量对照脚本跑通一家服务，发 Show HN 收 waitlist。"
+      "title": "「AI 腔」正变成一种信任税",
+      "src": "HN × PH",
+      "text": "「别信任这样说话的人」995▲/422💬、「对 AI 的异议」479▲/693💬、「应公开秘密内部模型」705▲/453💬——对 AI 生成内容的警惕集中爆发；PH 榜首 Wellows（357▲）反着做：帮你在 AI 面前被正确引用。可信度两端（防 AI 腔 / 求 AI 引用）同时可卖。可验证假设：创作者愿为「检测并改掉 AI 腔」用免费工具。本周动作：机会卡 2 的检测页上线，收 50 条真实文本样本。"
     },
     {
-      "title": "密码学从研究新闻走向「采用」议题",
-      "src": "HN × GitHub × PH（HF 当日空窗）",
-      "text": "Anthropic 理论密码分析突破（411▲/361💬）、MIT 专场讨论（288▲/188💬）、后量子加密采用（240▲/110💬）三帖同窗；近 20 亿凭证暴露（236▲/118💬）与家庭共享 2FA（373▲/132💬）把「密码学」从研究拉进每个家庭；GitHub Claude-BugHunter（+1,221★ 十连榜）是同一安全需求的产品出口。可验证假设：普通家庭会用一份「凭证泄露后 + 亲人应急」的交接清单。本周动作：机会卡 3 的清单生成器做出来，发 Show HN 并在 2FA 帖下收反馈。"
+      "title": "算力叙事上太空，成本账落到个人",
+      "src": "HN × HF",
+      "text": "英伟达×SpaceX 数据中心上天（442▲/1216💬，全窗讨论最多）、「苦涩教训吃掉你的 AI 工厂」（367▲/278💬）、议员质询黄仁勋「故意视而不见」（143▲/119💬）；HF 当日 Top12 全是吃算力的视频/世界模型/RL 线（Beers 50▲、DiffusionPOND 41▲）。可验证假设：中小团队对「模型/token→成本」换算工具有需求。本周动作：做一页推理成本对照计算器（输入模型与量→月成本），收 waitlist。"
     }
   ],
   "gh_tr": {
-    "elementalsouls/Claude-BugHunter": "Claude Code 漏洞挖掘与外部红队技能包：85 项技能、16 个斜杠命令、681 个公开报告模式，覆盖 24 类核心漏洞",
+    "elementalsouls/Claude-BugHunter": "Claude Code 漏洞挖掘与外部红队技能包：85 项技能、16 个斜杠命令、681 个公开报告模式，覆盖 24 类核心漏洞 + 企业身份与基础设施攻击矩阵",
     "obra/superpowers": "一套真正能跑起来的 agent 技能框架与软件开发方法论",
+    "firecrawl/firecrawl": "让 agent 更聪明的知识基建：连接 agent 与网络及 Alexandria 数据库",
+    "cathrynlavery/diagram-design": "面向 Claude Code/Codex/Copilot/Cursor 等的社论级图表设计：54 种图型、自包含 HTML+SVG、不用 Mermaid",
+    "zhouxiaoka/autoclip": "开源 OpusClip 替代品：本地优先 AI 剪辑 + MCP 服务，零订阅，一个链接一键出片",
+    "XiaoYouChR/Ghost-Downloader-3": "你唯一需要的下载器，下载器的集大成者",
+    "mvanhorn/last30days-skill": "头号 agentic 社交搜索引擎：跨 Reddit/X/YouTube/TikTok/HN/Polymarket 等 15+ 信源调研任意话题",
     "HKUDS/CLI-Anything": "CLI-Anything：让所有软件变成 agent 原生",
     "jingyaogong/minimind": "两小时从 0 训出你的 64M 大模型",
-    "cursor/plugins": "Cursor 插件规范与官方插件",
-    "firecrawl/firecrawl": "让 agent 更聪明的知识基建：一个 API 搜索、抓取、接入 550+ 数据源",
-    "nginx/nginx": "NGINX 官方开源仓库",
-    "openvinotoolkit/openvino": "OpenVINO：优化与部署 AI 推理的开源工具包",
-    "cathrynlavery/diagram-design": "面向 Claude Code/Codex/Cursor 的社论级图表设计：52 种图型、自包含 HTML+SVG、不用 Mermaid",
-    "mvanhorn/last30days-skill": "跨 Reddit/X/YouTube/HN/Polymarket/全网调研任意话题并合成有据摘要的 agent 技能",
-    "google-labs-code/stitch-skills": "配合 Stitch MCP 服务器的 Agent Skills 库，兼容 Antigravity/Gemini CLI/Claude Code/Cursor",
-    "mjmirza/app-store-compliance": "避开 App Store 与 Google Play 拒审：128 种拒审模式、隐私清单与数据安全检查、117 个合规截止日",
-    "Tracer-Cloud/opensre": "面向 CI/CD 可靠性的开源 agent",
     "toeverything/AFFiNE": "不止于 Notion 和 Miro：隐私优先、开源可定制的下一代知识库",
-    "XiaoYouChR/Ghost-Downloader-3": "你唯一需要的下载器，下载器的集大成者",
-    "zhouxiaoka/autoclip": "开源 OpusClip 替代品：本地优先 AI 剪辑 + MCP 服务，零订阅，一键出片"
+    "google-labs-code/stitch-skills": "配合 Stitch MCP 服务器的 Agent Skills 库，兼容 Antigravity/Gemini CLI/Claude Code/Cursor",
+    "mjmirza/app-store-compliance": "避开 App Store 与 Google Play 拒审：128 种拒审模式与修复、隐私清单检查、117 个合规截止日 + AI 编码 agent 技能",
+    "Tracer-Cloud/opensre": "面向 CI/CD 可靠性的开源 agent",
+    "cursor/plugins": "Cursor 插件规范与官方插件",
+    "openvinotoolkit/openvino": "OpenVINO：优化与部署 AI 推理的开源工具包",
+    "nginx/nginx": "NGINX 官方开源仓库"
   },
-  "gh_summary": "<p>Claude-BugHunter 以 <span class=\"hl\">+1,221★ 连续第十日登顶</span>（总 29,056★），安全技能包需求仍未见顶；superpowers（+826★）、CLI-Anything（+622★）延续「agent 技能生态」主线。</p><p>数据基建走高：firecrawl（+655★）、last30days-skill（+552★）、stitch-skills（+332★）；个人工具线 app-store-compliance（+715★）、Ghost-Downloader-3（+614★）、autoclip（+557★）验证「单点刚需、清单化」路线。</p><p><b>可切入口：</b>PH Skillland（217▲「装前给技能打分」）与 GitHub 拒审清单的「清单+脚本」形态，都可直接借来做账号申诉模板库，见机会卡 1。</p>",
+  "gh_summary": "<p>Claude-BugHunter 以 <span class=\"hl\">+1,595★ 连续第 13 日登顶</span>（总 33,579★），安全技能包未见顶；superpowers（+973★，总 331,715★）、firecrawl（+839★，接入 Alexandria）延续 agent 基建主线。</p><p>个人工具线坚挺：diagram-design（+809★，54 种图型）、autoclip（+790★）、Ghost-Downloader-3（+771★）；合规线 app-store-compliance（+396★）与运维 agent opensre（+302★）走高；nginx 官方仓库上榜（+132★）与今日 NSA 后量子热点呼应。</p><p><b>可切入口：</b>nginx 上榜 + PQC 五帖同窗——TLS/SSH 握手扫描 CLI 正好覆盖这批运维场景，见机会卡 1。</p>",
   "ph_tr": {
-    "Voice Cursor": "对着电脑说话，它来处理其余一切",
-    "Nashra": "把你的专长产品化的中枢",
-    "Skillland": "安装前先给 agent 技能打分",
-    "Earth Now": "真实的地球实时画面，做你的 Mac 壁纸",
-    "IconJar 3": "你所有图标收进 Mac 上一个可搜索的库",
-    "GLM-5.4": "Z.ai 首个 loop transformer，为编码而生",
-    "Munito AI": "面向开放模型的欧盟推理 API，默认私密",
-    "Aide": "极简 Mac 活动监视器"
+    "Wellows 2.0": "让品牌被 ChatGPT 与 Google AI 引用，并持续保持被引用",
+    "readywhen": "装在手机里的私人助理",
+    "Thrivea": "初创免费招聘，之后每天都用得起 HR",
+    "Landbase": "为 AI agent 打造的商业数据，不止网页搜索",
+    "Amazon Ergo": "亚马逊开放权重编码 AI，400+ token/秒",
+    "GWork": "把 AI 安全地送到员工已经工作的地方",
+    "Next Gen Zaps by Zapier": "agent 搭工作流，Zapier 保运转",
+    "Kanbanq": "给游戏团队的任务板，机器人当队友"
   },
-  "ph_summary": "<p><span class=\"hl\">11-29 榜：Voice Cursor 以 328▲ 登顶</span>，卖点「说句话，电脑自己干活」；Nashra（226▲）主打「把专长产品化」——语音交互 + 个人知识变现是当日主线。</p><p>Skillland（217▲「装前给 agent 技能打分」）与 Munito AI（109▲「欧盟推理 API、默认私密」）把「验证 / 隐私」做成独立卖点；GLM-5.4（123▲「为编码设计的 loop transformer」）显示编码模型仍是新品必争地。</p><p><b>可切入口：</b>GrayPass 类「操作前验控制权」产品与 HN 封号帖同构——访问控制正从安全议题变成可卖的产品，见机会卡 1。</p>",
-  "hf_tr": {},
-  "papers_summary": "<p><span class=\"hl\">2026-11-30 当日批次尚未发布</span>（周一，官方 API 直连被重置、镜像 API date=2026-11-30 返回 0 篇，服务端最新批次停留在 11-27），按规范不套用历史批次，本板块如实呈现空窗。</p><p>结合同窗 HN 信号看，密码学三线共振：Anthropic 理论密码分析突破（411▲/361💬）、MIT 专场讨论（288▲/188💬）、后量子加密采用（240▲/110💬）；「众包 AI agent 解 P=NP」（94▲/87💬）把数学问题变成协作工程。</p><p><b>可切入口：</b>等下一篇批次发布后，优先看密码学与可验证计算；复现/失败案例本身即工具机会，度量思路见机会卡 2。</p>"
+  "ph_summary": "<p><span class=\"hl\">12-02 PT 榜（已定榜）：Wellows 2.0 以 357▲ 登顶</span>，卖点「被 ChatGPT 与 Google AI 引用并保持」——AI 引用优化（GEO）连续多日占据头部。</p><p>Thrivea（266▲/第 3）「初创免费招聘 + 日常 AI HR」、Landbase（255▲/第 4）「为 agent 供商业数据」延续 agent 数据与工作流主线；Amazon Ergo（142▲/第 5）把开放权重编码模型带上榜。</p><p><b>可切入口：</b>Wellows 是订阅 SaaS，免费自查（输入网址→AI 引用现状报告）仍是空位，见机会卡 3。</p>",
+  "hf_tr": {
+    "2612.03216": "Beers：在预训练视觉语言模型中解锁像素空间生成",
+    "2612.01413": "3AGameFactory-GameBench：评测 LLM 真实游戏开发能力的基准",
+    "2612.04349": "从正确视角看运动：用问题对齐相对轨迹改进多模态模型的 4D 理解",
+    "2612.03900": "DiffusionPOND：少步扩散模型的可扩展在线强化学习",
+    "2612.04169": "DriveBlox：从代码定义的方块世界生成驾驶视频，带实例级记忆",
+    "2612.02557": "Neso：用强化学习高效解锁 LLM 的机器人操作能力",
+    "2612.04359": "WAMderer：空间接地的世界-动作模型，实现连贯穿行",
+    "2611.36706": "MemRSI：经递归策略框架进化学习自我改进的记忆 agent",
+    "2612.04362": "EmbodiVerse：面向开放世界具身的通用物理智能基准",
+    "2612.04177": "JeVLM：让 VLM 轻松拥有「系统 1.5」",
+    "2612.04354": "Rover：保留交互性的视频重拍",
+    "2612.02632": "fwDiT：用跨步特征前传增强扩散 Transformer"
+  },
+  "papers_summary": "<p><span class=\"hl\">2026-12-03 当日批次已发布：44 篇取 12（合计 369 票，Top Beers 50▲）</span>，主线是视频与世界模型：DriveBlox（37▲）、WAMderer（33▲）、Rover（10▲）。</p><p>训练提效线：DiffusionPOND（41▲）少步扩散在线 RL、fwDiT（10▲）跨步特征前传；具身与 agent：Neso（37▲）机器人操作 RL、EmbodiVerse（15▲）物理智能基准、MemRSI（25▲）自改进记忆 agent。</p><p><b>可切入口：</b>视频/世界模型权重普遍开源，单人可完成的验证动作是复现博客 + 交互 demo。</p>"
 }

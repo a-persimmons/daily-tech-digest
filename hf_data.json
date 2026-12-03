@@ -1,1 +1,74 @@
-[]
+[
+ {
+  "id": "2612.03216",
+  "title": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
+  "upvotes": 50,
+  "publishedAt": "2026-12-02"
+ },
+ {
+  "id": "2612.01413",
+  "title": "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities",
+  "upvotes": 49,
+  "publishedAt": "2026-12-01"
+ },
+ {
+  "id": "2612.04349",
+  "title": "Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding",
+  "upvotes": 47,
+  "publishedAt": "2026-12-02"
+ },
+ {
+  "id": "2612.03900",
+  "title": "DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models",
+  "upvotes": 41,
+  "publishedAt": "2026-12-02"
+ },
+ {
+  "id": "2612.04169",
+  "title": "DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory",
+  "upvotes": 37,
+  "publishedAt": "2026-12-02"
+ },
+ {
+  "id": "2612.02557",
+  "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
+  "upvotes": 37,
+  "publishedAt": "2026-12-01"
+ },
+ {
+  "id": "2612.04359",
+  "title": "WAMderer: Spatially Grounded World-Action Model for Coherent Traversals",
+  "upvotes": 33,
+  "publishedAt": "2026-12-02"
+ },
+ {
+  "id": "2611.36706",
+  "title": "MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution",
+  "upvotes": 25,
+  "publishedAt": "2026-11-26"
+ },
+ {
+  "id": "2612.04362",
+  "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+  "upvotes": 15,
+  "publishedAt": "2026-12-02"
+ },
+ {
+  "id": "2612.04177",
+  "title": "JeVLM: System 1.5 Made Easy for VLMs",
+  "upvotes": 15,
+  "publishedAt": "2026-12-02"
+ },
+ {
+  "id": "2612.04354",
+  "title": "Rover: Interaction-Preserving Video Reshooting",
+  "upvotes": 10,
+  "publishedAt": "2026-12-02"
+ },
+ {
+  "id": "2612.02632",
+  "title": "fwDiT: Boosting Diffusion Transformers with Cross-Step Feature Forwarding",
+  "upvotes": 10,
+  "publishedAt": "2026-12-01"
+ }
+]

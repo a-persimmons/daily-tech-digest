@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-02",
-  "date_label": "2026-12-02 · 星期三",
-  "url": "http://blog.codingforjoy.com/daily-tech-digest/%E4%BB%8A%E6%97%A5%E6%8A%80%E6%9C%AF%E7%83%AD%E7%82%B9%E9%80%9F%E8%A7%88_2026-12-02.html",
+  "date": "2026-12-03",
+  "date_label": "2026-12-03 · 星期四",
+  "url": "http://blog.codingforjoy.com/daily-tech-digest/%E4%BB%8A%E6%97%A5%E6%8A%80%E6%9C%AF%E7%83%AD%E7%82%B9%E9%80%9F%E8%A7%88_2026-12-03.html",
   "summary": [
-    "机会卡1｜云盘外发自查：Backblaze 又把 B2 文件名发给广告追踪器（328▲），写一个抓自己网盘同步请求的脚本，把外发域名列成单页 checker 发 Show HN。",
-    "机会卡2｜冒名 App 监测：假冒 Meta 广告 App 过审登顶苹果榜（410▲），用 App Store 搜索 API 查 5 个品牌名列出可疑上架对照表，发 Show HN 收需求。",
-    "机会卡3｜agent 输出质检：润色 agent 文本 GUI 96💬 高讨论 +「找出 agent 出错之处」PH 90▲，做离线小工具把套话/可疑断言列成清单，发 Show HN 收反馈。"
+    "NSA 喊话立即迁移后量子加密（HN 2145▲/1060💬 全窗第一）→ 机会：写一条命令扫描域名 TLS/SSH 握手 PQC 就绪度的 CLI，发 Show HN。",
+    "「别信任这样说话的人」995▲：读者开始按 AI 腔划人 → 机会：做粘贴即检测+逐句改写建议的单页工具。",
+    "PH 榜首 Wellows 357▲ 卖「被 AI 引用」订阅 → 机会：做免费自查——3 个主流 AI 同问一圈，出品牌引用对照报告页。"
   ]
 }

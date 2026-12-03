@@ -1,104 +1,105 @@
 [
  {
-  "name": "Voice Cursor",
-  "tagline": "Speak to your computer. It handles the rest",
-  "upvotes": 328,
-  "comments": 68,
+  "name": "Wellows 2.0",
+  "tagline": "Get cited in ChatGPT and Google AI, and stay cited",
+  "upvotes": 357,
+  "comments": 60,
   "topics": [
-   "Productivity",
-   "Writing",
-   "AI"
+   "Marketing",
+   "SEO",
+   "Artificial Intelligence"
   ],
-  "url": "https://www.producthunt.com/products/voice-cursor",
+  "url": "https://www.producthunt.com/products/wellows-3",
   "dailyRank": 1
  },
  {
-  "name": "Nashra",
-  "tagline": "A Hub to productize your expertise",
-  "upvotes": 226,
-  "comments": 29,
+  "name": "readywhen",
+  "tagline": "Your personal assistant on your phone",
+  "upvotes": 269,
+  "comments": 28,
   "topics": [
-   "Newsletters",
-   "Website Builder",
-   "Consulting"
+   "iOS",
+   "Productivity",
+   "Apple"
   ],
-  "url": "https://www.producthunt.com/products/nashra-turn-followers-into-clients",
+  "url": "https://www.producthunt.com/products/readywhen",
   "dailyRank": 2
  },
  {
-  "name": "Skillland",
-  "tagline": "Agent skills, scored before you install them",
-  "upvotes": 217,
-  "comments": 28,
+  "name": "Thrivea",
+  "tagline": "Free hiring for startups, HR for every day after",
+  "upvotes": 266,
+  "comments": 60,
   "topics": [
-   "Open Source",
-   "Developer Tools",
-   "AI"
+   "Hiring",
+   "Artificial Intelligence",
+   "MCP"
   ],
-  "url": "https://www.producthunt.com/products/skillland",
+  "url": "https://www.producthunt.com/products/thrivea",
   "dailyRank": 3
  },
  {
-  "name": "Earth Now",
-  "tagline": "The real Earth, right now, as your Mac's wallpaper",
-  "upvotes": 168,
-  "comments": 9,
+  "name": "Landbase",
+  "tagline": "Go beyond web search with business data built for AI agents.",
+  "upvotes": 255,
+  "comments": 48,
   "topics": [
-   "Mac",
-   "Open Source",
-   "GitHub"
+   "Sales",
+   "Developer Tools",
+   "Artificial Intelligence"
   ],
-  "url": "https://www.producthunt.com/products/earth-now",
+  "url": "https://www.producthunt.com/products/landbase",
   "dailyRank": 4
  },
  {
-  "name": "IconJar 3",
-  "tagline": "Every icon you own, in one searchable library on your Mac",
-  "upvotes": 138,
-  "comments": 15,
+  "name": "Amazon Ergo",
+  "tagline": "Amazon's open-weight coding AI at 400+ tokens/sec",
+  "upvotes": 142,
+  "comments": 2,
   "topics": [
-   "Mac",
-   "Design Tools",
-   "Productivity"
+   "Open Source",
+   "Developer Tools",
+   "Artificial Intelligence"
   ],
-  "url": "https://www.producthunt.com/products/iconjar",
+  "url": "https://www.producthunt.com/products/amazon-ergo",
   "dailyRank": 5
  },
  {
-  "name": "GLM-5.4",
-  "tagline": "Z.ai's first loop transformer, built for coding",
-  "upvotes": 123,
-  "comments": 3,
+  "name": "GWork",
+  "tagline": "A safe way to bring AI to employees where they already work",
+  "upvotes": 119,
+  "comments": 21,
   "topics": [
+   "Productivity",
    "Artificial Intelligence"
   ],
-  "url": "https://www.producthunt.com/products/z-ai",
+  "url": "https://www.producthunt.com/products/gptbots-ai",
   "dailyRank": 6
  },
  {
-  "name": "Munito AI",
-  "tagline": "EU inference API for open models, private by default",
-  "upvotes": 109,
-  "comments": 17,
+  "name": "Next Gen Zaps by Zapier",
+  "tagline": "Your agent builds the workflow. Zapier keeps it running.",
+  "upvotes": 115,
+  "comments": 7,
   "topics": [
+   "Productivity",
    "Developer Tools",
-   "AI",
-   "GitHub"
+   "MCP"
   ],
-  "url": "https://www.producthunt.com/products/munito-ai",
+  "url": "https://www.producthunt.com/products/zapier",
   "dailyRank": 7
  },
  {
-  "name": "Aide",
-  "tagline": "Minimalist Activity Monitor for Mac",
-  "upvotes": 103,
-  "comments": 9,
+  "name": "Kanbanq",
+  "tagline": "The task board for game teams, with bots as teammates",
+  "upvotes": 104,
+  "comments": 19,
   "topics": [
-   "Mac",
    "Productivity",
-   "Menu Bar Apps"
+   "Games",
+   "MCP"
   ],
-  "url": "https://www.producthunt.com/products/aide-4",
+  "url": "https://www.producthunt.com/products/kanbanq",
   "dailyRank": 8
  }
 ]
