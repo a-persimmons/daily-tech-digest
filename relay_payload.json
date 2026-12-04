@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-03",
-  "date_label": "2026-12-03 · 星期四",
-  "url": "http://blog.codingforjoy.com/daily-tech-digest/%E4%BB%8A%E6%97%A5%E6%8A%80%E6%9C%AF%E7%83%AD%E7%82%B9%E9%80%9F%E8%A7%88_2026-12-03.html",
+  "date": "2026-12-04",
+  "date_label": "2026-12-04 · 星期五",
+  "url": "http://blog.codingforjoy.com/daily-tech-digest/%E4%BB%8A%E6%97%A5%E6%8A%80%E6%9C%AF%E7%83%AD%E7%82%B9%E9%80%9F%E8%A7%88_2026-12-04.html",
   "summary": [
-    "NSA 喊话立即迁移后量子加密（HN 2145▲/1060💬 全窗第一）→ 机会：写一条命令扫描域名 TLS/SSH 握手 PQC 就绪度的 CLI，发 Show HN。",
-    "「别信任这样说话的人」995▲：读者开始按 AI 腔划人 → 机会：做粘贴即检测+逐句改写建议的单页工具。",
-    "PH 榜首 Wellows 357▲ 卖「被 AI 引用」订阅 → 机会：做免费自查——3 个主流 AI 同问一圈，出品牌引用对照报告页。"
+    "机会卡1：开源模型一天四发（Prelude 9B、Qwen4、MiniMax-M4、单卡4090跑748B DeepSeek），做「显卡→能跑哪款」静态自查页发 Show HN 收 waitlist。",
+    "机会卡2：Adobe 永久授权被停 313▲/223💬，做 20 款软件「买断授权状态+离线替代」落地页，收 100 个邮箱验证。",
+    "机会卡3：PH agent 测试 Rook 409▲、沙箱 CreateOS 287▲，写 100 行本地 agent 行为回归 CLI（录 tool call→重放→diff）发 Show HN 收 trace。"
   ]
 }
