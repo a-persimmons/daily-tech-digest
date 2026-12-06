@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-05",
-  "date_label": "2026-12-05 · 星期六",
-  "url": "http://blog.codingforjoy.com/daily-tech-digest/%E4%BB%8A%E6%97%A5%E6%8A%80%E6%9C%AF%E7%83%AD%E7%82%B9%E9%80%9F%E8%A7%88_2026-12-05.html",
+  "date": "2026-12-06",
+  "date_label": "2026-12-06 · 星期日",
+  "url": "http://blog.codingforjoy.com/daily-tech-digest/%E4%BB%8A%E6%97%A5%E6%8A%80%E6%9C%AF%E7%83%AD%E7%82%B9%E9%80%9F%E8%A7%88_2026-12-06.html",
   "summary": [
-    "后量子迁移卡在「升级后什么坏了」：HN 五帖共振（NSA 旧攻击被 AI 重发现 875▲/602💬 全窗第一），最小动作=写一页升级清单+扫描 ssh_config 的 shell 脚本发 Show HN。",
-    "云账单告警迟到 10 小时催生 7.6 万美元账单（593▲/329💬）：最小动作=写 CLI 接 billing CSV 检测单日 3 倍尖峰推 Telegram + 落地页收 waitlist。",
-    "银行表单把社保号哈希发往社交平台（682▲/276💬）：最小动作=写 Chrome 扩展拦截 form 提交、社交域+敏感字段时提示并录屏发 Show HN。"
+    "后量子成主题日，机会卡 1：维护 SSH 的开发者可写一条扫描本机经典算法并给出迁移清单的 CLI，发 Show HN（信号：联合声明 1081▲+OpenSSH 切 P384 600▲+PH Quantum Guard 106▲）。",
+    "二手设备信任缺口，机会卡 2：为闲鱼/eBay 买家做一页到手验机清单+只读扫描脚本，查预置账户/异常 SSH 公钥，落地页收 waitlist（信号：二手 5G 路由器自带后门 232▲/113💬）。",
+    "注意力被标价 10 万美元，机会卡 3：做一个输入平台时长×时薪即出「年度注意力账单」的单页工具，发 Show HN/PH 收 waitlist（信号：Your Attention Costs $100k 1138▲/470💬 全窗第一）。"
   ]
 }
