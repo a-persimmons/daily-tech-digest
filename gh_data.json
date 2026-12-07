@@ -1,114 +1,86 @@
 [
  {
-  "name": "elementalsouls/Claude-BugHunter",
-  "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-  "lang": "Python",
-  "today": 1595,
-  "total": 33579
- },
- {
-  "name": "obra/superpowers",
-  "desc": "An agentic skills framework &amp; software development methodology that works.",
-  "lang": "Shell",
-  "today": 973,
-  "total": 331715
- },
- {
-  "name": "firecrawl/firecrawl",
-  "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-  "lang": "TypeScript",
-  "today": 839,
-  "total": 215709
- },
- {
-  "name": "cathrynlavery/diagram-design",
-  "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-  "lang": "HTML",
-  "today": 809,
-  "total": 78141
- },
- {
-  "name": "zhouxiaoka/autoclip",
-  "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping &amp; MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案。",
-  "lang": "Python",
-  "today": 790,
-  "total": 21218
- },
- {
-  "name": "XiaoYouChR/Ghost-Downloader-3",
-  "desc": "The only downloader you need. 下载器的集大成者。",
-  "lang": "Python",
-  "today": 771,
-  "total": 23841
- },
- {
-  "name": "mvanhorn/last30days-skill",
-  "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.",
-  "lang": "Python",
-  "today": 693,
-  "total": 79812
- },
- {
-  "name": "HKUDS/CLI-Anything",
-  "desc": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-  "lang": "Python",
-  "today": 577,
-  "total": 70169
- },
- {
-  "name": "jingyaogong/minimind",
-  "desc": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-  "lang": "Python",
-  "today": 557,
-  "total": 75040
- },
- {
-  "name": "toeverything/AFFiNE",
-  "desc": "There can be more than Notion and Miro. AFFiNE is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
-  "lang": "TypeScript",
-  "today": 463,
-  "total": 81879
- },
- {
-  "name": "google-labs-code/stitch-skills",
-  "desc": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-  "lang": "TypeScript",
-  "today": 400,
-  "total": 15871
- },
- {
-  "name": "mjmirza/app-store-compliance",
-  "desc": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-  "lang": "Shell",
-  "today": 396,
-  "total": 10718
- },
- {
-  "name": "Tracer-Cloud/opensre",
-  "desc": "The open-source agent for CI/CD reliability.",
-  "lang": "Python",
-  "today": 302,
-  "total": 17746
- },
- {
-  "name": "cursor/plugins",
-  "desc": "Cursor plugin specification and official plugins",
-  "lang": "TypeScript",
-  "today": 232,
-  "total": 21210
- },
- {
-  "name": "openvinotoolkit/openvino",
-  "desc": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+  "name": "Niko1221/Strata",
+  "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
   "lang": "C++",
-  "today": 157,
-  "total": 13650
+  "today": 1170,
+  "total": 55010
  },
  {
-  "name": "nginx/nginx",
-  "desc": "The official NGINX Open Source repository.",
-  "lang": "C",
-  "today": 132,
-  "total": 34282
+  "name": "bitcoin/bitcoin",
+  "desc": "Bitcoin Core integration/staging tree",
+  "lang": "C++",
+  "today": 276,
+  "total": 91891
+ },
+ {
+  "name": "andrewyng/openworker",
+  "desc": "Andrew Ng's OpenWorker: local-first agentic desktop app + Harness SDK (Rust/TypeScript) for building AI apps with agent loop, tools, approvals, sandboxing",
+  "lang": "Python",
+  "today": 427,
+  "total": 21667
+ },
+ {
+  "name": "jundot/omlx",
+  "desc": "LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar",
+  "lang": "Python",
+  "today": 306,
+  "total": 24856
+ },
+ {
+  "name": "jesdga95/basalt",
+  "desc": "Local inference engine optimized for NVIDIA Blackwell",
+  "lang": "C++",
+  "today": 304,
+  "total": 3651
+ },
+ {
+  "name": "Infisical/infisical",
+  "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+  "lang": "TypeScript",
+  "today": 702,
+  "total": 32764
+ },
+ {
+  "name": "ChromeDevTools/chrome-devtools-mcp",
+  "desc": "Chrome DevTools for coding agents",
+  "lang": "TypeScript",
+  "today": 405,
+  "total": 61512
+ },
+ {
+  "name": "RinDig/icm-architect",
+  "desc": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+  "lang": "Python",
+  "today": 2723,
+  "total": 7717
+ },
+ {
+  "name": "unslothai/unsloth",
+  "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+  "lang": "Python",
+  "today": 476,
+  "total": 81827
+ },
+ {
+  "name": "thesysdev/openui",
+  "desc": "The Open Standard for Generative UI",
+  "lang": "TypeScript",
+  "today": 1056,
+  "total": 19782
+ },
+ {
+  "name": "ArnasDon/wacrm",
+  "desc": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+  "lang": "TypeScript",
+  "today": 357,
+  "total": 3725
+ },
+ {
+  "name": "BitterSecurity/Decepticon",
+  "desc": "Autonomous Hacking Agent for Red Team",
+  "lang": "Python",
+  "today": 73,
+  "total": 8079
  }
 ]

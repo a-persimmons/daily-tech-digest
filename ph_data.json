@@ -1,105 +1,96 @@
 [
  {
-  "name": "Wellows 2.0",
-  "tagline": "Get cited in ChatGPT and Google AI, and stay cited",
-  "upvotes": 357,
-  "comments": 60,
+  "name": "Mira",
+  "tagline": "The agent workspace for builders who can't stop shipping",
+  "upvotes": 326,
   "topics": [
-   "Marketing",
-   "SEO",
-   "Artificial Intelligence"
-  ],
-  "url": "https://www.producthunt.com/products/wellows-3",
-  "dailyRank": 1
- },
- {
-  "name": "readywhen",
-  "tagline": "Your personal assistant on your phone",
-  "upvotes": 269,
-  "comments": 28,
-  "topics": [
-   "iOS",
    "Productivity",
-   "Apple"
-  ],
-  "url": "https://www.producthunt.com/products/readywhen",
-  "dailyRank": 2
- },
- {
-  "name": "Thrivea",
-  "tagline": "Free hiring for startups, HR for every day after",
-  "upvotes": 266,
-  "comments": 60,
-  "topics": [
-   "Hiring",
-   "Artificial Intelligence",
-   "MCP"
-  ],
-  "url": "https://www.producthunt.com/products/thrivea",
-  "dailyRank": 3
- },
- {
-  "name": "Landbase",
-  "tagline": "Go beyond web search with business data built for AI agents.",
-  "upvotes": 255,
-  "comments": 48,
-  "topics": [
-   "Sales",
    "Developer Tools",
    "Artificial Intelligence"
   ],
-  "url": "https://www.producthunt.com/products/landbase",
-  "dailyRank": 4
+  "url": "https://www.producthunt.com/products/mirasim",
+  "dailyRank": 1
  },
  {
-  "name": "Amazon Ergo",
-  "tagline": "Amazon's open-weight coding AI at 400+ tokens/sec",
-  "upvotes": 142,
-  "comments": 2,
+  "name": "Ultramock",
+  "tagline": "The design tool for creating premium product visuals",
+  "upvotes": 282,
+  "topics": [
+   "Design Tools",
+   "Productivity",
+   "Marketing"
+  ],
+  "url": "https://www.producthunt.com/products/ultramock",
+  "dailyRank": 2
+ },
+ {
+  "name": "2026 Year in Code",
+  "tagline": "Your coding year summarized with GitHub Wrapped",
+  "upvotes": 267,
+  "topics": [
+   "Developer Tools",
+   "GitHub"
+  ],
+  "url": "https://www.producthunt.com/products/2026-year-in-code",
+  "dailyRank": 3
+ },
+ {
+  "name": "PandaProbe",
+  "tagline": "Help your agents make fewer mistakes.",
+  "upvotes": 239,
   "topics": [
    "Open Source",
    "Developer Tools",
    "Artificial Intelligence"
   ],
-  "url": "https://www.producthunt.com/products/amazon-ergo",
+  "url": "https://www.producthunt.com/products/pandaprobe",
+  "dailyRank": 4
+ },
+ {
+  "name": "Rex by Superlogical",
+  "tagline": "The magical, modern terminal",
+  "upvotes": 140,
+  "topics": [
+   "iOS",
+   "Mac",
+   "Developer Tools"
+  ],
+  "url": "https://www.producthunt.com/products/superlogical",
   "dailyRank": 5
  },
  {
-  "name": "GWork",
-  "tagline": "A safe way to bring AI to employees where they already work",
-  "upvotes": 119,
-  "comments": 21,
+  "name": "Spyfolio",
+  "tagline": "SaaS competitor analysis with 48-hour email updates",
+  "upvotes": 131,
   "topics": [
-   "Productivity",
-   "Artificial Intelligence"
+   "Analytics",
+   "Marketing",
+   "SaaS"
   ],
-  "url": "https://www.producthunt.com/products/gptbots-ai",
+  "url": "https://www.producthunt.com/products/spyfolio",
   "dailyRank": 6
  },
  {
-  "name": "Next Gen Zaps by Zapier",
-  "tagline": "Your agent builds the workflow. Zapier keeps it running.",
-  "upvotes": 115,
-  "comments": 7,
+  "name": "Qwen4-35B-A3B",
+  "tagline": "The first open-weight Qwen4 model built for local setups",
+  "upvotes": 118,
   "topics": [
-   "Productivity",
-   "Developer Tools",
-   "MCP"
+   "Open Source",
+   "Artificial Intelligence"
   ],
-  "url": "https://www.producthunt.com/products/zapier",
+  "url": "https://www.producthunt.com/products/qwen3",
   "dailyRank": 7
  },
  {
-  "name": "Kanbanq",
-  "tagline": "The task board for game teams, with bots as teammates",
-  "upvotes": 104,
-  "comments": 19,
+  "name": "SixWings",
+  "tagline": "Turn GEO into a service your agency can sell and deliver",
+  "upvotes": 102,
   "topics": [
-   "Productivity",
-   "Games",
-   "MCP"
+   "Marketing",
+   "SEO",
+   "Artificial Intelligence"
   ],
-  "url": "https://www.producthunt.com/products/kanbanq",
+  "url": "https://www.producthunt.com/products/sixwings",
   "dailyRank": 8
  }
 ]

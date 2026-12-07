@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-06",
-  "date_label": "2026-12-06 · 星期日",
-  "url": "http://blog.codingforjoy.com/daily-tech-digest/%E4%BB%8A%E6%97%A5%E6%8A%80%E6%9C%AF%E7%83%AD%E7%82%B9%E9%80%9F%E8%A7%88_2026-12-06.html",
+  "date": "2026-12-07",
+  "date_label": "2026-12-07 · 星期一",
+  "url": "http://blog.codingforjoy.com/daily-tech-digest/%E4%BB%8A%E6%97%A5%E6%8A%80%E6%9C%AF%E7%83%AD%E7%82%B9%E9%80%9F%E8%A7%88_2026-12-07.html",
   "summary": [
-    "后量子成主题日，机会卡 1：维护 SSH 的开发者可写一条扫描本机经典算法并给出迁移清单的 CLI，发 Show HN（信号：联合声明 1081▲+OpenSSH 切 P384 600▲+PH Quantum Guard 106▲）。",
-    "二手设备信任缺口，机会卡 2：为闲鱼/eBay 买家做一页到手验机清单+只读扫描脚本，查预置账户/异常 SSH 公钥，落地页收 waitlist（信号：二手 5G 路由器自带后门 232▲/113💬）。",
-    "注意力被标价 10 万美元，机会卡 3：做一个输入平台时长×时薪即出「年度注意力账单」的单页工具，发 Show HN/PH 收 waitlist（信号：Your Attention Costs $100k 1138▲/470💬 全窗第一）。"
+    "Opus 5.5 被发现在 42.8% 的企业提示词里悄悄改写业务指令（236▲），Claude 还会烧用户 token 替官方写 bug 报告（369▲）——可做的：给系统提示词做每日快照 diff 的漂移回归工具，几天能出报告+落地页。",
+    "「本地模型够用了」刷屏（586▲/459💬），GitHub 上 Strata/omlx/unsloth 集体上榜、PH 上 Qwen4-35B-A3B 本地版 118▲——可做的：按「任务×硬件」实测 5 类日常任务出对比清单，收 waitlist 验证需求。",
+    "OpenAI 承认 30 亿美元广告年化是单日数据×365（345▲/197💬）、「ARR 就是造假」热议——可做的：写一页年化跑率核查清单（5 个手法+查证入口），挂落地页收 waitlist。"
   ]
 }

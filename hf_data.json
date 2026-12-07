@@ -1,74 +1,74 @@
 [
  {
-  "id": "2612.03216",
-  "title": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
-  "upvotes": 50,
+  "id": "2612.07395",
+  "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+  "upvotes": 32,
+  "publishedAt": "2026-12-04"
+ },
+ {
+  "id": "2612.07890",
+  "title": "CodeV: Taming Video Generation via Agentic Coding",
+  "upvotes": 31,
+  "publishedAt": "2026-12-04"
+ },
+ {
+  "id": "2611.35062",
+  "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+  "upvotes": 27,
+  "publishedAt": "2026-11-25"
+ },
+ {
+  "id": "2612.07628",
+  "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
+  "upvotes": 22,
+  "publishedAt": "2026-12-04"
+ },
+ {
+  "id": "2612.03822",
+  "title": "Inverse VFX: Recovering Executable Effect Trees from Text and Video",
+  "upvotes": 22,
   "publishedAt": "2026-12-02"
  },
  {
-  "id": "2612.01413",
-  "title": "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities",
-  "upvotes": 49,
-  "publishedAt": "2026-12-01"
- },
- {
-  "id": "2612.04349",
-  "title": "Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding",
-  "upvotes": 47,
+  "id": "2612.04464",
+  "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+  "upvotes": 18,
   "publishedAt": "2026-12-02"
  },
  {
-  "id": "2612.03900",
-  "title": "DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models",
-  "upvotes": 41,
-  "publishedAt": "2026-12-02"
+  "id": "2612.05000",
+  "title": "EasySwitch: Flexible Reference Switching for Long-Horizon Consistent Streaming Avatars",
+  "upvotes": 17,
+  "publishedAt": "2026-12-03"
  },
  {
-  "id": "2612.04169",
-  "title": "DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory",
-  "upvotes": 37,
-  "publishedAt": "2026-12-02"
+  "id": "2612.05284",
+  "title": "Robots Should Not Start Over",
+  "upvotes": 14,
+  "publishedAt": "2026-12-03"
  },
  {
-  "id": "2612.02557",
-  "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
-  "upvotes": 37,
-  "publishedAt": "2026-12-01"
+  "id": "2612.07941",
+  "title": "Denoising Predictive Coding: End-to-End Generative World Models",
+  "upvotes": 12,
+  "publishedAt": "2026-12-04"
  },
  {
-  "id": "2612.04359",
-  "title": "WAMderer: Spatially Grounded World-Action Model for Coherent Traversals",
-  "upvotes": 33,
-  "publishedAt": "2026-12-02"
+  "id": "2612.06392",
+  "title": "VideoPkg: Bringing Code-as-Action to Small Video Agents",
+  "upvotes": 12,
+  "publishedAt": "2026-12-03"
  },
  {
-  "id": "2611.36706",
-  "title": "MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution",
-  "upvotes": 25,
-  "publishedAt": "2026-11-26"
+  "id": "2611.38624",
+  "title": "GC-Motion: Streaming Text-to-Motion with Granularity-Aware Conditioning and Contact-Guided Control",
+  "upvotes": 12,
+  "publishedAt": "2026-11-28"
  },
  {
-  "id": "2612.04362",
-  "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
-  "upvotes": 15,
-  "publishedAt": "2026-12-02"
- },
- {
-  "id": "2612.04177",
-  "title": "JeVLM: System 1.5 Made Easy for VLMs",
-  "upvotes": 15,
-  "publishedAt": "2026-12-02"
- },
- {
-  "id": "2612.04354",
-  "title": "Rover: Interaction-Preserving Video Reshooting",
-  "upvotes": 10,
-  "publishedAt": "2026-12-02"
- },
- {
-  "id": "2612.02632",
-  "title": "fwDiT: Boosting Diffusion Transformers with Cross-Step Feature Forwarding",
-  "upvotes": 10,
-  "publishedAt": "2026-12-01"
+  "id": "2611.38824",
+  "title": "InterMo: Streaming Interactive Co-Speech Motion Generation via Speech-Motion Interleaving",
+  "upvotes": 12,
+  "publishedAt": "2026-11-28"
  }
 ]
