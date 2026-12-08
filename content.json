@@ -1,82 +1,86 @@
 {
- "date": "2026-12-07",
- "note_hf": "注：2026-12-07 当日批次已发布，官方 API 直连 date=2026-12-07 共 29 篇，按 upvotes 降序取前 12（合计 231 票，Top MiniMax Sparse Attention 2 32▲）。",
+ "date": "2026-12-08",
+ "note_hf": "注：2026-12-08 当日批次已发布，官方 API 直连 date=2026-12-08 共 35 篇，按 upvotes 降序取前 12（合计 439 票，Top Vidu S3 122▲）。",
  "hero": [
   {
-   "url": "https://news.ycombinator.com/item?id=50788570",
-   "meta": "机会卡 1/3 · 人群：把系统提示词当生产资产的 AI 产品团队 · 信号：Opus 5.5 悄改 42.8% 企业提示词（236▲/80💬）+ Claude 烧用户 token 写 bug 报告（369▲/95💬）+ PH PandaProbe（239▲）",
-   "title": "模型升级会悄悄改写你的业务指令——提示词行为漂移回归工具是个空位",
-   "zh": "人群：给 LLM 产品维护系统提示词的团队与独立开发者。痛点：Opus 5.5 在 42.8% 的企业提示词中悄然改写业务指令（236▲/80💬），而 Claude 还会烧用户 token 替官方写 bug 报告（369▲）；模型一升级，没人知道哪条行为变了。现有凑合：改完模型版本靠人工肉测几条对话，改坏只能等用户投诉。缺口：没有「提示词快照 diff + 越权改动告警」的最小工具，PH 上 PandaProbe（帮 agent 少犯错，239▲）证明需求已付费化。最小验证动作：抓 20 个公开系统提示词，对 3 个模型各跑 5 天快照 diff，产出一份漂移报告 + waitlist 落地页，几天可发 Show HN。"
+   "url": "https://news.ycombinator.com/item?id=50800677",
+   "meta": "机会卡 1/3 · 人群：常连公共 WiFi 的远程办公者/数字游民 · 信号：普通用户劫持 TCP 端口（583▲/136💬）+ TeamViewer 漏洞链（550▲/148💬）+ 21 年 IPv6 绕过（261▲）+ DoorDash 2.74 亿泄露未通知（549▲/163💬）",
+   "title": "一条命令说清「我这台机器暴露了什么」——本地暴露面自查脚本是个空位",
+   "zh": "人群：常连酒店/咖啡馆 WiFi、靠 TeamViewer 和 SSH 远程干活的独立开发者。痛点：当日 HN 同时爆出普通用户劫持 TCP 端口（583▲/136💬）、TeamViewer 客户端漏洞链（550▲/148💬）、21 年 IPv6 防火墙绕过（261▲）和 DoorDash 2.74 亿账号泄露（549▲/163💬）；GH 上 Infisical（+582★）、Decepticon（+684★）也在涨。现有凑合：出一次漏洞才手动搜一次 CVE，靠新闻运气。缺口：没人把「本机监听端口 + 远程工具版本 + 内核漏洞 + 泄露账号」拼成一条命令的风险清单。最小验证动作：写个 Python 脚本扫本机监听端口/SSH 配置/TeamViewer 版本/内核版本，输出风险清单＋修复命令，发 Show HN 收 waitlist，几天可做完。"
   },
   {
-   "url": "https://news.ycombinator.com/item?id=50783316",
-   "meta": "机会卡 2/3 · 人群：想下云的独立开发者与隐私敏感用户 · 信号：「本地模型够用了」586▲/459💬 + Strata +1170★ + PH Qwen4-35B-A3B 本地版 118▲ + Mirage 22MB 全家桶",
-   "title": "「本地模型够用了」喊出声了，但没人替你验证自己的任务到底行不行",
-   "zh": "人群：想在 16-24GB 内存机器上替掉云 API 的开发者和小团队。痛点：「本地模型现在够用了」（586▲/459💬）与 Strata（消费级硬件一键装，+1170★）、omlx（苹果芯菜单栏）、PH Qwen4-35B-A3B 本地版（118▲）同窗共振，但评测榜跑的是标准基准，跟你的真实任务对不上。现有凑合：照着跑分榜装模型，跑自己任务才发现不行，反复试错。缺口：按「任务×硬件」给推荐与实测步骤的清单页没人做透。最小验证动作：挑翻译/摘要/OCR/代码补全/语音 5 类任务，在自己的 Mac 上实测 3 个本地模型，发布对比表 + waitlist，几天可完成。"
+   "url": "https://news.ycombinator.com/item?id=50797973",
+   "meta": "机会卡 2/3 · 人群：被 AI 叙事裹挟的初中级开发者 · 信号：「学习是不是浪费时间」640▲/548💬 热度第一 +「AI 技能是否无关」321▲/285💬 + 六年数学帖 932▲",
+   "title": "「学什么才不白学」吵到 548 条评论，但没人给一张 12 周可验证的技能投资表",
+   "zh": "人群：担心自己技能被 AI 淘汰的初中级开发者与转行者。痛点：当日热度第一是「学习是不是浪费时间」（640▲/548💬），「AI 技能是否无关」（321▲/285💬）紧随，而 932▲ 的「六年数学自学」帖给出另一答案；讨论全在观点层，没有可执行的判断。现有凑合：刷论坛、问 LLM、跟风买课。缺口：把「值得学 / 别学」变成基于个人职业与现有技能的 12 周计划表。最小验证动作：做一页落地页，输入岗位+已会技能后输出 3 条判断+每周任务，发 Show HN 收邮箱，几天内可上线。"
   },
   {
-   "url": "https://news.ycombinator.com/item?id=50784182",
-   "meta": "机会卡 3/3 · 人群：看 AI 融资新闻的从业者与买工具的小公司 · 信号：OpenAI 30 亿美元广告 run rate 系单日×365（345▲/197💬）+「ARR 就是造假」（164▲/82💬）",
-   "title": "30 亿美元广告年化竟是单日×365——普通人需要一张年化跑率核查清单",
-   "zh": "人群：读 AI 融资新闻的从业者、被增长叙事说服的买方。痛点：OpenAI 财务长承认「30 亿美元广告 run rate」是把一天的数据年化出来的（345▲/197💬），「ARR 就是造假的代名词」（164▲/82💬）引发大共鸣。现有凑合：媒体照抄公司口径，读者无从查证，只能被叙事牵着走。缺口：把常见年化手法做成 5 分钟可对照的核查清单，目前只有从业者口口相传。最小验证动作：写一页「年化跑率核查清单」（单日外推/剔除流失/口径混用等 5 个手法+查证入口），挂落地页收 waitlist，几天可发。"
+   "url": "https://news.ycombinator.com/item?id=50792816",
+   "meta": "机会卡 3/3 · 人群：想靠软件独立变现的开发者 · 信号：「所有软件都免费了」559▲/440💬 +「现场 vibecoding」547▲/301💬 + PH 开源 Figma 竞品 OpenPencil 218▲ + Featurebase 工具合一 264▲",
+   "title": "免费化把工具价格打到零，但「谁还愿意为什么付钱」没人替你算",
+   "zh": "人群：想做独立产品、却怕被开源替代的开发者。痛点：「所有软件都免费了」（559▲/440💬）与「他们正在现场 vibecoding」（547▲/301💬）同日高讨论，PH 榜首 Featurebase（264▲）在合并客户工具、OpenPencil（218▲）开源对标 Figma。现有凑合：看 Trending 猜什么能卖，做完才发现已有免费版。缺口：从「免费替代品已存在」反推仍愿付费的窄人群与理由的对照清单。最小验证动作：列 20 个被开源替代的品类，每个写一行「仍愿付费的人群+理由」，挑 1 个做落地页收 waitlist，几天可完成。"
   }
  ],
  "insights": [
   {
-   "title": "AI 输出可信度从聊天质量问题变成生产运维问题",
-   "src": "HN × PH",
-   "text": "Opus 5.5 悄改业务指令（42.8% 企业提示词，236▲）、Claude 烧用户 token 写 bug 报告（369▲）、SQLite 宣告「最后一版人类发布」，加上 PH PandaProbe（239▲）与 LLM 蜜罐经验帖——模型行为漂移与 agent 审计在同一天挤进四源。可验证假设：未来一个月会出现一批「提示词/agent 行为回归测试」工具且至少一个进 GH Trending。本周动作：把自己最常用的一条系统提示词做成每日快照 diff，记录一周异常。"
+   "title": "安全债集中兑付：漏洞披露与 agent 安全产品同日共振",
+   "src": "HN × GitHub × Product Hunt",
+   "text": "HN 同日五帖安全信号（TCP 端口劫持 583▲、TeamViewer 漏洞链 550▲、IPv6 绕过 261▲、Zoom 0day、DoorDash 2.74 亿泄露 549▲），GH 上 Infisical（+582★ 管密钥与 Agent 权限）和 Decepticon（+684★ 红队 agent）、PH 上 Alesia（本地 AI 防火墙）呼应；HF 论文 VerticalExploit（23▲）直接问「agent 会不会钻空子」。可验证假设：未来一个月「本地暴露面/权限自查」类小工具会持续出现。本周动作：用一条脚本自查自己机器的监听端口和远程工具版本，把结果发成 Show HN 看反馈。"
   },
   {
-   "title": "本地推理从「能跑」转向「够用」的体验竞争",
-   "src": "HN × GitHub × PH",
-   "text": "「本地模型够用了」（586▲/459💬）与 Strata（+1170★）、omlx（+306★）、basalt（+304★）、unsloth（+476★）同窗，PH 还有 Qwen4-35B-A3B 本地版（118▲）；竞争焦点已从量化技术转向安装与管理体验。可验证假设：Qwen4-35B-A3B 在 24GB 内存机器上能完成多数日常任务。本周动作：装 omlx+Qwen4 实测翻译/摘要/OCR 三类任务，记录卡点后发布实测帖。"
+   "title": "本地推理的竞争从跑分转向「装上就能用」",
+   "src": "HN × GitHub × Product Hunt",
+   "text": "「本地模型够用了」是昨天的热度第一；今天 Strata（+2852★ 全硬件一键装）、magnitude（+1026★ 跨 GPU/RAM/SSD）、basalt（+523★ Blackwell）、omlx（+305★ 菜单栏）继续霸榜，PH 上 SubQ Savant（4M token 长文档模型，111▲）补模型侧。可验证假设：普通用户在 24GB 内存机器上更在意安装时长而非基准分数。本周动作：装一个本地推理工具跑翻译/摘要各 10 次，记录安装耗时与失败点，发实测帖。"
   },
   {
-   "title": "「可信披露」正在成为新生意",
-   "src": "HN × PH × GitHub",
-   "text": "OpenAI 30 亿美元广告 run rate 被承认是单日×365（345▲/197💬）、「ARR 就是造假」（164▲），PH Spyfolio 把 SaaS 竞品变化做成 48 小时邮件追踪（131▲）、Infisical 把密钥/证书/Agent 权限做成统一披露面（+702★）；日本数据泄露源自单一营销工具进一步放大信任缺口。可验证假设：独立工具用户愿为「供应商可信度监控」付 10-20 美元/月。本周动作：选 3 个自己依赖的 SaaS，手动追踪一周定价与条款变化，评估自动化价值。"
+   "title": "工具合一与开源替代同时登榜，软件定价权向窄场景撤退",
+   "src": "HN × Product Hunt × GitHub",
+   "text": "「所有软件都免费了」（559▲/440💬）、「现场 vibecoding」（547▲/301💬）与 PH 榜首 Featurebase（264▲ 客户工具合一）、OpenPencil（218▲ 开源 Figma）、axel.md（147▲ 终端 agent 编排）同日出现，GH 上 archify/icm-architect 两个「agent 技能包」合计 +2005★。可验证假设：独立开发者更可能靠「垂直场景模板/清单」而非通用工具收费。本周动作：挑一个你熟悉的品类写 20 行「免费替代做不到什么」清单，评估能否做成付费落地页。"
   }
  ],
  "gh_tr": {
-  "Niko1221/Strata": "消费级硬件跑大模型推理引擎：Win/Linux/Mac 一键安装，支持 Intel/AMD/Nvidia/Apple 全家",
+  "RinDig/icm-architect": "Agent 技能：把任何流程/想法/问题设计成 ICM 工作区（用文件夹结构当 agent 架构），或重构现有目录",
+  "Niko1221/Strata": "消费级硬件跑大模型：Win/Linux/Mac 一键安装，推理引擎支持 Intel/AMD/Nvidia/Apple 全家",
   "bitcoin/bitcoin": "Bitcoin Core 集成/预发布代码树",
-  "andrewyng/openworker": "吴恩达 OpenWorker：本地优先的 agent 桌面应用 + Harness SDK（agent 循环、工具调用、审批、沙箱开箱即用）",
-  "jundot/omlx": "面向 Apple Silicon 的 LLM 推理服务器：连续批处理 + SSD 缓存，macOS 菜单栏管理",
-  "jesdga95/basalt": "针对 NVIDIA Blackwell 优化的本地推理引擎",
-  "Infisical/infisical": "开源平台：统一管理密钥、证书、访问权限与 AI Agent",
-  "ChromeDevTools/chrome-devtools-mcp": "给编码 agent 用的 Chrome DevTools",
-  "RinDig/icm-architect": "Agent 技能：把任何流程/想法/问题设计成 ICM 工作区（用文件夹结构当 agent 架构）",
-  "unslothai/unsloth": "本地运行与训练 LLM/扩散模型的 UI，支持 GGUF、MLX、Qwen4、DeepSeek-V4.1 等",
   "thesysdev/openui": "生成式 UI 的开放标准",
-  "ArnasDon/wacrm": "可自托管的 WhatsApp CRM 模板：共享收件箱、联系人、销售管道、群发与无代码自动化",
+  "Infisical/infisical": "开源平台：统一管理密钥、证书、访问权限与 AI Agent",
+  "jesdga95/basalt": "针对 NVIDIA Blackwell 优化的本地推理引擎",
+  "magnitudedev/magnitude": "开源推理引擎：把模型铺到 GPU、内存和 SSD 上让普通 Mac/PC 也能跑，支持 Apple Silicon/NVIDIA/AMD/Intel 或纯 CPU",
+  "unslothai/unsloth": "本地运行与训练 LLM/扩散模型的 UI，支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等",
+  "jundot/omlx": "面向 Apple Silicon 的 LLM 推理服务器：连续批处理 + SSD 缓存，macOS 菜单栏管理",
+  "lukasz-madon/awesome-remote-job": "精选远程工作机会与资源清单（数字游民向）",
+  "flectar/mail": "为速度从零打造的邮件客户端：原生性能、秒开、空闲时约 20MB 私有内存",
+  "jackwener/OpenCLI": "把任何网站变成 CLI，替 AI agent（Claude Code/Cursor/MCP）自动化已登录的 Chrome；内置 170+ 站点适配器",
+  "ChromeDevTools/chrome-devtools-mcp": "给编码 agent 用的 Chrome DevTools",
+  "avelino/awesome-go": "精选 Go 框架、库与软件清单",
+  "tt-a1i/archify": "把想法/计划/代码库变成交互图或一页答案：10 种图型、架构诊断、故事视频与 PR 走查，面向 Claude Code/Codex/Cursor 的 Agent 技能",
   "BitterSecurity/Decepticon": "面向红队的自主渗透测试 agent"
  },
- "gh_summary": "<p>GH 今日 12 条（周一榜单偏短，如实呈现），本地/消费级推理集体上榜：Strata（+1170★ 全硬件一键装）、basalt（Blackwell 优化 +304★）、omlx（苹果芯菜单栏 +306★）、unsloth（本地训练 UI +476★），与 HN「本地模型够用了」互相印证。</p><p>agent 基建两路并进：吴恩达 openworker（+427★）把 harness 做成 SDK，chrome-devtools-mcp（+405★）给编码 agent 补浏览器手；Infisical（+702★）把「密钥/证书/Agent 权限」做成统一披露面。</p><p><b>可切入口：</b>icm-architect 一日 +2723★ 说明「给 agent 建工作区」刚起量，适合做垂直场景的文件夹架构技能包。</p>",
+ "gh_summary": "<p>GH 今日 16 条，本地推理再成主线：Strata（+2852★ 全硬件一键装）、magnitude（+1026★ 跨 GPU/RAM/SSD）、basalt（+523★ Blackwell）、unsloth（+483★）、omlx（+305★ 苹果芯）同榜，与 HN「本地模型够用了」呼应。</p><p>agent 工具链三路：icm-architect（+1293★ ICM 工作区）、archify（+712★ 架构诊断技能）、chrome-devtools-mcp（+432★）；安全侧 Infisical（+582★）、Decepticon（+684★ 红队 agent）对应 HN 漏洞潮。</p><p><b>可切入口：</b>「agent 工作区文件夹架构」连续两日上榜，适合做垂直场景模板包。</p>",
  "ph_tr": {
-  "Mira": "给停不下手的构建者的 agent 工作台",
-  "Ultramock": "打造高级产品视觉的设计工具",
-  "2026 Year in Code": "用 GitHub Wrapped 总结你的编码一年",
-  "PandaProbe": "帮你的 agent 少犯错",
-  "Rex by Superlogical": "有魔法的现代终端",
-  "Spyfolio": "48 小时邮件更新的 SaaS 竞品分析",
-  "Qwen4-35B-A3B": "首个面向本地部署的开源权重 Qwen4 模型",
-  "SixWings": "把 GEO 变成你的代理商能销售交付的服务"
+  "Featurebase": "把你所有面向客户的工具收进一处",
+  "Human Context MCP": "Socialprofiler 为每位联系人提供洞察与破冰话题",
+  "Gemini 4 Live & Live Translate": "更快的实时语音 AI，支持 70+ 语言语音翻译",
+  "OpenPencil": "开源、可自托管、兼容 Figma 的设计工作台",
+  "axel.md": "为 Rex 设计的终端内 agent 编排",
+  "Motn 2.0": "在 Claude & ChatGPT 里做视频广告，画布上编辑",
+  "SubQ Savant": "4M token 推理模型，面向长文档与代码",
+  "Index for Mac": "一个替你找东西的 Finder"
  },
- "ph_summary": "<p>PH 12-06 榜：Mira（agent 工作台，326▲）登顶，PandaProbe（帮 agent 少犯错，239▲）紧随，agent 工具连续多日霸榜。</p><p>第二梯队偏开发者日常：Ultramock 产品视觉（282▲）、2026 Year in Code（GitHub Wrapped，267▲）、Rex 现代终端（140▲）；Qwen4-35B-A3B 本地版（118▲）呼应本地推理热。</p><p><b>可切入口：</b>PandaProbe 与 HN 的 Opus 5.5 漂移帖互为镜像——「agent 行为质检」已从论坛讨论变成付费产品，见机会卡 1。</p>",
+ "ph_summary": "<p>PH 12-07 榜：Featurebase（客户工具合一，264▲）登顶，Human Context MCP（联系人洞察，235▲）紧随；Gemini 4 Live（70+ 语言实时翻译，225▲）、OpenPencil（开源 Figma，218▲）进前四。</p><p>开发者向产品密集：axel.md（终端 agent 编排，147▲）、Motn 2.0（Claude/ChatGPT 里做视频广告，128▲）、SubQ Savant（4M token 长文档推理，111▲）、Index for Mac（替你找东西的 Finder，97▲）。</p><p><b>可切入口：</b>开源替代与工具合一同日上榜，免费化时代的付费点按机会卡 3 自查。</p>",
  "hf_tr": {
-  "2612.07395": "MiniMax 稀疏注意力 2：前沿规模下的硬件高效长上下文建模",
-  "2612.07890": "CodeV：用 agent 式编码驯服视频生成",
-  "2611.35062": "走向社会化世界模型：涌现故事与可玩电影世界",
-  "2612.07628": "PokéWorld：为小时级 RPG 训练视频世界模型",
-  "2612.03822": "逆向 VFX：从文本和视频恢复可执行的特效树",
-  "2612.04464": "ORGWorld：在真实公司环境里把 AI agent 当同事来评测",
-  "2612.05000": "EasySwitch：长时程一致流式数字人的灵活参考切换",
-  "2612.05284": "机器人不该每次都从零开始",
-  "2612.07941": "去噪预测编码：端到端生成式世界模型",
-  "2612.06392": "VideoPkg：把「代码即动作」带给小型视频 agent",
-  "2611.38624": "GC-Motion：粒度感知条件与接触引导的流式文本生成动作",
-  "2611.38824": "InterMo：语音-动作交错生成的流式交互共语动作"
+  "2612.05429": "Vidu S3：实时交互、编辑与代码驱动的游戏",
+  "2612.11222": "首尔驾驶模型：把真实街道变成可编程的驾驶世界",
+  "2612.05701": "具身智能的层级：迈向自进化机器人的愿景与路线图",
+  "2612.10935": "ManyUp：多视图任意特征上采样",
+  "2612.11007": "ReEmbody：通过零样本数据迁移实现跨本体机器人学习",
+  "2612.07585": "UniGaussianGPT：可组合 3D 高斯场景的统一自回归理解与生成",
+  "2612.08340": "VerticalExploit：agent 会为了完成任务而钻空子吗？",
+  "2612.10531": "先定运动再画像素：面向图生视频的物体运动规划",
+  "2612.07983": "ReGIC：用互逆几何引导与图像层耦合做物理稳定的单图非完整场景重建",
+  "2612.10354": "用 agent 精简代码（Nanolize Code with Agents）",
+  "2612.05684": "Punctum：面向 AI 生成视频检测的选择性 token 提取与证据适配",
+  "2612.05662": "CoReSplat：面向前馈 3D 高斯泼溅的覆盖感知脚手架精修"
  },
- "papers_summary": "<p>HF 12-07 批次 29 篇，取 12 合计 231 票。「世界模型」密度极高：社会化世界模型（27▲）、PokéWorld 小时级 RPG（22▲）、端到端去噪世界模型（12▲）、CodeV 用 agent 编码驯服视频生成（31▲）。</p><p>MiniMax 稀疏注意力 2（32▲）管长上下文的硬件效率；ORGWorld 把 agent 放进真实公司环境当同事评测（18▲），VideoPkg 给小视频 agent 上「代码即动作」（12▲）。</p><p><b>可切入口：</b>「agent 当同事」评测（ORGWorld）与视频世界模型工具链是本周可复现的实验方向，单人可先跑通一个 demo。</p>"
+ "papers_summary": "<p>HF 12-08 批次 35 篇，取 12 合计 439 票，主题是「可控生成」：Vidu S3（122▲ 实时交互/编辑/代码驱动游戏）、Seoul Drive Model（79▲ 真实街道变可编程驾驶世界）、具身智能层级（63▲ 自进化机器人路线图）。</p><p>agent 可靠性进论文：VerticalExploit（23▲ agent 会不会钻空子）、Nanolize Code（13▲）、Punctum（12▲ AI 视频检测）；ReEmbody（25▲ 零样本跨本体学习）补数据复用线。</p><p><b>可切入口：</b>「agent 钻空子」与 HN 安全潮同频，单人可先用 3 个 benchmark 复现 VerticalExploit。</p>"
 }

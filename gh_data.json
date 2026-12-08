@@ -1,86 +1,18 @@
 [
- {
-  "name": "Niko1221/Strata",
-  "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-  "lang": "C++",
-  "today": 1170,
-  "total": 55010
- },
- {
-  "name": "bitcoin/bitcoin",
-  "desc": "Bitcoin Core integration/staging tree",
-  "lang": "C++",
-  "today": 276,
-  "total": 91891
- },
- {
-  "name": "andrewyng/openworker",
-  "desc": "Andrew Ng's OpenWorker: local-first agentic desktop app + Harness SDK (Rust/TypeScript) for building AI apps with agent loop, tools, approvals, sandboxing",
-  "lang": "Python",
-  "today": 427,
-  "total": 21667
- },
- {
-  "name": "jundot/omlx",
-  "desc": "LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar",
-  "lang": "Python",
-  "today": 306,
-  "total": 24856
- },
- {
-  "name": "jesdga95/basalt",
-  "desc": "Local inference engine optimized for NVIDIA Blackwell",
-  "lang": "C++",
-  "today": 304,
-  "total": 3651
- },
- {
-  "name": "Infisical/infisical",
-  "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-  "lang": "TypeScript",
-  "today": 702,
-  "total": 32764
- },
- {
-  "name": "ChromeDevTools/chrome-devtools-mcp",
-  "desc": "Chrome DevTools for coding agents",
-  "lang": "TypeScript",
-  "today": 405,
-  "total": 61512
- },
- {
-  "name": "RinDig/icm-architect",
-  "desc": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-  "lang": "Python",
-  "today": 2723,
-  "total": 7717
- },
- {
-  "name": "unslothai/unsloth",
-  "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-  "lang": "Python",
-  "today": 476,
-  "total": 81827
- },
- {
-  "name": "thesysdev/openui",
-  "desc": "The Open Standard for Generative UI",
-  "lang": "TypeScript",
-  "today": 1056,
-  "total": 19782
- },
- {
-  "name": "ArnasDon/wacrm",
-  "desc": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
-  "lang": "TypeScript",
-  "today": 357,
-  "total": 3725
- },
- {
-  "name": "BitterSecurity/Decepticon",
-  "desc": "Autonomous Hacking Agent for Red Team",
-  "lang": "Python",
-  "today": 73,
-  "total": 8079
- }
+ {"name":"RinDig/icm-architect","desc":"Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one","lang":"Python","today":1293,"total":9340},
+ {"name":"Niko1221/Strata","desc":"Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.","lang":"C++","today":2852,"total":56880},
+ {"name":"bitcoin/bitcoin","desc":"Bitcoin Core integration/staging tree","lang":"C++","today":573,"total":92148},
+ {"name":"thesysdev/openui","desc":"The Open Standard for Generative UI","lang":"TypeScript","today":1306,"total":20997},
+ {"name":"Infisical/infisical","desc":"Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.","lang":"TypeScript","today":582,"total":33218},
+ {"name":"jesdga95/basalt","desc":"Local inference engine optimized for NVIDIA Blackwell","lang":"C++","today":523,"total":4255},
+ {"name":"magnitudedev/magnitude","desc":"Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.","lang":"Rust","today":1026,"total":12199},
+ {"name":"unslothai/unsloth","desc":"Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.","lang":"Python","today":483,"total":82272},
+ {"name":"jundot/omlx","desc":"LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar","lang":"Python","today":305,"total":25075},
+ {"name":"lukasz-madon/awesome-remote-job","desc":"A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python","lang":"","today":1780,"total":54768},
+ {"name":"flectar/mail","desc":"Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.","lang":"Rust","today":270,"total":3314},
+ {"name":"jackwener/OpenCLI","desc":"Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.","lang":"JavaScript","today":124,"total":32440},
+ {"name":"ChromeDevTools/chrome-devtools-mcp","desc":"Chrome DevTools for coding agents","lang":"TypeScript","today":432,"total":61909},
+ {"name":"avelino/awesome-go","desc":"A curated list of awesome Go frameworks, libraries and software","lang":"Go","today":219,"total":198332},
+ {"name":"tt-a1i/archify","desc":"Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.","lang":"JavaScript","today":712,"total":105884},
+ {"name":"BitterSecurity/Decepticon","desc":"Autonomous Hacking Agent for Red Team","lang":"Python","today":684,"total":8774}
 ]

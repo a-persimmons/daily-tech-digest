@@ -1,96 +1,10 @@
 [
- {
-  "name": "Mira",
-  "tagline": "The agent workspace for builders who can't stop shipping",
-  "upvotes": 326,
-  "topics": [
-   "Productivity",
-   "Developer Tools",
-   "Artificial Intelligence"
-  ],
-  "url": "https://www.producthunt.com/products/mirasim",
-  "dailyRank": 1
- },
- {
-  "name": "Ultramock",
-  "tagline": "The design tool for creating premium product visuals",
-  "upvotes": 282,
-  "topics": [
-   "Design Tools",
-   "Productivity",
-   "Marketing"
-  ],
-  "url": "https://www.producthunt.com/products/ultramock",
-  "dailyRank": 2
- },
- {
-  "name": "2026 Year in Code",
-  "tagline": "Your coding year summarized with GitHub Wrapped",
-  "upvotes": 267,
-  "topics": [
-   "Developer Tools",
-   "GitHub"
-  ],
-  "url": "https://www.producthunt.com/products/2026-year-in-code",
-  "dailyRank": 3
- },
- {
-  "name": "PandaProbe",
-  "tagline": "Help your agents make fewer mistakes.",
-  "upvotes": 239,
-  "topics": [
-   "Open Source",
-   "Developer Tools",
-   "Artificial Intelligence"
-  ],
-  "url": "https://www.producthunt.com/products/pandaprobe",
-  "dailyRank": 4
- },
- {
-  "name": "Rex by Superlogical",
-  "tagline": "The magical, modern terminal",
-  "upvotes": 140,
-  "topics": [
-   "iOS",
-   "Mac",
-   "Developer Tools"
-  ],
-  "url": "https://www.producthunt.com/products/superlogical",
-  "dailyRank": 5
- },
- {
-  "name": "Spyfolio",
-  "tagline": "SaaS competitor analysis with 48-hour email updates",
-  "upvotes": 131,
-  "topics": [
-   "Analytics",
-   "Marketing",
-   "SaaS"
-  ],
-  "url": "https://www.producthunt.com/products/spyfolio",
-  "dailyRank": 6
- },
- {
-  "name": "Qwen4-35B-A3B",
-  "tagline": "The first open-weight Qwen4 model built for local setups",
-  "upvotes": 118,
-  "topics": [
-   "Open Source",
-   "Artificial Intelligence"
-  ],
-  "url": "https://www.producthunt.com/products/qwen3",
-  "dailyRank": 7
- },
- {
-  "name": "SixWings",
-  "tagline": "Turn GEO into a service your agency can sell and deliver",
-  "upvotes": 102,
-  "topics": [
-   "Marketing",
-   "SEO",
-   "Artificial Intelligence"
-  ],
-  "url": "https://www.producthunt.com/products/sixwings",
-  "dailyRank": 8
- }
+ {"name":"Featurebase","tagline":"All your customer-facing tools in one place","upvotes":264,"topics":["Customer Success","Customer Communication","SaaS"],"url":"https://www.producthunt.com/products/featurebase","dailyRank":1},
+ {"name":"Human Context MCP","tagline":"Insights & icebreakers for every contact from Socialprofiler","upvotes":235,"topics":["Email","Sales","Meetings"],"url":"https://www.producthunt.com/products/socialprofiler","dailyRank":2},
+ {"name":"Gemini 4 Live & Live Translate","tagline":"Faster live voice AI and speech translation in 70+ languages","upvotes":225,"topics":["Artificial Intelligence"],"url":"https://www.producthunt.com/products/gemini-6","dailyRank":3},
+ {"name":"OpenPencil","tagline":"Open-source, self-hostable Figma-compatible design workspace","upvotes":218,"topics":["Design Tools","Open Source","Artificial Intelligence"],"url":"https://www.producthunt.com/products/openpencil-2","dailyRank":4},
+ {"name":"axel.md","tagline":"Agent orchestration in the terminal, designed for Rex","upvotes":147,"topics":["Productivity","Open Source","Developer Tools"],"url":"https://www.producthunt.com/products/axel-3","dailyRank":5},
+ {"name":"Motn 2.0","tagline":"Make video ads in Claude & ChatGPT, edit them on a canvas","upvotes":128,"topics":["Marketing","Artificial Intelligence","Video"],"url":"https://www.producthunt.com/products/motn-ai","dailyRank":6},
+ {"name":"SubQ Savant","tagline":"A 4M-token reasoning model for long documents and code","upvotes":111,"topics":["Artificial Intelligence"],"url":"https://www.producthunt.com/products/subq-savant","dailyRank":7},
+ {"name":"Index for Mac","tagline":"A Finder that finds things for you","upvotes":97,"topics":["Mac","Productivity","Artificial Intelligence"],"url":"https://www.producthunt.com/products/unite-for-macos","dailyRank":8}
 ]
