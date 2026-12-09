@@ -1,10 +1,98 @@
 [
- {"name":"Featurebase","tagline":"All your customer-facing tools in one place","upvotes":264,"topics":["Customer Success","Customer Communication","SaaS"],"url":"https://www.producthunt.com/products/featurebase","dailyRank":1},
- {"name":"Human Context MCP","tagline":"Insights & icebreakers for every contact from Socialprofiler","upvotes":235,"topics":["Email","Sales","Meetings"],"url":"https://www.producthunt.com/products/socialprofiler","dailyRank":2},
- {"name":"Gemini 4 Live & Live Translate","tagline":"Faster live voice AI and speech translation in 70+ languages","upvotes":225,"topics":["Artificial Intelligence"],"url":"https://www.producthunt.com/products/gemini-6","dailyRank":3},
- {"name":"OpenPencil","tagline":"Open-source, self-hostable Figma-compatible design workspace","upvotes":218,"topics":["Design Tools","Open Source","Artificial Intelligence"],"url":"https://www.producthunt.com/products/openpencil-2","dailyRank":4},
- {"name":"axel.md","tagline":"Agent orchestration in the terminal, designed for Rex","upvotes":147,"topics":["Productivity","Open Source","Developer Tools"],"url":"https://www.producthunt.com/products/axel-3","dailyRank":5},
- {"name":"Motn 2.0","tagline":"Make video ads in Claude & ChatGPT, edit them on a canvas","upvotes":128,"topics":["Marketing","Artificial Intelligence","Video"],"url":"https://www.producthunt.com/products/motn-ai","dailyRank":6},
- {"name":"SubQ Savant","tagline":"A 4M-token reasoning model for long documents and code","upvotes":111,"topics":["Artificial Intelligence"],"url":"https://www.producthunt.com/products/subq-savant","dailyRank":7},
- {"name":"Index for Mac","tagline":"A Finder that finds things for you","upvotes":97,"topics":["Mac","Productivity","Artificial Intelligence"],"url":"https://www.producthunt.com/products/unite-for-macos","dailyRank":8}
+ {
+  "name": "Buffy by Freebuff",
+  "tagline": "Your 100% free, unlimited personal AI assistant",
+  "upvotes": 408,
+  "topics": [
+   "Productivity",
+   "Artificial Intelligence",
+   "Vibe coding"
+  ],
+  "url": "https://www.producthunt.com/products/freebuff-2",
+  "dailyRank": 1
+ },
+ {
+  "name": "Evals by Agnost AI",
+  "tagline": "Evals that maintain themselves for AI agents",
+  "upvotes": 365,
+  "topics": [
+   "Analytics",
+   "Developer Tools",
+   "Artificial Intelligence"
+  ],
+  "url": "https://www.producthunt.com/products/agnost-ai",
+  "dailyRank": 2
+ },
+ {
+  "name": "Concourse",
+  "tagline": "Build proactive finance AI agents on your own data",
+  "upvotes": 309,
+  "topics": [
+   "Artificial Intelligence",
+   "Finance",
+   "Accounting"
+  ],
+  "url": "https://www.producthunt.com/products/concourse-2",
+  "dailyRank": 3
+ },
+ {
+  "name": "MagicOS by Magic Patterns",
+  "tagline": "The alternative to Claude Design",
+  "upvotes": 258,
+  "topics": [
+   "Design Tools",
+   "Developer Tools",
+   "Artificial Intelligence"
+  ],
+  "url": "https://www.producthunt.com/products/magicpatterns",
+  "dailyRank": 4
+ },
+ {
+  "name": "OfinTech Desk 2.0",
+  "tagline": "Open-source accounting desk that computes on your ledger",
+  "upvotes": 172,
+  "topics": [
+   "Open Source",
+   "Fintech",
+   "Artificial Intelligence"
+  ],
+  "url": "https://www.producthunt.com/products/ofintech-desk",
+  "dailyRank": 5
+ },
+ {
+  "name": "Trigger.dev: Agent observability",
+  "tagline": "See why your AI agent failed, fix it, and replay the run",
+  "upvotes": 158,
+  "topics": [
+   "Open Source",
+   "Developer Tools",
+   "Artificial Intelligence"
+  ],
+  "url": "https://www.producthunt.com/products/trigger-dev",
+  "dailyRank": 6
+ },
+ {
+  "name": "Mo for Pull Requests",
+  "tagline": "Catch bugs before merge with automated PR tests",
+  "upvotes": 136,
+  "topics": [
+   "Software Engineering",
+   "Developer Tools",
+   "Artificial Intelligence"
+  ],
+  "url": "https://www.producthunt.com/products/momentic-3",
+  "dailyRank": 7
+ },
+ {
+  "name": "Makelead",
+  "tagline": "AI sales rep that books meetings for you",
+  "upvotes": 134,
+  "topics": [
+   "Sales",
+   "SaaS",
+   "Artificial Intelligence"
+  ],
+  "url": "https://www.producthunt.com/products/makelead",
+  "dailyRank": 8
+ }
 ]

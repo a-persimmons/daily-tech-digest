@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-08",
-  "date_label": "2026-12-08 · 星期二",
-  "url": "http://blog.codingforjoy.com/daily-tech-digest/%E4%BB%8A%E6%97%A5%E6%8A%80%E6%9C%AF%E7%83%AD%E7%82%B9%E9%80%9F%E8%A7%88_2026-12-08.html",
-  "summary": [
-    "机会卡1：同日爆出 TCP 端口劫持/TeamViewer 漏洞链/IPv6 绕过/DoorDash 2.74 亿泄露，写一个扫本机端口+SSH+远程工具版本的暴露面自查脚本，发 Show HN 收 waitlist。",
-    "机会卡2：学习是否浪费时间吵到 548 评，做一个输入岗位与已会技能、输出 12 周学/不学判断的落地页，几天可上线收邮箱。",
-    "机会卡3：所有软件都免费了 440 评+OpenPencil 开源对标 Figma，列 20 个被开源替代品类的「仍愿付费人群」对照清单，挑 1 个做落地页。"
-  ]
+ "date": "2026-12-09",
+ "date_label": "2026-12-09 · 星期三",
+ "url": "http://blog.codingforjoy.com/daily-tech-digest/%E4%BB%8A%E6%97%A5%E6%8A%80%E6%9C%AF%E7%83%AD%E7%82%B9%E9%80%9F%E8%A7%88_2026-12-09.html",
+ "summary": [
+  "研究者抗议限制 LLM 做密码学研究（334▲/122💬），Anthropic 同日两次改使用政策——机会：3 个开源模型 × 20 个密码学任务的「拒答率实测」对照页，2–3 天可做完。",
+  "HashiCorp CI 安全通告 778▲/333💬 + 澳洲邮政 500 万泄露——机会：一条命令扫 .github/workflows 的 pwn-request 高危组合并给修复 diff，先在 20 个热门仓库跑公开报告。",
+  "Cloudflare R2 宣布 2027 调价（204▲/104💬），评论区全在问「明年多付多少」——机会：纯前端单页，用真实访问量对比 S3/R2/B2/GCS 年度总价。"
+ ]
 }
