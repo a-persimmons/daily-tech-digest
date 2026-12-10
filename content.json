@@ -1,91 +1,82 @@
 {
- "date": "2026-12-09",
- "note_hf": "注：2026-12-09 当日批次已发布，官方 API 直连 date=2026-12-09 共 41 篇，按 upvotes 降序取前 12（合计 344 票，Top ZGCM-1.5-27B 61▲）。",
+ "date": "2026-12-10",
+ "note_hf": "注：2026-12-10 当日批次已发布，官方 API 直连 date=2026-12-10 共 34 篇，按 upvotes 降序取前 12（合计 450 票，Top PsyPhys-Bench 107▲）。",
  "hero": [
   {
-   "url": "https://news.ycombinator.com/item?id=50813672",
-   "meta": "机会卡 1/3 · 人群：做密码分析/协议审计的独立研究者与小团队 · 信号：「一份加密的呐喊」反对限制 LLM 做密码研究（334▲/122💬）+ Anthropic 同日两次改使用政策（159▲/98💬）+ NSA 担忧 AI 威胁数字安全 + GH 本地推理多款在榜（magnitude +1409★、basalt +618★）",
-   "title": "云端模型开始拒答正当的密码学研究，但没人测过「本地模型到底答不答」",
-   "zh": "人群：做密码分析、协议审计、CTF 出题的安全研究者与小团队。痛点：当日 334▲/122💬 的「一份加密的呐喊」直接控诉限制 LLM 做密码学研究，Anthropic 同日两次更新使用政策（159▲/98💬），NSA 也在担心 AI 威胁数字安全——正当研究被云端策略拦在门外。现有凑合：换个模型试运气，或本地装个 Ollama 跑一遍，答不上来也分不清是能力不足还是被拒答。缺口：没有一份「哪些开源模型在标准密码学任务上会拒答、拒答率多少」的实测对照。最小验证动作：挑 3 个开源权重模型 × 20 个公开密码学任务（如已知弱曲线攻击复现），记录拒答/答错/答对三分类，做一页对照表 + 一键 Docker 环境，发 Show HN 收 waitlist，2–3 天可完成。"
+   "url": "https://news.ycombinator.com/item?id=50822944",
+   "meta": "机会卡 1/3 · 人群：给公司选 AI 供应商的技术决策者与中小团队采购 · 信号：「凭什么把 AI 高管当回事」786▲/732💬（全窗讨论最多）+ Amodei 批准盗版 500 万本书 910▲/502💬 + 路透民调黄仁勋转负 117▲/169💬 + AI 用水电 239▲/255💬",
+   "title": "采购 AI 时只有 benchmark 和销售的话，没人记录「这家公司说过的话兑现过吗」",
+   "zh": "人群：要给公司选 AI 供应商的技术负责人与中小团队采购。痛点：当日全窗讨论最多的一帖直接问「凭什么把 AI 高管当回事」（786▲/732💬），同日诉讼文件曝 Amodei 批准从 LibGen 下载 500 万本书（910▲/502💬），路透民调显示美国人对黄仁勋转负（117▲/169💬）——采购时除了榜单和 demo，没有任何「这家公司说过的话兑现过没有」的记录。现有凑合：看 demo、看跑分、听销售，出事再临时搜新闻。缺口：一份按供应商维护的「公开承诺 vs 实际行为」对照表，含定价改动、隐私政策变更、诉讼与盗版记录，带时间线。最小验证动作：手工整理 5 家主流 AI 供应商近 12 个月的承诺与现实各 3 条，做成一页可筛选表格先发自己圈子，再发 HN 收 50 个 waitlist 反馈，2 天可完成。"
   },
   {
-   "url": "https://news.ycombinator.com/item?id=50807594",
-   "meta": "机会卡 2/3 · 人群：每天合并外部 PR 的开源 maintainer 与平台工程师 · 信号：HashiCorp CI 系统安全通告 778▲/333💬 + 澳洲邮政 500 万客户数据被访问 168▲/84💬 + GH Decepticon 红队 agent +714★",
-   "title": "「CI 被攻破」上了 778 分，但查自己 workflow 有没有 pwn-request 还得靠人眼",
-   "zh": "人群：维护开源仓库、每天合并外部 PR 的 maintainer 与平台工程师。痛点：HashiCorp 当日发布 CI 系统安全通告（778▲/333💬），澳洲邮政 500 万客户数据被访问（168▲/84💬）；多数事故入口是 CI 里被忽略的权限与触发条件，而 SCA 工具只查依赖不查 workflow 逻辑。现有凑合：Dependabot 与代码扫描只管依赖，workflow 靠人工 review，出事再翻日志。缺口：一条命令把 pull_request_target、secrets 引用、未锁 SHA 的第三方 action 拼成风险清单，并给出最小修复 diff。最小验证动作：写个扫描脚本或 GH Action 扫 .github/workflows 输出「高危组合 + 建议 diff」，先在 20 个热门开源仓库跑出公开报告，发 HN 引流收 waitlist，几天可完成。"
+   "url": "https://news.ycombinator.com/item?id=50823972",
+   "meta": "机会卡 2/3 · 人群：把生产环境全押在一家 VPS/PaaS 的小团队与独立开发者 · 信号：Hetzner 威胁封掉 BetterStack 197▲/187💬 + LibreOffice 因欧洲警惕美科技激增 541▲/203💬 + 美国草案限制开放权重 297▲/181💬",
+   "title": "托管商能一夜 lock out 你，但没人算过「真换一家要停多久」",
+   "zh": "人群：把生产环境全押在一家 VPS/PaaS 上的小团队与独立开发者。痛点：Hetzner 当日威胁要封掉 BetterStack（197▲/187💬）——托管商可以毫无预警切断账号，数据和业务一起停；同窗口 LibreOffice 因欧洲警惕美科技而下载与捐款激增（541▲），说明「不信任单一供应商」已经从情绪变成迁移行为。现有凑合：做数据备份，却从没演练过换一家要停多久，DNS、证书、webhook、队列全凭记忆。缺口：一份按依赖项列出的退出预案，每项写清导出方式、恢复时间目标、替代方案与切换成本。最小验证动作：做一个纯前端自查表（勾依赖→生成迁移清单与预估停机小时数），内置 Hetzner、Supabase、Vercel 三家的导出步骤，发 HN 与 r/selfhosted，2 天上线。"
   },
   {
-   "url": "https://news.ycombinator.com/item?id=50809372",
-   "meta": "机会卡 3/3 · 人群：跑图片/视频站与被出口流量费咬过的独立开发者 · 信号：Cloudflare R2 2027 调价 204▲/104💬（定价变动引发账单焦虑）+ Cloudflare CLI 1.0 上榜 + GH 基础设施老面孔（helm/prometheus/loki/harbor）同日回归",
-   "title": "存储厂商一改定价，你的账单只能靠猜——拿真实访问日志算一遍的工具有空位",
-   "zh": "人群：跑图片/视频站、做备份或 AI 推理缓存的独立开发者与小团队。痛点：Cloudflare R2 当日宣布 2027 年调整定价（204▲/104💬），评论区全在问「那我明年到底多付多少」；各家出口费、请求费、最小存储期规则不同，官网计算器只算自家。现有凑合：Excel 手算、照价格表估、干脆不迁移继续被咬。缺口：输入真实的对象数/月出流量/请求分布，一次给出 S3、R2、B2、GCS 的年度总价与迁移成本对比。最小验证动作：做一个纯前端单页计算器（参数即各家价目表），把 R2 新旧价差做成默认示例，发 HN 与 r/selfhosted 收反馈，2 天可上线。"
+   "url": "https://news.ycombinator.com/item?id=50825765",
+   "meta": "机会卡 3/3 · 人群：被系统内置广告与遥测困扰的 Windows 个人用户与小团队 IT · 信号：Win11 纸牌塞广告、19.99 美元/年去广告 523▲/365💬 + Olo 承 BeOS 精神的 Linux 桌面 387▲/187💬",
+   "title": "连纸牌都要看广告，但关掉系统广告与遥测仍要一项项翻设置",
+   "zh": "人群：被系统内置广告与遥测困扰的 Windows 个人用户与小团队 IT。痛点：Windows 11 的纸牌游戏当日被曝塞广告、要 19.99 美元/年才能去掉（523▲/365💬）；开始菜单推荐、锁屏推广、遥测开关散落在十几处，关完一次系统更新又回来。现有凑合：逐个翻设置、抄网上零散的注册表片段、装来路不明的第三方优化工具，副作用不明也不可回滚。缺口：一份「广告 + 遥测」开关清单加可回滚脚本，逐项标注对应注册表键与副作用，并能导出前后对比。最小验证动作：写 PowerShell 脚本覆盖 20 个开关（支持导出与一键回滚），在干净 Win11 虚拟机上跑前跑后截图对比，发 r/Windows11 与 HN 收 issue，2 天可完成。"
   }
  ],
  "insights": [
   {
-   "title": "AI 治理开始碰到研究者手里那把刀",
+   "title": "AI 供应商的「可信度」正从软话题变成采购硬指标",
+   "src": "HN × Product Hunt × Hugging Face",
+   "text": "HN 全窗讨论最多的是「凭什么把 AI 高管当回事」（786▲/732💬），同日诉讼文件曝 Amodei 批准盗版 500 万本书（910▲/502💬）；PH 前四里三个在卖可验证的委派（Viktor Jobs 324▲ 委派结果、Lenz 314▲ 当第二双眼睛、Vevos 136▲ 给 agent 剧本并证明它照做）；HF 同日一批 agent 评测基准（Spec2Repo 23▲、MedSWE-Bench 15▲、TWMI-Bench 30▲）。三个源都在问同一件事：怎么证明它做到了它说的。可验证假设：一个月内会出现「AI 供应商承诺兑现记录」类公开数据页，并被采购方引用。本周动作：抓 5 家主流 AI 供应商近 12 个月的公告与负面新闻，手工标出 15 条「承诺 vs 现实」，做一页静态站看回访与转发。"
+  },
+  {
+   "title": "换锁与换供应商是同一条线：控制权正在往个人这边挪",
    "src": "HN × GitHub × Product Hunt",
-   "text": "密码学研究者公开抗议限制 LLM 用于密码分析（334▲/122💬），Anthropic 同日两次更新使用政策（159▲/98💬），NSA 也在警告 AI 威胁数字安全；GitHub 上本地推理继续霸榜（magnitude +1409★、basalt +618★、unsloth +465★），PH 榜首 Buffy 直接打「100% 免费不限量」。可验证假设：把敏感研究迁到本地开源模型的需求，会在一个月内催生「拒答率实测」类内容与工具。本周动作：在自己机器上跑 3 个开源模型做 10 个安全任务，记录拒答次数，写成对比帖发 HN 看讨论量。"
+   "text": "NSA 主导后量子标准被质疑（1012▲/402💬 分数第一）与「多数币种一个区块内即可量子攻破 ECC」（163▲/186💬）同日上榜，法国法案拟对 Monero 用户判刑五年（233▲/221💬）；Hetzner 威胁封号（197▲/187💬）与 LibreOffice 激增（541▲）说明账号和标准都可能被单方面收走。GitHub 侧本地化继续霸榜：magnitude（+1598★ 跨 GPU/内存/SSD 推理）、locally-uncensored（+504★ 本地 AI 工作室）、unsloth（+344★）。可验证假设：一个季度内「后量子迁移清单」与「供应商退出预案」会成为小团队的两份刚需文档。本周动作：给自己的域名与主要依赖各做一份算法/供应商清单，数出需要改动的条目，写成帖子看讨论量。"
   },
   {
-   "title": "agent 从「能跑」进入「可观测 + 可评测」",
-   "src": "Product Hunt × GitHub × Hugging Face",
-   "text": "PH 前 13 有 5 个 agent 工程质量工具：Evals by Agnost（365▲）、Trigger.dev agent observability（158▲ 看失败原因并重放）、Mo for PRs（136▲）、Exaflop（115▲ 自校验集群）、Callhome（114▲ webhook 测试）；HF 同日 RSI-Exam 1.0（36▲ 用可执行研究测自我改进）、ReVISE（14▲ 迭代纠错）；GH 上 chrome-devtools-mcp（+398★）、OpenCLI（+575★）给 agent 补眼睛和手。可验证假设：两周内「失败快照→最小复现用例」会成为 agent 工具的标配能力，而不是靠人写。本周动作：让一个 agent 跑一个必定失败的任务，把日志手工转成一条可重放的测试，记录耗时与卡点。"
-  },
-  {
-   "title": "「AI 与人」成每日固定栏目，但没人把它变成可执行的判断",
-   "src": "HN × Hugging Face × Product Hunt",
-   "text": "高德纳讲座「Claude 与 TAOCP」（849▲/563💬 讨论最多）、Ask HN 职业倦怠（847▲/460💬）、「AI 让我放弃开发生涯」（99💬）、「反 AI 的动机」（265💬）同日占满热榜；HF 侧 ZGCM-1.5-27B（61▲）在问后训练刷榜的天花板，等于从另一头问「人的位置」。可验证假设：读者愿意为「我这半年该学什么、该放手什么」的量化判断付小额费用，而不是再看一篇观点长文。本周动作：把三条热帖评论抓下来聚类出 5 个具体担忧，做一页问卷，去两个社区收 50 份回答验证付费意愿。"
+   "title": "安全债按周兑付，入口从依赖包转向没人看的默认配置",
+   "src": "HN × GitHub",
+   "text": "HashiCorp 确认 HCP Terraform 遭未授权访问（458▲/159💬）、Cisco Secure Email Gateway 未认证 root RCE 在野利用（169▲/67💬）、.NET Framework 未认证 RCE（221▲/89💬）、Backblaze 追踪像素把文件名发给 LinkedIn（276▲/65💬）挤在同一窗口；GitHub 上红队 agent Decepticon 冲到 +601★。共同点不是依赖包被投毒，而是被忽略的默认配置与外发行为。可验证假设：把「默认配置风险」做成一条命令能跑的检查清单，比再做一个 SCA 扫描器更容易被采用。本周动作：给自己三个项目的 CI、反向代理、第三方脚本各查一遍默认值，记录 10 条真实发现并发帖。"
   }
  ],
  "gh_tr": {
-  "ChromeDevTools/chrome-devtools-mcp": "面向编码 agent 的 Chrome 开发者工具 MCP",
-  "helm/helm": "Kubernetes 包管理器",
-  "RinDig/icm-architect": "Agent 技能：把任何流程/想法/问题设计成 ICM 工作区（用目录结构当 agent 架构），或把现有文件夹重构成一个",
-  "ruvnet/ruflo": "最早的 agent harness：部署多智能体蜂群、编排自主工作流、构建对话式 AI 系统，含自适应记忆、自学习、联邦、向量 RAG 与 Claude Code/Codex 原生集成",
-  "prettier/prettier": "有主见的代码格式化工具",
-  "fluxcd/flux2": "开放、可扩展的 Kubernetes 持续交付方案（GitOps Toolkit 驱动）",
-  "rohitg00/ai-engineering-from-scratch": "从零学 AI 工程：学会它、做出来、再交付给别人",
-  "thesysdev/openui": "生成式 UI 的开放标准",
-  "elastic/elasticsearch": "免费开源的分布式 RESTful 搜索引擎",
-  "nodejs/node": "Node.js JavaScript 运行时",
   "magnitudedev/magnitude": "开源推理引擎：把模型铺到 GPU、内存与 SSD 上，让普通 Mac/PC 也能跑（Apple Silicon/NVIDIA/AMD/Intel/纯 CPU 皆可）",
+  "hindsightai/hindsight": "Agent 记忆，而且会学习",
   "BitterSecurity/Decepticon": "红队向的自主黑客 agent",
+  "PurpleDoubleD/locally-uncensored": "一站式本地 AI 工作室：对话、图像与视频生成、编码 agent 合在一个免费开源桌面应用里（Windows/Linux，无需 Docker/终端/云）",
+  "ruvnet/ruflo": "最早的 agent harness：部署多智能体蜂群、编排自主工作流、构建对话式 AI 系统，含自适应记忆、自学习、联邦、向量 RAG 与 Claude Code/Codex/Hermes 原生集成",
   "unslothai/unsloth": "本地运行与训练 LLM/扩散模型的 UI，支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等",
+  "langbot-app/LangBot": "生产级多平台智能机器人开发平台：工作流、Agent、知识库编排、插件系统，覆盖 Discord/Slack/LINE/Telegram/微信/飞书/钉钉/QQ/Matrix",
+  "ethanplusai/sellbird": "开源外呼平台（原名 Harvey）：跑在你自己的 Claude 或 ChatGPT 订阅上，找公司与决策人、验证邮箱、写个性化冷邮件、发送并处理回复",
+  "XiaomingX/ai-money-maker-handbook": "AI 副业赚钱大集合：用 AI 做副业项目、赚额外收益",
+  "elastic/elasticsearch": "免费开源的分布式 RESTful 搜索引擎",
   "rancher/rancher": "完整的容器管理平台",
-  "goharbor/harbor": "CNCF 毕业项目：带策略、RBAC、漏洞扫描与签名的开源容器仓库",
-  "zeux/meshoptimizer": "网格优化库：让网格更小、渲染更快",
-  "jesdga95/basalt": "针对 NVIDIA Blackwell 优化的本地推理引擎",
-  "prometheus/prometheus": "Prometheus 监控系统与时序数据库",
-  "grafana/loki": "像 Prometheus，但用于日志",
-  "jackwener/OpenCLI": "把任何网站变成 CLI，替 AI agent（Claude Code/Cursor/MCP）自动化已登录的 Chrome；内置 170+ 站点适配器",
-  "andrewyng/openworker": "日常工作的桌面 agent 应用，外加自建 AI 应用的 Harness SDK（本地优先、动作需审批、留审计）"
+  "mksglu/context-mode": "免费本地插件：把工具输出挡在编码 agent 的上下文窗口之外，沙箱 + SQLite FTS5 检索，上下文体积减少 99%，零遥测"
  },
- "gh_summary": "<p>GH 今日 21 条，主线是「agent 的地基」：icm-architect（+1709★ 用目录结构当 agent 架构）、magnitude（+1409★ 跨 GPU/内存/SSD 推理）、openui（+1187★ 生成式 UI 标准）、Decepticon（+714★ 红队 agent）、OpenCLI（+575★ 把网站变 CLI）。</p><p>本地推理继续在榜（basalt +618★、unsloth +465★）；运维栈老面孔同日回归：helm、flux2、prometheus、loki、harbor，说明 AI 之外的长期需求仍在。</p><p><b>可切入口：</b>agent 工具链在拼「看得见、能回放」，垂直场景的失败回放小工具是单人可做的窄缝。</p>",
+ "gh_summary": "<p>GH 今日 12 条，主线是「把模型搬回自己机器」：magnitude（+1598★ 跨 GPU/内存/SSD 推理）、locally-uncensored（+504★ 本地 AI 工作室）、unsloth（+344★ 本地训练与推理 UI）。</p><p>第二条是 agent 的记忆与上下文：hindsight（+1573★ 会学习的 agent 记忆）、ruflo（+465★ agent harness）、context-mode（+114★ 把工具输出挤出上下文窗口 99%），外加红队 agent Decepticon（+601★）。</p><p><b>可切入口：</b>本地推理与上下文瘦身都还得自己拼，一份「任务 × 硬件 × 上下文开销」的实测对照仍有空位。</p>",
  "ph_tr": {
-  "Buffy by Freebuff": "100% 免费、不限量的个人 AI 助手",
-  "Evals by Agnost AI": "会自我维护的 agent 评测（evals）",
-  "Concourse": "在你自己的数据上搭建主动式财务 AI agent",
-  "MagicOS by Magic Patterns": "Claude Design 的替代方案",
-  "OfinTech Desk 2.0": "开源会计工作台：直接在你的账簿上计算",
-  "Trigger.dev: Agent observability": "看清 agent 为什么失败、修好并重放那次运行",
-  "Mo for Pull Requests": "用自动化的 PR 测试在合并前抓住 bug",
-  "Makelead": "替你约会议的 AI 销售代表"
+  "Solid": "把「自主」拉满，替你跑整个业务",
+  "Viktor Jobs": "委派结果，而不是任务",
+  "Lenz": "给你的 ChatGPT 与 Claude 产出当第二双眼睛",
+  "Switch AI": "你的 AI agent 现在是 Slack / Teams 里的队友",
+  "Mistral Crashtral": "Mistral 的物理模型，做正面碰撞仿真",
+  "Nano Banana 3": "谷歌图像模型，8K 输出、透明通道与图层",
+  "Vevos": "给 AI agent 一本剧本，并给出它照做了的证明",
+  "Cora by Canva": "Canva 的 AI agent，直接构建出可完整编辑的整套项目"
  },
- "ph_summary": "<p>PH 12-08 榜：Buffy by Freebuff（100% 免费不限量的个人 AI 助手，408▲）登顶，「免费」再成最强钩子；Evals by Agnost AI（自维护的 agent 评测，365▲）第二，Concourse（自有数据上跑财务 agent，309▲）第三。</p><p>agent 工程质量化成密集赛道：Trigger.dev（158▲ 看失败原因并重放）、Mo for PRs（136▲ 合并前自动测）、Weave Code Max（120▲ 每月 10 美元编程 agent）、Exaflop（115▲ 自校验集群）、Callhome（114▲ webhook 测试）。</p><p><b>可切入口：</b>「把线上失败转成可重放用例」仍靠人手写，是当天最窄也最实的缝。</p>",
+ "ph_summary": "<p>PH 12-09 榜：Solid（364▲）、Viktor Jobs（324▲ 委派结果而非任务）、Lenz（314▲ 给 AI 产出当第二双眼睛）、Switch AI（309▲ agent 进 Slack/Teams）占据前四。</p><p>主线是「给 agent 加证明」：Vevos（136▲ 给 agent 剧本并证明它照做）、Lenz、Viktor 都在卖可审计的委派；纯能力展示（Mistral 碰撞仿真 180▲、Nano Banana 3 的 8K 出图 158▲）票数反而落在后半。</p><p><b>可切入口：</b>「证明 agent 按你说的做了」每家各做一套，缺通用留痕格式，是当天最窄的缝。</p>",
  "hf_tr": {
-  "2612.09708": "ZGCM-1.5-27B：完全开放的后训练「刷榜增益与极限」研究",
-  "2612.12517": "早说晚定：全双工语音模型里边想边说的锚点-产出架构",
-  "2612.11712": "Code Any Shape：从单张图像前馈生成 3D 程序",
-  "2612.12838": "RSI-Exam 1.0：用可执行研究评测递归自我改进",
-  "2612.13005": "MetroMesh：从稀疏航拍视图生成城市网格（几何锚定的掩码体素补全）",
-  "2612.11880": "EdenLive：以任意视觉参考做实时生成式渲染",
-  "2612.09310": "ECOS：探索校准的在线策略自蒸馏",
-  "2612.13700": "WearAct：流式、高质量、可交互的视频虚拟试穿",
-  "2612.00568": "无处不在的量化：旋转傅里叶替代梯度",
-  "2612.09718": "DexWAM：从第一视角人类数据学习通用灵巧世界动作模型",
-  "2612.11717": "PointSplatV2：基于查询的前馈 4D 高斯重建",
-  "2612.01887": "ReViSE：从专家干预到纠错式视觉监督的迭代策略提升"
+  "2612.13820": "PsyPhys-Bench：视觉语言模型能否感知心理与生理状态？",
+  "2612.11844": "Coding2Anything：从代码生成任意形态",
+  "2612.15097": "WeMM-Embedding-Omni：把嵌入能力推向跨模态、跨任务、跨语言",
+  "2612.11463": "CausalViT：百万 token 规模的原生因果视觉编码器",
+  "2612.13082": "OpticsLab：LLM agent 能跑实验室实验吗？",
+  "2612.13699": "TWMI-Bench：跨多图的主动视觉 agent 基准",
+  "2612.14240": "SAMTok-v2：带大规模稠密定位数据的灵活提示式物体 tokenizer",
+  "2612.00978": "Kairos3.2：以可控性为中心的世界-动作预训练规模化",
+  "2612.13254": "Spec2Repo：从行为规格生成软件的编码 agent 基准",
+  "2612.11116": "ClickWise：从「目标存在」到「可操作性」的 GUI grounding",
+  "2612.15486": "CROSSBOW：建在冻结权重上的高效交叉门控 4D 表示精修",
+  "2612.01540": "MedSWE-Bench：生物医学软件工程 agent 基准"
  },
- "papers_summary": "<p>HF 12-09 批次 41 篇，取 12 合计 344 票，量级回落（榜首 61▲）。主线是「评测与自我改进」：ZGCM-1.5-27B（61▲ 后训练刷榜能涨多少）、RSI-Exam 1.0（36▲ 用可执行研究测自我改进）、ECOS（20▲ 在线策略自蒸馏）、ReViSE（14▲ 纠错式视觉监督）。</p><p>生成侧仍有干货：Code Any Shape（38▲ 单图生成 3D 程序）、MetroMesh（33▲ 稀疏航拍生成城市网格）、EdenLive（28▲ 任意参考实时渲染）、WearAct（19▲ 流式虚拟试穿）。</p><p><b>可切入口：</b>「后训练刷榜的增益上限」单人可在小模型上复现，公开对照数据比再发观点更有价值。</p>"
+ "papers_summary": "<p>HF 12-10 批次 34 篇取 12，合计 450 票，榜首 PsyPhys-Bench（107▲ 测视觉语言模型感知心理与生理状态）一枝独秀。</p><p>主线是 agent 评测基准批量出现：OpticsLab（37▲ 测 agent 能否跑实验室实验）、TWMI-Bench（30▲ 多图主动视觉）、Spec2Repo（23▲ 从行为规格生成软件）、MedSWE-Bench（15▲ 生物医学软件工程）、ClickWise（22▲ GUI 可操作性）；感知侧有 WeMM-Embedding-Omni（41▲ 跨模态嵌入）、CausalViT（40▲ 百万 token 因果视觉编码器）。</p><p><b>可切入口：</b>基准正从论文变成基础设施，把某个垂直行业流程做成可执行基准，比再训一个模型更容易被引用。</p>"
 }

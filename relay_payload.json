@@ -1,10 +1,10 @@
 {
- "date": "2026-12-09",
- "date_label": "2026-12-09 · 星期三",
- "url": "http://blog.codingforjoy.com/daily-tech-digest/%E4%BB%8A%E6%97%A5%E6%8A%80%E6%9C%AF%E7%83%AD%E7%82%B9%E9%80%9F%E8%A7%88_2026-12-09.html",
+ "date": "2026-12-10",
+ "date_label": "2026-12-10 · 星期四",
+ "url": "http://blog.codingforjoy.com/daily-tech-digest/%E4%BB%8A%E6%97%A5%E6%8A%80%E6%9C%AF%E7%83%AD%E7%82%B9%E9%80%9F%E8%A7%88_2026-12-10.html",
  "summary": [
-  "研究者抗议限制 LLM 做密码学研究（334▲/122💬），Anthropic 同日两次改使用政策——机会：3 个开源模型 × 20 个密码学任务的「拒答率实测」对照页，2–3 天可做完。",
-  "HashiCorp CI 安全通告 778▲/333💬 + 澳洲邮政 500 万泄露——机会：一条命令扫 .github/workflows 的 pwn-request 高危组合并给修复 diff，先在 20 个热门仓库跑公开报告。",
-  "Cloudflare R2 宣布 2027 调价（204▲/104💬），评论区全在问「明年多付多少」——机会：纯前端单页，用真实访问量对比 S3/R2/B2/GCS 年度总价。"
+  "AI 供应商尽调：HN 786▲/732💬 质疑 AI 高管、910▲ 曝 Amodei 批准盗版 500 万本书——手工整理 5 家供应商「承诺 vs 现实」各 3 条做成可筛选表格，2 天可发。",
+  "托管商退出预案：Hetzner 威胁封号 197▲/187💬——做纯前端自查表，勾依赖即生成迁移清单与预估停机时长，内置 Hetzner/Supabase/Vercel 导出步骤。",
+  "Win11 广告开关：纸牌塞广告要 19.99 美元/年才去掉（523▲/365💬）——写 PowerShell 覆盖 20 个广告/遥测开关并支持一键回滚，虚拟机前后对比截图发 HN。"
  ]
 }

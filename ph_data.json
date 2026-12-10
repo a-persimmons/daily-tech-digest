@@ -1,98 +1,94 @@
 [
  {
-  "name": "Buffy by Freebuff",
-  "tagline": "Your 100% free, unlimited personal AI assistant",
-  "upvotes": 408,
+  "name": "Solid",
+  "tagline": "Autonomymaxxing your business.",
+  "upvotes": 364,
   "topics": [
-   "Productivity",
-   "Artificial Intelligence",
-   "Vibe coding"
+   "YouTube"
   ],
-  "url": "https://www.producthunt.com/products/freebuff-2",
+  "url": "https://www.producthunt.com/products/solid-3",
   "dailyRank": 1
  },
  {
-  "name": "Evals by Agnost AI",
-  "tagline": "Evals that maintain themselves for AI agents",
-  "upvotes": 365,
+  "name": "Viktor Jobs",
+  "tagline": "Delegate outcomes, not tasks",
+  "upvotes": 324,
   "topics": [
-   "Analytics",
-   "Developer Tools",
-   "Artificial Intelligence"
-  ],
-  "url": "https://www.producthunt.com/products/agnost-ai",
-  "dailyRank": 2
- },
- {
-  "name": "Concourse",
-  "tagline": "Build proactive finance AI agents on your own data",
-  "upvotes": 309,
-  "topics": [
-   "Artificial Intelligence",
-   "Finance",
-   "Accounting"
-  ],
-  "url": "https://www.producthunt.com/products/concourse-2",
-  "dailyRank": 3
- },
- {
-  "name": "MagicOS by Magic Patterns",
-  "tagline": "The alternative to Claude Design",
-  "upvotes": 258,
-  "topics": [
-   "Design Tools",
-   "Developer Tools",
-   "Artificial Intelligence"
-  ],
-  "url": "https://www.producthunt.com/products/magicpatterns",
-  "dailyRank": 4
- },
- {
-  "name": "OfinTech Desk 2.0",
-  "tagline": "Open-source accounting desk that computes on your ledger",
-  "upvotes": 172,
-  "topics": [
-   "Open Source",
-   "Fintech",
-   "Artificial Intelligence"
-  ],
-  "url": "https://www.producthunt.com/products/ofintech-desk",
-  "dailyRank": 5
- },
- {
-  "name": "Trigger.dev: Agent observability",
-  "tagline": "See why your AI agent failed, fix it, and replay the run",
-  "upvotes": 158,
-  "topics": [
-   "Open Source",
-   "Developer Tools",
-   "Artificial Intelligence"
-  ],
-  "url": "https://www.producthunt.com/products/trigger-dev",
-  "dailyRank": 6
- },
- {
-  "name": "Mo for Pull Requests",
-  "tagline": "Catch bugs before merge with automated PR tests",
-  "upvotes": 136,
-  "topics": [
-   "Software Engineering",
-   "Developer Tools",
-   "Artificial Intelligence"
-  ],
-  "url": "https://www.producthunt.com/products/momentic-3",
-  "dailyRank": 7
- },
- {
-  "name": "Makelead",
-  "tagline": "AI sales rep that books meetings for you",
-  "upvotes": 134,
-  "topics": [
-   "Sales",
+   "Slack",
    "SaaS",
    "Artificial Intelligence"
   ],
-  "url": "https://www.producthunt.com/products/makelead",
+  "url": "https://www.producthunt.com/products/viktor",
+  "dailyRank": 2
+ },
+ {
+  "name": "Lenz",
+  "tagline": "The second pair of eyes for your ChatGPT & Claude work",
+  "upvotes": 314,
+  "topics": [
+   "Productivity",
+   "Writing",
+   "Artificial Intelligence"
+  ],
+  "url": "https://www.producthunt.com/products/lenz-2",
+  "dailyRank": 3
+ },
+ {
+  "name": "Switch AI",
+  "tagline": "Your AI agents are now teammates in Slack or Teams",
+  "upvotes": 309,
+  "topics": [
+   "Open Source",
+   "Developer Tools",
+   "Artificial Intelligence"
+  ],
+  "url": "https://www.producthunt.com/products/switch-11",
+  "dailyRank": 4
+ },
+ {
+  "name": "Mistral Crashtral",
+  "tagline": "Mistral's physics model for frontal crash simulation",
+  "upvotes": 180,
+  "topics": [
+   "Artificial Intelligence"
+  ],
+  "url": "https://www.producthunt.com/products/mistral-7b",
+  "dailyRank": 5
+ },
+ {
+  "name": "Nano Banana 3",
+  "tagline": "Google's image model with 8K output, transparency and layers",
+  "upvotes": 158,
+  "topics": [
+   "Design Tools",
+   "Artificial Intelligence",
+   "Photo editing"
+  ],
+  "url": "https://www.producthunt.com/products/nano-banana-3-6",
+  "dailyRank": 6
+ },
+ {
+  "name": "Vevos",
+  "tagline": "Give your AI agents a playbook, and proof they followed it",
+  "upvotes": 136,
+  "topics": [
+   "Productivity",
+   "Developer Tools",
+   "Artificial Intelligence"
+  ],
+  "url": "https://www.producthunt.com/products/vevos-ai",
+  "dailyRank": 7
+ },
+ {
+  "name": "Cora by Canva",
+  "tagline": "Canva's AI agent that builds whole projects, fully editable",
+  "upvotes": 125,
+  "topics": [
+   "Design Tools",
+   "Artificial Intelligence",
+   "Graphics & Design"
+  ],
+  "url": "https://www.producthunt.com/products/canva",
   "dailyRank": 8
  }
 ]
