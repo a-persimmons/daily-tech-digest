@@ -1,94 +1,10 @@
 [
- {
-  "name": "Solid",
-  "tagline": "Autonomymaxxing your business.",
-  "upvotes": 364,
-  "topics": [
-   "YouTube"
-  ],
-  "url": "https://www.producthunt.com/products/solid-3",
-  "dailyRank": 1
- },
- {
-  "name": "Viktor Jobs",
-  "tagline": "Delegate outcomes, not tasks",
-  "upvotes": 324,
-  "topics": [
-   "Slack",
-   "SaaS",
-   "Artificial Intelligence"
-  ],
-  "url": "https://www.producthunt.com/products/viktor",
-  "dailyRank": 2
- },
- {
-  "name": "Lenz",
-  "tagline": "The second pair of eyes for your ChatGPT & Claude work",
-  "upvotes": 314,
-  "topics": [
-   "Productivity",
-   "Writing",
-   "Artificial Intelligence"
-  ],
-  "url": "https://www.producthunt.com/products/lenz-2",
-  "dailyRank": 3
- },
- {
-  "name": "Switch AI",
-  "tagline": "Your AI agents are now teammates in Slack or Teams",
-  "upvotes": 309,
-  "topics": [
-   "Open Source",
-   "Developer Tools",
-   "Artificial Intelligence"
-  ],
-  "url": "https://www.producthunt.com/products/switch-11",
-  "dailyRank": 4
- },
- {
-  "name": "Mistral Crashtral",
-  "tagline": "Mistral's physics model for frontal crash simulation",
-  "upvotes": 180,
-  "topics": [
-   "Artificial Intelligence"
-  ],
-  "url": "https://www.producthunt.com/products/mistral-7b",
-  "dailyRank": 5
- },
- {
-  "name": "Nano Banana 3",
-  "tagline": "Google's image model with 8K output, transparency and layers",
-  "upvotes": 158,
-  "topics": [
-   "Design Tools",
-   "Artificial Intelligence",
-   "Photo editing"
-  ],
-  "url": "https://www.producthunt.com/products/nano-banana-3-6",
-  "dailyRank": 6
- },
- {
-  "name": "Vevos",
-  "tagline": "Give your AI agents a playbook, and proof they followed it",
-  "upvotes": 136,
-  "topics": [
-   "Productivity",
-   "Developer Tools",
-   "Artificial Intelligence"
-  ],
-  "url": "https://www.producthunt.com/products/vevos-ai",
-  "dailyRank": 7
- },
- {
-  "name": "Cora by Canva",
-  "tagline": "Canva's AI agent that builds whole projects, fully editable",
-  "upvotes": 125,
-  "topics": [
-   "Design Tools",
-   "Artificial Intelligence",
-   "Graphics & Design"
-  ],
-  "url": "https://www.producthunt.com/products/canva",
-  "dailyRank": 8
- }
+ {"name":"Bond","tagline":"The AI manager for your work","upvotes":455,"topics":["Email","Productivity","Artificial Intelligence"],"url":"https://www.producthunt.com/products/bond-12","dailyRank":1},
+ {"name":"Kilo Desktop","tagline":"Run coding agents side by side in one window","upvotes":421,"topics":["Productivity","Open Source","Developer Tools"],"url":"https://www.producthunt.com/products/kilocode","dailyRank":2},
+ {"name":"AI Search Console by Writesonic","tagline":"Search Console for ChatGPT: from mention to conversion","upvotes":215,"topics":["Analytics","Marketing","SEO"],"url":"https://www.producthunt.com/products/writesonic-2","dailyRank":3},
+ {"name":"Ideogram 4.6 Dev","tagline":"Open-weights image editing model you can run on 24 GB","upvotes":177,"topics":["Artificial Intelligence"],"url":"https://www.producthunt.com/products/ideogram","dailyRank":4},
+ {"name":"Tavus PAL Portal","tagline":"In-person AI kiosk that talks, listens and takes orders","upvotes":145,"topics":["Customer Communication","Hardware","Artificial Intelligence"],"url":"https://www.producthunt.com/products/tavus","dailyRank":5},
+ {"name":"Encore","tagline":"Let your agent ship to production in your own cloud","upvotes":141,"topics":["Open Source","Developer Tools","Artificial Intelligence"],"url":"https://www.producthunt.com/products/encore-3","dailyRank":6},
+ {"name":"Ink","tagline":"Remove AI slop from text while keeping facts and meaning.","upvotes":127,"topics":["Writing"],"url":"https://www.producthunt.com/products/ink-9","dailyRank":7},
+ {"name":"Dotmail by OpenAI","tagline":"Give your ChatGPT agent its own email address","upvotes":125,"topics":["Email","Productivity","Artificial Intelligence"],"url":"https://www.producthunt.com/products/openai","dailyRank":8}
 ]

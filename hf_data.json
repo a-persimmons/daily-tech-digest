@@ -1,74 +1,74 @@
 [
- {
-  "id": "2612.13820",
-  "title": "PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?",
-  "upvotes": 107,
-  "publishedAt": "2026-12-08"
- },
- {
-  "id": "2612.11844",
-  "title": "Coding2Anything",
-  "upvotes": 57,
-  "publishedAt": "2026-12-06"
- },
- {
-  "id": "2612.15097",
-  "title": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
-  "upvotes": 41,
-  "publishedAt": "2026-12-09"
- },
- {
-  "id": "2612.11463",
-  "title": "CausalViT: A Native Causal Vision Encoder at Million-Token Scale",
-  "upvotes": 40,
-  "publishedAt": "2026-12-07"
- },
- {
-  "id": "2612.13082",
-  "title": "OpticsLab: Can LLM Agents Run Laboratory Experiments?",
-  "upvotes": 37,
-  "publishedAt": "2026-12-09"
- },
- {
-  "id": "2612.13699",
-  "title": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
-  "upvotes": 30,
-  "publishedAt": "2026-12-08"
- },
- {
-  "id": "2612.14240",
-  "title": "SAMTok-v2: A Flexible-Prompt Object Tokenizer with Dense Grounded Data at Scale",
-  "upvotes": 29,
-  "publishedAt": "2026-12-09"
- },
- {
-  "id": "2612.00978",
-  "title": "Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents",
-  "upvotes": 28,
-  "publishedAt": "2026-12-01"
- },
- {
-  "id": "2612.13254",
-  "title": "Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications",
-  "upvotes": 23,
-  "publishedAt": "2026-12-09"
- },
- {
-  "id": "2612.11116",
-  "title": "ClickWise: From Target Presence to Actionability in GUI Grounding",
-  "upvotes": 22,
-  "publishedAt": "2026-12-08"
- },
- {
-  "id": "2612.15486",
-  "title": "CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction",
-  "upvotes": 21,
-  "publishedAt": "2026-12-09"
- },
- {
-  "id": "2612.01540",
-  "title": "MedSWE-Bench: A Benchmark for Biomedical Software Engineering Agents",
-  "upvotes": 15,
-  "publishedAt": "2026-12-08"
- }
+  {
+    "id": "2612.17246",
+    "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+    "upvotes": 70,
+    "publishedAt": "2026-12-11"
+  },
+  {
+    "id": "2612.14777",
+    "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
+    "upvotes": 67,
+    "publishedAt": "2026-12-11"
+  },
+  {
+    "id": "2612.17172",
+    "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+    "upvotes": 42,
+    "publishedAt": "2026-12-11"
+  },
+  {
+    "id": "2612.17181",
+    "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+    "upvotes": 35,
+    "publishedAt": "2026-12-11"
+  },
+  {
+    "id": "2612.15631",
+    "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+    "upvotes": 29,
+    "publishedAt": "2026-12-11"
+  },
+  {
+    "id": "2612.16321",
+    "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
+    "upvotes": 27,
+    "publishedAt": "2026-12-11"
+  },
+  {
+    "id": "2612.17335",
+    "title": "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval",
+    "upvotes": 24,
+    "publishedAt": "2026-12-11"
+  },
+  {
+    "id": "2612.16984",
+    "title": "Can Coding Agents Build Search Engines?",
+    "upvotes": 22,
+    "publishedAt": "2026-12-11"
+  },
+  {
+    "id": "2612.17346",
+    "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+    "upvotes": 22,
+    "publishedAt": "2026-12-11"
+  },
+  {
+    "id": "2612.14489",
+    "title": "H2-DETR: Hierarchical Hybrid Vision Transformer for Real-Time Object Detection",
+    "upvotes": 22,
+    "publishedAt": "2026-12-11"
+  },
+  {
+    "id": "2612.14377",
+    "title": "MobileRUA: An Agent Framework for Household Mobile Manipulation",
+    "upvotes": 22,
+    "publishedAt": "2026-12-11"
+  },
+  {
+    "id": "2612.01299",
+    "title": "4K4World: Photorealistic Feed-Forward 3D Gaussian Splatting at 4K Resolution",
+    "upvotes": 19,
+    "publishedAt": "2026-12-11"
+  }
 ]
