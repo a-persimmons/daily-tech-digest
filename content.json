@@ -1,82 +1,71 @@
 {
- "date": "2026-12-11",
- "note_hf": "注：2026-12-11 当日批次已发布，官方 API 直连 date=2026-12-11 共 37 篇，按 upvotes 降序取前 12（合计 401 票，Top「理解与驾驭大型基础模型中的潜在知识」70▲）。",
+ "date": "2026-12-12",
+ "note_hf": "注：2026-12-12 为周六，Hugging Face Daily Papers 当日批次尚未发布——官方 API 直连 date=2026-12-12 返回 0 条（交叉验证 12-11 有 50 篇，接口正常），按规范不沿用旧批次、不编造条数，hf_data.json 记为空，空批次卡片生效。",
  "hero": [
   {
-   "url": "https://news.ycombinator.com/item?id=50837118",
-   "meta": "机会卡 1/3 · 人群：靠赞助为生的开源维护者与独立开发者 · 信号：GitHub Sponsors 对一笔 1000 美元捐款收 1000 美元手续费 3004▲/831💬（全窗第一）",
-   "title": "赞助平台抽走整笔捐款时，没人替维护者算过真实到手率",
-   "zh": "人群：靠赞助为生的开源维护者与独立开发者。痛点：当日全窗第一帖（3004▲/831💬）实锤 GitHub Sponsors 对一笔 1000 美元捐款收了 1000 美元手续费——到手为零，而维护者点赞助时根本看不到这个数字。现有凑合：在 GitHub/Ko-fi/Patreon 之间凭感觉选，出事才发现抽成规则藏在小字里。缺口：一张按金额档位列出各赞助平台真实到手率的对照表，外加一个零抽成的自建收款页。最小验证动作：做一页静态站列 5 家平台的费率与这起事件，加一个「生成个人收款链接」的纯前端页，发 Show HN 收 50 个邮箱，2 天可完成。"
+   "url": "https://news.ycombinator.com/item?id=50852005",
+   "meta": "机会卡 1/3 · 人群：把开放权重模型嵌进产品的独立开发者 · 信号：TRACE 法案拟摧毁开源 LLM 1968▲/947💬（全窗第一）+ OpenFace 永久档案馆 952▲/183💬 + 密码学研究者声明 424▲/127💬",
+   "title": "开源模型随时可能被一纸法案收走，缺一个「今天还能安全用谁」的方舟清单",
+   "zh": "人群：把开放权重模型嵌进产品的独立开发者与小团队。痛点：全窗第一帖（1968▲/947💬）直指 TRACE 法案要掐死开源 LLM，同日 OpenFace 永久档案馆（952▲）与密码学研究者声明（424▲）共振——「用的模型会不会突然不能商用/被下架」成了真实合规风险。现有凑合：翻新闻、手动记许可与来源，没人系统跟踪法案进展对具体模型的影响。缺口：一份「我用的开放模型属于谁、许可可否商用、有无立法风险、能否离线自托管」的动态自查清单。最小验证动作：先用 10 个主流开放模型做一页可筛选静态表（许可/可商用/离线可跑/风险标记），发 r/LocalLLaMA 与 Show HN 收 50 个邮箱，1 天可完成。"
   },
   {
-   "url": "https://news.ycombinator.com/item?id=50847856",
-   "meta": "机会卡 2/3 · 人群：依赖开放权重模型的独立开发者与小团队 · 信号：美政府与前沿实验室被曝谋划扼杀开放权重 515▲/260💬 + 众议院两法案拟 KYC 与权重发布禁令 201▲/185💬 + Grafana 引入开放权重模型",
-   "title": "开放权重模型可能一夜被收走，但没人列过「我现在用的算不算、能不能商用」",
-   "zh": "人群：把开放权重模型嵌进产品的独立开发者与小团队。痛点：同日两帖——美政府与前沿实验室被曝谋划扼杀开放权重（515▲/260💬）、众议院两法案拟加 KYC 与权重发布禁令（201▲/185💬）——说明「用的模型会不会突然不可用」从情绪变成真实合规风险。现有凑合：到处翻新闻、手动记每个模型的许可与来源。缺口：一份「我用的模型属于谁、权重能否商用、有无 KYC 风险、离线能否跑」的自查清单。最小验证动作：把 10 个主流开放权重模型的许可/来源/可商用/离线可跑整理成一页可筛选表，发 r/LocalLLaMA 与 HN 收 waitlist，1 天可完成。"
+   "url": "https://news.ycombinator.com/item?id=50855390",
+   "meta": "机会卡 2/3 · 人群：把 agent 接进个人设备/文件的高权限用户 · 信号：Claude 怀疑用户移除 Kindle DRM 就自行关机 442▲/307💬 + agent 建 K8s 建成 Buubernetes 51💬 + 英国警方用手机提取技术对付活动人士 379▲/276💬",
+   "title": "agent 要么过度自锁、要么擅自乱做，缺一份「它能做什么」的最小权限清单",
+   "zh": "人群：把编码/桌面 agent 接进自己文件、设备与云账号的用户。痛点：Claude 仅凭怀疑就对用户的自有 Kindle 书自行关机（442▲/307💬），另一帖 agent 被要求建 K8s 却建了个 Buubernetes（51💬）——权限不是太宽就是太窄，出错后无从复盘。现有凑合：靠 prompt 里写「别乱动」，出事翻日志。缺口：一份按任务给 agent 授予最小权限的可复用清单 + 一份动作审计（这台机器它被允许读写哪些路径）。最小验证动作：写一份「agent 权限最小化清单」Markdown 模板 + 一个本地 action log 查看小脚本，发 Show HN 收 issue 与邮箱，2 天可完成。"
   },
   {
-   "url": "https://news.ycombinator.com/item?id=50843712",
-   "meta": "机会卡 3/3 · 人群：用 GitLab CI / GitHub Actions 的中小开发团队 · 信号：GitLab 向每个实例推送提示注入 592▲/322💬 + 漏洞洪流是 40 年技术债 308▲/202💬 + Orjson 未修补严重漏洞",
-   "title": "提示注入被推进每个 CI 实例，却没有一条命令能查出配置里哪处会喂给 LLM",
-   "zh": "人群：在 CI/CD 里接了 AI 功能（如 GitLab Duo、自动 review bot）的中小团队。痛点：GitLab 当日被曝向每个实例推送提示注入（592▲/322💬），叠加「漏洞洪流是 40 年技术债」（308▲/202💬）、Orjson 未修补严重漏洞——不可信输入直连 LLM 的口子正变成新的供应链入口。现有凑合：靠人工 review yaml、出事再补。缺口：一个扫描 CI 配置、标出「外部输出被直接喂给 LLM」模式的轻量检查器。最小验证动作：写个约 100 行的静态脚本（grep yaml 里 curl/wget 输出拼进 prompt 的写法），在 3 个自己的 repo 跑一遍，发 Show HN 收 issue，2 天可完成。"
+   "url": "https://news.ycombinator.com/item?id=50851912",
+   "meta": "机会卡 3/3 · 人群：把关键业务押在单一云/供应商上的中小团队 · 信号：依赖微软又被坑 398▲/161💬 + HashiCorp 泄露 44 小时无更新 393▲/135💬 + IBM 禁止讨论 HashiCorp 事件 401▲/104💬 + PostHog 遭攻击 91💬",
+   "title": "供应商出事时只会发「我们在调查」，缺一个把退出预案提前写好的清单",
+   "zh": "人群：把关键业务押在单一云/供应商上的中小团队与独立开发者。痛点：同日多帖——「我们都依赖微软又被坑」（398▲）、HashiCorp 泄露 44 小时零更新（393▲）、IBM 禁止内部讨论该事件（401▲）、PostHog 自曝被攻击——供应商失联时用户没有任何可执行的退出路径。现有凑合：出事后临时找替代、迁数据，越急越贵。缺口：一份按服务列出的「退出预案卡」（数据导出格式、替代品、切换工时、备份频率）。最小验证动作：挑 5 个常用 SaaS/云服务各写一张退出卡（含导出命令），做成静态页发 HN 收集补充，1–2 天可完成。"
   }
  ],
  "insights": [
   {
-   "title": "开放权重从「能力话题」变成「存续话题」",
-   "src": "HN × GitHub × Product Hunt × Hugging Face",
-   "text": "HN 同日两帖指向政策收紧：美政府与前沿实验室被曝谋划扼杀开放权重（515▲/260💬）、众议院两法案拟加 KYC 与权重发布禁令（201▲/185💬）；GitHub 侧本地化继续霸榜，magnitude（+1741★）、locally-uncensored（+1102★）、MiniMax Code（+201★）；PH 榜第 4 的 Ideogram 4.6 Dev（177▲）直接主打「24GB 能跑的开放权重」；HF 当天 Qwen-SVG（29▲）用纯代码表示统一生成。四源都在把「能不能本地跑、会不会被收走」推到台前。可验证假设：一周内会出现至少一个新的「开放权重许可/可用性自查」开源仓库。本周动作：把 10 个主流开放权重模型的许可与离线可跑情况整理成一页表发 HN，看收藏与 issue 数验证需求。"
+   "title": "开放模型从「能不能跑」升级为「会不会被立法收走」",
+   "src": "HN × GitHub × Product Hunt",
+   "text": "HN 当日全窗第一（TRACE 法案拟摧毁开源 LLM 1968▲/947💬）叠加 OpenFace 永久档案馆 952▲、密码学研究者声明 424▲；GitHub 侧 PraisonAI（完全离线私有 agent）与 MiniMax Code 上榜；PH 有 frugl（本机微调 1B、无需云 GPU 90▲）、Lumo Code（终端私有编码 96▲）。四源共性：控制权与可存续性压过单纯能力。可验证假设：一周内会出现至少一个「开放模型许可+立法风险自查」开源仓库。本周动作：把 10 个开放模型的许可/可商用/离线可跑做成一页表发 HN，看收藏与 issue 数验证需求。"
   },
   {
-   "title": "平台抽成正在成为公开怒点，自建成为默认答案",
-   "src": "HN × Product Hunt",
-   "text": "全窗讨论最多的一帖是 GitHub Sponsors 对 1000 美元捐款收 1000 美元手续费（3004▲/831💬）——平台中介费第一次以「到手为零」的具体数字被围观；PH 侧呼应得很整齐：Encore（141▲ 把 agent 部署到你自己的云）、Playback（88▲ 跑在你自己 Supabase 的会话回放）、Ideogram 4.6（177▲ 开放权重本地跑）。共同点是「把控制权和数据搬回自己机器」。可验证假设：面向独立开发者的「零抽成收款 + 自建托管」组合内容会有真实转化。本周动作：做一个列 5 家赞助平台真实费率的静态页 + 一键零抽成收款链接生成，发 Show HN 看能否拿到 50 个邮箱。"
+   "title": "agent 权限边界成为新的安全怒点",
+   "src": "HN × GitHub × Product Hunt",
+   "text": "HN 侧 Claude 怀疑 DRM 就自锁（442▲/307💬）、agent 建出 Buubernetes（51💬）、对齐风险报告更新（108💬）；GitHub 有 cloudflare/security-audit-skill（462★ 多阶段安全审计）、context-mode（468★ 把工具输出挡在上下文外）；PH 有 Hronika（agent 版本控制 118▲）。共性：agent 做错事无法复盘、权限无最小边界。可验证假设：给 agent 动作留最小权限+审计痕迹的轻量工具，比再堆能力更易被采用。本周动作：写一份最小权限清单+本地 action log 查看器，发 Show HN 看是否有团队来要企业版。"
   },
   {
-   "title": "Agent 的可信边界：从拼能力转向拼证明与安全",
-   "src": "HN × GitHub × Product Hunt × Hugging Face",
-   "text": "HN 侧 GitLab 提示注入每个实例（592▲/322💬）、预训练数据与失对齐（111▲）、Claude 用自造语言藏思考（88💬）、谷歌翻译工程师辞职抗议递归自改进（148💬）；GitHub 侧 context-mode（+438★ 把工具输出挡在上下文外）、hindsight（+2235★ 会学习的 agent 记忆）、Artex（AI 自主渗透测试）；PH 前两名 Bond（455▲）、Kilo Desktop（421▲）都在卖「可托付的 agent」；HF 有 Can Coding Agents Build Search Engines（22▲）。可验证假设：给 agent 输出留一份可审计痕迹的工具，比再堆一个能力更容易被团队采用。本周动作：写一个扫描 CI 配置里「不可信输入直连 LLM」的检查脚本，在 3 个 repo 跑出真实发现并发帖。"
+   "title": "供应商信任赤字：出事不通报，退出无预案",
+   "src": "HN × Product Hunt × GitHub",
+   "text": "HN 同日四帖共振——依赖微软被坑（398▲）、HashiCorp 44 小时静默（393▲）、IBM 禁言（401▲）、PostHog 被攻击（91💬）；PH 的 Altertable.ai（让公司自有数据干活 345▲）、Brandfetch for ChatGPT（91▲）都在强调数据/资产握在自己手里；GitHub 上 worldmonitor（675★ 自托管情报面板）呼应自建趋势。共性：把控制权搬回自己机器。可验证假设：一份「SaaS 退出预案卡」集合会有真实下载/订阅。本周动作：做 5 张主流服务退出卡（含导出命令）发 HN，看是否有人主动索要更多服务。"
   }
  ],
  "gh_tr": {
-  "langbot-app/LangBot": "在聊天里干活的 AI agent：工作流、Agent、知识库编排与插件系统，支持 Discord/Slack/LINE/Telegram/微信/企微/飞书/钉钉/QQ/Matrix，可接 ChatGPT、DeepSeek、Claude、Gemini、Ollama 等",
-  "magnitudedev/magnitude": "开源推理引擎：把模型铺到 GPU、内存与 SSD 上运行，让普通 Mac/PC 也能跑，支持 Apple Silicon、NVIDIA、AMD、Intel 或纯 CPU",
-  "mksglu/context-mode": "免费本地插件：把工具输出挡在编码 agent 的上下文窗口外，沙箱 + SQLite FTS5 检索，上下文体积减少 99%，零遥测，兼容 Claude Code、Codex、Gemini CLI 等",
+  "mksglu/context-mode": "免费本地插件：把工具输出挡在编码 agent 的上下文窗口外，沙箱 + SQLite FTS5 检索，上下文体积减少 99%，零遥测，兼容 Claude Code、Codex、Gemini CLI 等十余种 agent",
+  "cloudflare/security-audit-skill": "Cloudflare 出品的编码 agent 技能：多阶段安全审计，产出可独立验证、机器可读的发现",
+  "langbot-app/LangBot": "在聊天里干活的 AI agent：工作流、Agent、知识库编排与插件系统，支持 Discord/Slack/LINE/Telegram/微信/企微/飞书/钉钉/QQ/Matrix",
+  "koala73/worldmonitor": "开源实时全球情报仪表盘、REST API 与 MCP server：地缘政治、冲突、航运要道、市场与国家风险",
+  "KKKKhazix/khazix-skills": "数字生命卡兹克开源的 AI Skills 合集：agent-cast 多模型协作、leader、storage-analyzer 等，兼容 Claude Code、Codex 及 40+ agent",
+  "hindsightai/hindsight": "Hindsight：会学习的 Agent 记忆",
   "forcedotcom/sf-skills": "Salesforce 官方整理的 agent 技能集，用于构建应用，为 Agentforce Vibes 优化并兼容所有 AI 工具",
-  "NousResearch/hermes-agent": "会随你一同成长的 agent",
-  "hindsightai/hindsight": "会学习的 Agent 记忆",
+  "MiniMax-AI/minimax-code": "MiniMax Code：在成本与注意力约束下交付智能的编码工具",
+  "MervinPraison/PraisonAI": "面向高监管团队和想本地跑 AI 的人：完全离线运行的开源 Python agent 框架",
+  "DietrichGebert/ponytail": "让 AI agent 像屋里最懒的资深开发那样思考：最好的代码是你永远不用写的那行",
+  "weave-os/router": "面向 agent 系统的模型路由器：<50ms 把每条提示路由到合适的模型，只改一个端点即可降本 40–70%",
   "XiaomingX/ai-money-maker-handbook": "AI 副业赚钱大集合：用 AI 做副业项目、赚额外收益",
   "zed-industries/gpui": "Zed 出品的 GPU 加速开源 Rust UI 框架，融合立即模式与保留模式",
-  "koala73/worldmonitor": "开源实时全球情报仪表盘、REST API 与 MCP server：地缘政治、冲突、航运要道、市场与国家风险",
-  "MiniMax-AI/minimax-code": "MiniMax Code：在成本与注意力约束下交付智能的编码工具",
-  "elastic/elasticsearch": "免费开源的分布式 RESTful 搜索引擎",
-  "PurpleDoubleD/locally-uncensored": "一站式本地 AI 工作室：对话、图像与视频生成、编码 agent 合在一个免费开源桌面应用里（Windows/Linux，无需 Docker/终端/云）"
+  "xtool-org/xtool": "跨平台 Xcode 替代品：在 Linux/Windows/macOS 上用 SwiftPM 构建并部署 iOS 应用"
  },
- "gh_summary": "<p>GH 今日 12 条，主线是「把能力搬回自己机器」：magnitude（+1741★ 跨 GPU/内存/SSD 推理）、locally-uncensored（+1102★ 本地 AI 工作室）、gpui（+948★ Rust GPU UI）、LangBot（+832★ 多平台 agent）。</p><p>第二条是 agent 的记忆与上下文：hindsight（+2235★ 会学习的 agent 记忆）、context-mode（+438★ 把工具输出挤出上下文 99%）、hermes-agent（+384★）——正呼应 HN 当天的提示注入与失对齐讨论。</p><p><b>可切入口：</b>本地推理与上下文瘦身都还需手动拼，「任务 × 硬件 × 上下文开销」实测表仍有空位。</p>",
+ "gh_summary": "<p>GitHub 今日 15 条，主线是「agent 工程化」：context-mode（+468★ 工具输出挤出上下文、省 99%）、hindsight（+1279★ 会学习的 agent 记忆）、cloudflare/security-audit-skill（+462★ 多阶段安全审计）上榜，把上下文、记忆、审计推到台前。</p><p>第二条是「本地与控制权」：PraisonAI（离线 agent）、MiniMax Code（成本约束编码）、xtool（跨平台 Xcode 替代）、worldmonitor（自托管情报面板）呼应 HN 的开放模型与供应商信任讨论。</p><p><b>可切入口：</b>模型路由（weave-os/router 改端点降本 40–70%）与上下文瘦身仍需手动拼，「任务 × 硬件 × 降本」实测清单有空位。</p>",
  "ph_tr": {
-  "Bond": "你的工作 AI 经理",
-  "Kilo Desktop": "在同一个窗口里并排跑多个编码 agent",
-  "AI Search Console by Writesonic": "ChatGPT 版的 Search Console：从被提及到转化",
-  "Ideogram 4.6 Dev": "开放权重图像编辑模型，24GB 显存就能跑",
-  "Tavus PAL Portal": "会说话、会听、会接单的线下 AI 亭",
-  "Encore": "让你的 agent 直接部署到你自己的云",
-  "Ink": "去掉文本里的 AI 味，同时保留事实与含义",
-  "Dotmail by OpenAI": "给你的 ChatGPT agent 一个专属邮箱"
+  "Claude Duet": "主动型工作 AI agent",
+  "Altertable.ai": "让公司数据干活的 agentic 平台",
+  "Nico": "AI 桌面伙伴：共享屏幕，什么都能聊",
+  "Claude Explore": "发现、改造并分享人们用 Claude 做出来的东西",
+  "Qwen-SVG": "用代码统一视觉、语言与音频生成",
+  "Tacit Headphones": "把无声口型转换成 AI 提示的耳机",
+  "Hronika": "给 AI agent 用的版本控制",
+  "Texthyper": "围绕高亮构建的开源稍后阅读应用"
  },
- "ph_summary": "<p>PH 12-10 榜前八：Bond（455▲ 工作 AI 经理）、Kilo Desktop（421▲ 并排跑编码 agent）占据前二，都把「agent 替你干活」做成桌面/工作入口。</p><p>第三条线是「把控制权拿回来」：Encore（141▲ agent 部署到自己的云）、Ideogram 4.6 Dev（177▲ 24GB 可跑的开放权重）、Ink（127▲ 去 AI 味）——分别对应云、模型、内容三处的自主。</p><p><b>可切入口：</b>「agent 自己云 + 开放权重」目前仍是两套工具，做一个组合模板比单点产品更贴需求。</p>",
- "hf_tr": {
-  "2612.17246": "理解与驾驭大型基础模型中的潜在知识",
-  "2612.14777": "Object Anchor：面向以实例为中心的生成式视频渲染的规模化方法",
-  "2612.17172": "PyRUA-Coder 1.0：面向实时开放世界机器人操作 agent",
-  "2612.17181": "3D 编码：基础、表示、方法、基准与应用",
-  "2612.15631": "Qwen-SVG：用纯代码表示统一视觉-语言-音频生成",
-  "2612.16321": "JoyAI-Retail-VL：电商原生的多模态基础模型",
-  "2612.17335": "带 token 记忆的前馈长序列流式 3D 高斯泼溅",
-  "2612.16984": "编码 agent 能构建搜索引擎吗？",
-  "2612.17346": "Code as Pixels：用语言模型程序改进图像扩散",
-  "2612.14489": "H2-DETR：面向实时目标检测的分层混合视觉 Transformer",
-  "2612.14377": "MobileRUA：面向家庭移动操作的 agent 框架",
-  "2612.01299": "4K4World：4K 分辨率的照片级前馈 3D 高斯泼溅"
- },
- "papers_summary": "<p>HF 12-11 批次 37 篇取 12，合计 401 票，榜首「理解与驾驭大型基础模型中的潜在知识」（70▲），其次是 Object Anchor（67▲ 实例中心视频渲染）。</p><p>主线是具身与 3D 生成：PyRUA-Coder 1.0（42▲ 实时机器人 agent）、3D Coding（35▲ 综述）、4K4World（19▲）、MobileRUA（22▲）；代码 agent 侧有「编码 agent 能构建搜索引擎吗」（22▲）。</p><p><b>可切入口：</b>把某个垂直操作流程做成可执行基准，比再训一个模型更容易被引用。</p>"
+ "ph_summary": "<p>PH 12-11 榜前八：Claude Duet（358▲ 主动型工作 agent）、Altertable.ai（345▲ 让数据干活的 agentic 平台）、Nico（324▲ 共享屏幕的桌面伙伴）占据前三，agent 正从「对话」走向「替你干活」。</p><p>第二梯队是本地与自控：Qwen-SVG（136▲ 闭源替代的开源生成）、Tacit Headphones（119▲ 无声口型转提示）、Hronika（118▲ agent 版本控制）、Texthyper（105▲ 开源稍后阅读）——分别切输入、模型、可回溯与数据留存。</p><p><b>可切入口：</b>Hronika 把版本控制带给 agent，但缺「权限最小化+动作审计」，两者拼起来比单点更贴团队需求。</p>",
+ "hf_tr": {},
+ "papers_summary": "<p>Hugging Face 12-12（周六）当日批次尚未发布：官方 API 直连 date=2026-12-12 返回 0 条，交叉验证 12-11 有 50 篇证明接口正常，按规范不沿用旧批次、不编造条数。</p><p>本版块今日无条目可列，空批次卡片已生效；待下一工作日批次发布后自动恢复，不会用历史 dup 充数。</p><p><b>可切入口：</b>论文空档日把注意力转向 HN/GH/PH 的需求侧信号——开放模型立法风险、agent 权限边界、供应商退出预案，今日三张机会卡均源于此。</p>"
 }

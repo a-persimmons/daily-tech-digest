@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-11",
-  "date_label": "2026-12-11 · 星期五",
-  "url": "http://blog.codingforjoy.com/daily-tech-digest/%E4%BB%8A%E6%97%A5%E6%8A%80%E6%9C%AF%E7%83%AD%E7%82%B9%E9%80%9F%E8%A7%88_2026-12-11.html",
+  "date": "2026-12-12",
+  "date_label": "2026-12-12 · 星期六",
+  "url": "http://blog.codingforjoy.com/daily-tech-digest/%E4%BB%8A%E6%97%A5%E6%8A%80%E6%9C%AF%E7%83%AD%E7%82%B9%E9%80%9F%E8%A7%88_2026-12-12.html",
   "summary": [
-    "赞助抽成卡：GitHub Sponsors 对 1000 美元捐款收 1000 美元手续费（3004▲/831💬 全窗第一）——做一页 5 平台真实费率对照 + 零抽成收款页，发 Show HN 收 50 个邮箱，2 天可验证。",
-    "开放权重卡：美政府拟扼杀开放权重（515▲）+ 众议院 KYC/发布禁令（201▲）——把 10 个主流模型的许可/商用/离线可跑整理成可筛选表，发 r/LocalLLaMA 收 waitlist，1 天可验证。",
-    "CI 提示注入卡：GitLab 向每个实例推送提示注入（592▲/322💬）——写个约 100 行脚本扫出「外部输出直连 LLM」的 CI 配置，3 个 repo 跑一遍发 Show HN 收 issue，2 天可验证。"
+    "开源模型可能被 TRACE 法案收走（1968▲/947💬 全窗第一）+ OpenFace 永久档案馆（952▲）——本周做一张「10 个开放模型许可/可商用/离线可跑/立法风险」自查表发 HN 收 50 邮箱。",
+    "Claude 怀疑 DRM 就自锁 Kindle（442▲/307💬）+ agent 把 K8s 建成 Buubernetes——本周写一份 agent 最小权限清单 + 本地 action log 查看器发 Show HN 收 issue。",
+    "依赖微软被坑（398▲）+ HashiCorp 静默 44 小时（393▲）+ IBM 禁言（401▲）——本周做 5 张主流 SaaS「退出预案卡」（含数据导出命令）发 HN 收集补充。"
   ]
 }
