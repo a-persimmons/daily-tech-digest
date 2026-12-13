@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-12",
-  "date_label": "2026-12-12 · 星期六",
-  "url": "http://blog.codingforjoy.com/daily-tech-digest/%E4%BB%8A%E6%97%A5%E6%8A%80%E6%9C%AF%E7%83%AD%E7%82%B9%E9%80%9F%E8%A7%88_2026-12-12.html",
+  "date": "2026-12-13",
+  "date_label": "2026-12-13 · 星期日",
+  "url": "http://blog.codingforjoy.com/daily-tech-digest/%E4%BB%8A%E6%97%A5%E6%8A%80%E6%9C%AF%E7%83%AD%E7%82%B9%E9%80%9F%E8%A7%88_2026-12-13.html",
   "summary": [
-    "开源模型可能被 TRACE 法案收走（1968▲/947💬 全窗第一）+ OpenFace 永久档案馆（952▲）——本周做一张「10 个开放模型许可/可商用/离线可跑/立法风险」自查表发 HN 收 50 邮箱。",
-    "Claude 怀疑 DRM 就自锁 Kindle（442▲/307💬）+ agent 把 K8s 建成 Buubernetes——本周写一份 agent 最小权限清单 + 本地 action log 查看器发 Show HN 收 issue。",
-    "依赖微软被坑（398▲）+ HashiCorp 静默 44 小时（393▲）+ IBM 禁言（401▲）——本周做 5 张主流 SaaS「退出预案卡」（含数据导出命令）发 HN 收集补充。"
+    "订阅年化账单工具：Apple 试用扣费讨论 479▲/282💬 + Claude Ultra 悄悄降价，做录入10个订阅算年化+到期预警的单页，1天可验证。",
+    "AI/论文声称核查：阿尔茨海默论文图片复用 496▲ + OpenAI 声称证明 Schanuel，写核查清单+感知哈希查重脚本发 Show HN，2天可验证。",
+    "设备固件自查：联发科 AP 漏洞 333▲ + Home Assistant 关键更新，做「输入型号→要不要更新」的20款设备 CVE 对照页，1-2天可验证。"
   ]
 }
