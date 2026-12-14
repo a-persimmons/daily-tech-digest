@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-13",
-  "date_label": "2026-12-13 · 星期日",
-  "url": "http://blog.codingforjoy.com/daily-tech-digest/%E4%BB%8A%E6%97%A5%E6%8A%80%E6%9C%AF%E7%83%AD%E7%82%B9%E9%80%9F%E8%A7%88_2026-12-13.html",
+  "date": "2026-12-14",
+  "date_label": "2026-12-14 · 星期一",
+  "url": "http://blog.codingforjoy.com/daily-tech-digest/%E4%BB%8A%E6%97%A5%E6%8A%80%E6%9C%AF%E7%83%AD%E7%82%B9%E9%80%9F%E8%A7%88_2026-12-14.html",
   "summary": [
-    "订阅年化账单工具：Apple 试用扣费讨论 479▲/282💬 + Claude Ultra 悄悄降价，做录入10个订阅算年化+到期预警的单页，1天可验证。",
-    "AI/论文声称核查：阿尔茨海默论文图片复用 496▲ + OpenAI 声称证明 Schanuel，写核查清单+感知哈希查重脚本发 Show HN，2天可验证。",
-    "设备固件自查：联发科 AP 漏洞 333▲ + Home Assistant 关键更新，做「输入型号→要不要更新」的20款设备 CVE 对照页，1-2天可验证。"
+    "医疗账单压垮美国人、CEO 却拿 43 亿（483▲/690💬 全窗讨论第一）：做「常见虚高项 + 一页纸议价话术」自查单，发 HN/r/personalfinance 收邮箱。",
+    "年轻观众对 AI 内容失去兴趣（471▲/564💬）+ AI 每 15 天写出一个互联网：写浏览器书签脚本给页面打「疑似 AI 生成」提示，发 Show HN。",
+    "苹果密码重置 503、Azure 全球宕机、Meta 与 OpenDNS 接连挂：做「20 款常用服务 → 离线/买断替代」对照表，发 HN 收补充与邮箱。"
   ]
 }
