@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-14",
-  "date_label": "2026-12-14 · 星期一",
-  "url": "http://blog.codingforjoy.com/daily-tech-digest/%E4%BB%8A%E6%97%A5%E6%8A%80%E6%9C%AF%E7%83%AD%E7%82%B9%E9%80%9F%E8%A7%88_2026-12-14.html",
+  "date": "2026-12-15",
+  "date_label": "2026-12-15 · 星期二",
+  "url": "http://blog.codingforjoy.com/daily-tech-digest/%E4%BB%8A%E6%97%A5%E6%8A%80%E6%9C%AF%E7%83%AD%E7%82%B9%E9%80%9F%E8%A7%88_2026-12-15.html",
   "summary": [
-    "医疗账单压垮美国人、CEO 却拿 43 亿（483▲/690💬 全窗讨论第一）：做「常见虚高项 + 一页纸议价话术」自查单，发 HN/r/personalfinance 收邮箱。",
-    "年轻观众对 AI 内容失去兴趣（471▲/564💬）+ AI 每 15 天写出一个互联网：写浏览器书签脚本给页面打「疑似 AI 生成」提示，发 Show HN。",
-    "苹果密码重置 503、Azure 全球宕机、Meta 与 OpenDNS 接连挂：做「20 款常用服务 → 离线/买断替代」对照表，发 HN 收补充与邮箱。"
+    "AI 焦虑提问 620▲/705💬，能力更新已变成注意力负担：做每周仅 3 条、可一键暂停的降噪简报，手工整理 6 期后发 HN 收 30 个邮箱。",
+    "Antigravity 为 25MB 日志写了 287GB（528▲/215💬）：写一个按进程统计磁盘写入、超阈值告警的 macOS CLI，先拿自己的 Agent 跑一天验证。",
+    "GitHub Sponsors 仍欠数千开发者款项（1706▲/264💬）：做赞助平台 CSV 与银行 CSV 的自动对账表，列出逾期并生成催款邮件。"
   ]
 }
