@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-23",
-  "date_label": "2026-12-23 · 星期三",
-  "url": "http://blog.codingforjoy.com/daily-tech-digest/%E4%BB%8A%E6%97%A5%E6%8A%80%E6%9C%AF%E7%83%AD%E7%82%B9%E9%80%9F%E8%A7%88_2026-12-23.html",
-  "summary": [
-    "「非 AI 首页」1273▲/568💬 与 Opus 5.6 默认留存 650▲/273💬 同日冲顶：写单文件静态站接 HN Algolia 与 3 个 RSS，加 AI 内容过滤与无追踪声明，发 Show HN 收 20 份反馈。",
-    "Verified ZDR 464▲/211💬、Cloudflare 删去「不训练 LLM」承诺 461▲/51💬：实测 15 款 AI 工具的留存开关与导出路径，发布可筛选静态页加原始 JSON。",
-    "护士称医院推 AI 让一切更糟 112💬、PH Recupra 233▲ 专攻诊所空档损失：做 CSV 导入加邮件确认的候补填位器，找 3 家诊所试用。"
-  ]
+ "date": "2026-12-24",
+ "date_label": "2026-12-24 · 星期四",
+ "url": "http://blog.codingforjoy.com/daily-tech-digest/%E4%BB%8A%E6%97%A5%E6%8A%80%E6%9C%AF%E7%83%AD%E7%82%B9%E9%80%9F%E8%A7%88_2026-12-24.html",
+ "summary": [
+  "Claude 5.6 取消保证 JSON 输出且失败仍计费（582▲/186💬），OpenAI 同日被指降级：最小验证=对两家跑 100 条固定 schema 请求，发布成功率与每成功请求成本对照页。",
+  "Inferrax 23 GiB 跑 95B MoE（317▲）、Rust 跑赢 CUDA（351▲）、GLM-5.4 权重（341▲）：最小验证=本机跑通三款开源权重，公开显存峰值与吞吐对照表。",
+  "DEA 永久放行远程开管制药（200▲/107💬）叠加库班 150 美元/月基础医疗（47▲/82💬）：最小验证=整理 20 家远程医疗服务的地区与自费价格，做可筛选续方对照页。"
+ ]
 }
