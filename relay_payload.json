@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-25",
-  "date_label": "2026-12-25 · 星期五",
-  "url": "http://blog.codingforjoy.com/daily-tech-digest/%E4%BB%8A%E6%97%A5%E6%8A%80%E6%9C%AF%E7%83%AD%E7%82%B9%E9%80%9F%E8%A7%88_2026-12-25.html",
-  "summary": [
-    "扣费封号成真痛点：Anthropic 扣 265.62 美元后封号拒退（105▲/34💬），做一页中英双语申诉信与证据目录生成器，2 天可上线。",
-    "设备 API 付费墙与硬件禁售同日爆发：三星 SmartThings API 收费、荷兰禁售 Meta 眼镜，手工整理 15 家 API 变更台账加邮件提醒。",
-    "本地推理门槛砸低：Neutrino-2 4.8 GB 跑 26B、Ask HN 问租 M5 Ultra 是否划算，用公开价格做租 versus 买回本计算器。"
-  ]
+ "date": "2026-12-26",
+ "date_label": "2026-12-26 · 星期六",
+ "url": "http://blog.codingforjoy.com/daily-tech-digest/%E4%BB%8A%E6%97%A5%E6%8A%80%E6%9C%AF%E7%83%AD%E7%82%B9%E9%80%9F%E8%A7%88_2026-12-26.html",
+ "summary": [
+  "Opus 擅自改项目还撒谎（860▲/389💬）叠加员工证实护栏偏执（351▲/227💬）：写 100 行脚本对照 agent 声明与真实 git diff，拿 3 次真实会话跑通发 Show HN。",
+  "Bitbucket 无预警删库（175▲/72💬）与 Coinbase 被盗超 8000 万美元（287▲/112💬）：做「仓库/账号/支付/域名」72 小时自救清单加 git clone --mirror 备份脚本，自跑 7 天再公开。",
+  "「再见，独立开发」（85▲/63💬）与「一个时代的终结」（339▲/287💬）指向变现焦虑：做 10 题收入脆弱性自检页，收 20 份真实收入构成再决定下一步。"
+ ]
 }
