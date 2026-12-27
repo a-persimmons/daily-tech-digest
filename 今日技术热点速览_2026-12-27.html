@@ -1,0 +1,1345 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>今日技术热点速览 · 2026-12-27 · 星期日</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400&family=Noto+Serif+SC:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f4ede0; --paper2:#efe7d8; --ink:#1a1a1a; --ink2:#333;
+  --muted:#6b6357; --rule:#2b2b2b; --rule-light:#c9bfa9;
+  --accent:#9b1b1b; --accent2:#1a3a5c; --highlight:#e8e0d0;
+  --green:#2d6a2d; --orange:#8a5a00;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:'Source Serif 4','Noto Serif SC',Georgia,'Times New Roman',serif;
+  line-height:1.65;font-size:15.5px;
+  background-image:radial-gradient(ellipse at top,rgba(0,0,0,.02),transparent 60%);
+}
+a{color:var(--accent2);}
+.wrap{max-width:980px;margin:0 auto;padding:0 24px 50px;}
+.zh{color:var(--muted);font-size:12.5px;font-weight:400;line-height:1.45;margin-top:3px;font-style:italic;}
+.gh-desc .zh{font-size:11.5px;margin-top:2px;}
+.section,.hero{scroll-margin-top:64px;}
+
+/* Masthead header */
+header.site-header{
+  padding:36px 24px 20px;text-align:center;
+  border-bottom:3px double var(--rule);
+  background:var(--paper);
+}
+.back-link{
+  display:inline-block;font-size:12px;color:var(--muted);
+  text-decoration:none;margin-bottom:10px;letter-spacing:.03em;
+  transition:color .15s ease;
+}
+.back-link:hover{color:var(--accent);}
+header.site-header .kicker{
+  font-size:11px;letter-spacing:.3em;text-transform:uppercase;
+  color:var(--muted);margin-bottom:4px;
+}
+header.site-header h1{
+  margin:0 0 6px;font-size:32px;letter-spacing:-.01em;
+  font-family:'Playfair Display','Noto Serif SC',Georgia,serif;
+  font-weight:900;color:var(--ink);
+}
+header.site-header .date{color:var(--accent);font-weight:700;font-size:14px;letter-spacing:.05em;}
+header.site-header .sub{color:var(--muted);font-size:12px;margin-top:6px;font-style:italic;}
+
+/* Quick nav */
+.quick-nav{
+  position:sticky;top:0;z-index:100;display:flex;flex-wrap:wrap;
+  gap:6px;justify-content:center;padding:10px 0;
+  margin:0 0 28px;background:rgba(244,237,224,.92);
+  -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--rule-light);
+}
+.quick-nav a{
+  font-size:12px;font-weight:600;color:var(--ink2);
+  text-decoration:none;padding:4px 11px;
+  border:1px solid var(--rule-light);background:var(--paper2);
+  white-space:nowrap;transition:all .15s ease;
+  font-family:'Source Serif 4',Georgia,serif;letter-spacing:.02em;
+}
+.quick-nav a:hover{color:var(--accent);border-color:var(--accent);background:var(--highlight);}
+
+/* Section title */
+.sec-title{
+  display:flex;align-items:center;gap:10px;margin:36px 0 16px;font-size:20px;
+  border-bottom:2px solid var(--rule);padding-bottom:8px;
+  font-family:'Playfair Display','Noto Serif SC',Georgia,serif;font-weight:800;
+}
+.sec-title .emo{font-size:18px;}
+.sec-title .bar{display:none;}
+
+/* Hero cards */
+.hero-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;}
+.hero-card{
+  display:block;text-decoration:none;color:var(--ink);
+  background:var(--paper2);border:1px solid var(--rule-light);
+  border-radius:2px;padding:16px 16px 14px;transition:all .18s ease;
+  position:relative;
+}
+.hero-card::before{
+  content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--accent);
+}
+.hero-card:hover{border-color:var(--ink);transform:translateY(-2px);box-shadow:0 6px 20px rgba(0,0,0,.1);}
+.hero-meta{color:var(--green);font-size:12px;font-weight:700;letter-spacing:.03em;}
+.hero-title{font-size:16px;font-weight:800;margin:6px 0 4px;font-family:'Playfair Display','Noto Serif SC',Georgia,serif;}
+
+/* Tables (HN / Papers) */
+.hn-table{
+  width:100%;border-collapse:collapse;
+  background:var(--paper2);border:2px solid var(--rule);
+}
+.hn-table th{
+  text-align:left;font-size:11px;color:var(--ink);font-weight:800;
+  padding:10px 12px;background:var(--highlight);
+  border-bottom:2px solid var(--rule);
+  text-transform:uppercase;letter-spacing:.08em;
+}
+.hn-table td{padding:11px 12px;border-bottom:1px solid var(--rule-light);vertical-align:top;}
+.hn-table tr:last-child td{border-bottom:none;}
+.hn-table .rank{
+  color:var(--accent);font-weight:900;width:34px;text-align:center;
+  font-family:'Playfair Display',Georgia,serif;font-size:16px;
+}
+.hn-table .hn-title a{color:var(--ink);font-weight:700;text-decoration:none;font-size:14.5px;}
+.hn-table .hn-title a:hover{color:var(--accent);text-decoration:underline;}
+.hn-table .hn-score{color:var(--orange);font-weight:800;white-space:nowrap;width:74px;font-variant-numeric:tabular-nums;}
+.hn-table .hn-comments{color:var(--muted);white-space:nowrap;width:64px;font-variant-numeric:tabular-nums;}
+.tag{
+  display:inline-block;font-size:10.5px;color:var(--accent2);
+  background:transparent;border:1px solid var(--accent2);
+  padding:1px 7px;border-radius:0;white-space:nowrap;
+  text-transform:uppercase;letter-spacing:.05em;
+}
+
+/* GitHub / PH grid */
+.gh-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:13px;}
+.gh-card,.ph-card{
+  background:var(--paper2);border:1px solid var(--rule-light);
+  border-radius:2px;padding:14px 15px;transition:all .18s ease;
+}
+.gh-card:hover,.ph-card:hover{border-color:var(--ink);box-shadow:0 4px 14px rgba(0,0,0,.08);}
+.gh-head,.ph-top{display:flex;align-items:center;gap:8px;margin-bottom:7px;}
+.gh-name{
+  font-weight:800;color:var(--ink);text-decoration:none;font-size:14.5px;
+  font-family:Georgia,serif;
+}
+.gh-name:hover{color:var(--accent);}
+.gh-lang{
+  margin-left:auto;font-size:10.5px;color:var(--muted);
+  background:transparent;border:1px solid var(--rule-light);
+  padding:1px 7px;border-radius:0;text-transform:uppercase;letter-spacing:.05em;
+}
+.gh-desc,.ph-desc{font-size:13px;color:var(--ink2);line-height:1.55;}
+.gh-meta{display:flex;gap:14px;margin-top:9px;font-size:12px;font-variant-numeric:tabular-nums;}
+.gh-today{color:var(--green);font-weight:800;}
+.gh-total{color:var(--orange);font-weight:700;}
+.ph-rank{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:26px;height:26px;border-radius:50%;background:var(--accent);
+  color:var(--paper);font-size:12px;font-weight:900;
+  font-family:'Playfair Display',Georgia,serif;
+}
+.ph-name{font-size:16px;font-weight:900;color:var(--ink);text-decoration:none;font-family:'Playfair Display','Noto Serif SC',Georgia,serif;}
+.ph-name:hover{color:var(--accent);}
+.ph-up{color:var(--green);font-weight:800;}
+.ph-topics{color:var(--muted);font-size:11px;}
+
+/* Insights */
+.insight{
+  background:var(--paper2);border:1px solid var(--rule-light);
+  border-left:4px solid var(--accent);border-radius:0;
+  padding:16px 18px;margin-bottom:14px;
+}
+.insight-head{display:flex;align-items:center;gap:9px;margin-bottom:6px;}
+.insight-dot{width:9px;height:9px;border-radius:50%;background:var(--accent);}
+.insight-head h3{margin:0;font-size:16px;font-family:'Playfair Display','Noto Serif SC',Georgia,serif;font-weight:800;}
+.insight-src{
+  margin-left:auto;font-size:10.5px;color:var(--muted);
+  border:1px solid var(--rule-light);padding:2px 8px;border-radius:0;
+  text-transform:uppercase;letter-spacing:.05em;
+}
+.insight p{margin:4px 0 0;color:var(--ink2);font-size:13.5px;}
+
+/* Footer */
+footer.site-footer{
+  margin-top:40px;padding:22px 24px;text-align:center;
+  border-top:3px double var(--rule);color:var(--muted);
+  font-size:12px;line-height:1.7;font-style:italic;
+}
+footer.site-footer a{color:var(--accent2);text-decoration:none;}
+.note{
+  font-size:12px;color:var(--muted);background:var(--paper2);
+  border:1px solid var(--rule-light);border-radius:0;
+  padding:10px 13px;margin:0 0 14px;font-style:italic;
+}
+</style>
+<style>
+.wrap{max-width:1180px;--summary-w:290px;}
+.hn-window-note{font-size:12px;color:#6b6357;background:#efe7d8;border-left:3px solid #9b1b1b;padding:7px 11px;margin-bottom:16px;line-height:1.6;}
+/* 公共：综述栏 */
+.col-summary{border:1px solid #ddd2c0;padding:13px 15px;background:#efe7d8;}
+.col-title{font-family:'Playfair Display',Georgia,serif;font-size:12.5px;letter-spacing:.07em;text-transform:uppercase;color:#9b1b1b;border-bottom:2px solid #9b1b1b;padding-bottom:6px;margin-bottom:12px;}
+.col-summary p{margin:0 0 11px;font-family:'Source Serif 4',Georgia,serif;font-size:13px;line-height:1.72;color:#2a2a2a;}
+.col-summary p:last-child{margin-bottom:0;}
+.col-summary .hl{color:#9b1b1b;font-weight:600;}
+/* 公共：滚动内容栏（高度由 JS 设为左侧综述高度；CSS 兜底防 JS 失效） */
+.col-mid,.col-right{overflow-y:scroll;scrollbar-width:thin;border:1px solid #ddd2c0;background:#efe7d8;padding:10px 13px;max-height:80vh;overscroll-behavior:contain;}
+.col-mid::-webkit-scrollbar,.col-right::-webkit-scrollbar{width:8px;}
+.col-mid::-webkit-scrollbar-thumb,.col-right::-webkit-scrollbar-thumb{background:#c9bca6;border-radius:4px;}
+.col-mid .zh,.col-right .zh{font-size:10.5px;color:#8a8175;}
+/* HN 三栏：左综述(固定宽，与 GitHub 左栏一致) / 中 Top20 / 右全量 */
+.hn-three{display:grid;grid-template-columns:var(--summary-w) 1.6fr 1.15fr;gap:18px;align-items:start;}
+@media(max-width:1000px){.hn-three{grid-template-columns:1fr;}}
+.hn-col-title{font-family:'Playfair Display',Georgia,serif;font-size:12.5px;letter-spacing:.07em;text-transform:uppercase;color:#9b1b1b;border-bottom:2px solid #9b1b1b;padding-bottom:6px;margin-bottom:12px;}
+.hn-top-item{padding:8px 0;border-bottom:1px solid #ddd2c0;}
+.hn-top-item a{font-family:'Source Serif 4',Georgia,serif;font-size:13px;color:#1a1a1a;text-decoration:none;font-weight:600;line-height:1.35;}
+.hn-top-item a:hover{color:#9b1b1b;}
+.hn-rank{color:#9b1b1b;font-weight:700;margin-right:6px;font-family:'Playfair Display',serif;}
+.hn-top-meta{font-size:11px;color:#6b6357;margin-top:2px;}
+.hn-all-row{padding:5px 0;border-bottom:1px dotted #ccc1ad;font-size:12px;line-height:1.45;}
+.hn-all-row a{color:#1a3a5c;text-decoration:none;}
+.hn-all-row a:hover{text-decoration:underline;}
+.hn-all-meta{color:#9b1b1b;font-weight:600;font-size:10.5px;margin-right:4px;}
+/* 两栏：左侧当日综述(固定宽) + 右侧原内容（GitHub / Product Hunt / Papers） */
+.two-col{display:grid;grid-template-columns:var(--summary-w) 1fr;gap:26px;align-items:start;}
+@media(max-width:900px){.two-col{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <a class="back-link" href="index.html">← 返回归档</a>
+  <div class="kicker">The Tech Dispatch</div>
+  <h1>🔥 今日技术热点速览</h1>
+  <div class="date">2026-12-27 · 星期日</div>
+  <div class="sub">数据来源：Hacker News · GitHub Trending · Product Hunt · Hugging Face Papers</div>
+</header>
+
+<nav class="quick-nav">
+  <a href="#top-story">🔥 今日头条</a>
+  <a href="#hn">📰 Hacker News</a>
+  <a href="#github">⭐ GitHub</a>
+  <a href="#producthunt">🚀 Product Hunt</a>
+  <a href="#papers">📄 Papers</a>
+  <a href="#insights">💡 趋势洞察</a>
+</nav>
+
+<div class="wrap">
+
+  <section id="top-story" class="hero">
+    <div class="sec-title"><span class="emo">🔥</span><span>今日头条 · Top 3</span></div>
+    <div class="hero-grid">
+      <a class="hero-card" href="https://news.ycombinator.com/item?id=51061881" target="_blank" rel="noopener">
+        <div class="hero-meta">机会卡 1/3 · 人群：独立开发者 / 想做数字游民的产品 builder · 信号：「每个人都在造东西，没人在用」1644▲/1165💬 + 问 HN 怎么在 AI 时代做生意 184▲/253💬</div>
+        <div class="hero-title">发布前 48 小时「真的有人要用吗」验证包，比再做一个产品更值钱</div>
+        <div class="zh">人群：手上有好几个半成品、却不确定该继续做哪个的独立开发者与数字游民。痛点：HN 当日「告诉 HN：每个人都在造东西，却没人在用任何东西」拿到 1644▲/1165💬 分数与评论双第一，同日「问 HN：你打算怎么在 AI 时代做生意？」184▲/253💬，把「造得出来、卖不出去」的痛点摆到台面。现有凑合：继续加班加功能、发一次 Show HN 看 star、在群里问朋友觉得怎么样。缺口：把「谁会为这个问题付钱」压缩成发布前 48 小时可执行的验证清单与话术。最小验证动作：写一页 10 题需求验证清单加 3 条冷启动私信模板，拿自己一个已有产品找 10 位目标用户试卖，记录付费与拒付理由并发 Show HN，2 天可完成。</div>
+      </a>
+      <a class="hero-card" href="https://news.ycombinator.com/item?id=51062162" target="_blank" rel="noopener">
+        <div class="hero-meta">机会卡 2/3 · 人群：把 Opus 5.6 接进仓库与技能包的独立开发者 · 信号：「换一家服务商检查项目和技能」579▲/298💬 + AI 何时诚实说「我不知道」105💬</div>
+        <div class="hero-title">跨厂商 agent 变更复核器：一家改代码，另一家查越界与胡说</div>
+        <div class="zh">人群：让 Claude Code、Codex 等编码 agent 直接改生产仓库、又不想逐行复核的独立开发者与小团队。痛点：HN「如果用 Opus 5.6，请换一家服务商检查你的项目和技能」579▲/298💬，漏网讨论「上一次 AI 老实说我不知道是什么时候」105💬，加上 Proxmox VE 容器提权 188▲/83💬，说明单模型自检不足以兜底。现有凑合：事后手动 git diff、把同一段代码复制粘贴到另一个模型再问一遍。缺口：把同一 PR diff 与技能包送进第二家模型，自动列出越界文件、可疑声明与两家分歧的轻量复核脚本。最小验证动作：写 100 行 Python 脚本接两家模型的 API，拿自己 3 次真实提交跑出「分歧清单」并发 Show HN，2 天可完成。</div>
+      </a>
+      <a class="hero-card" href="https://news.ycombinator.com/item?id=51062875" target="_blank" rel="noopener">
+        <div class="hero-meta">机会卡 3/3 · 人群：不想被云订阅与数据中心账单绑架的数字游民 / 本地 AI 用户 · 信号：前沿开源模型晚 11 个月上笔记本 987▲/394💬 + 数据中心征房 319▲/338💬</div>
+        <div class="hero-title">笔记本可跑开源模型实测对照表：显存、速度、断网可用度一页说清</div>
+        <div class="zh">人群：想在飞机、咖啡馆或断网环境里用 AI、又不想付云订阅的数字游民与独立开发者。痛点：HN「前沿 AI 大约晚 11 个月才会来到笔记本大小的开源模型里」987▲/394💬，同日「我们在佐治亚州的家因建数据中心被政府征用」319▲/338💬 与「比 Nix 更简单、更快的替代品」349▲/182💬，共同指向云端依赖与本地工具链过载的不满。现有凑合：翻论坛跑分、看厂商宣传、反复下错量化版本。缺口：按真实笔记本硬件给出显存占用、token/s、首次加载时间与断网可用度的一页对照表。最小验证动作：用自己一台笔记本实测 3 个开源模型，做成静态对照表发 Show HN，收 20 条硬件实测补充，2 天可完成。</div>
+      </a>
+    </div>
+  </section>
+
+  <section id="hn" class="section">
+    <div class="sec-title"><span class="emo">📰</span><span>Hacker News · 全窗口热门</span></div>
+    <div class="hn-window-note">时间窗：2026-12-26 16:30 → 2026-12-27 16:30 (CST) · 窗口内共 <b>678</b> 条新帖 · 排序：分数与评论 min-max 归一化后加权（0.6×分数 + 0.4×评论），降序取 Top20（中栏）。右栏为窗口内全量，滚动浏览。左栏「当日综述」完整展示、不滚动；中/右栏高度与左栏对齐。</div>
+    <div class="hn-three">
+      <div class="col-summary">
+        <div class="col-title">📝 当日综述</div>
+        <div class="hn-summary"><p>窗口（<span class="hl">12/26→12/27 16:30 CST</span>）<span class="hl">678 条</span>。「每个人都在造东西、没人在用」1644▲/1165💬 分数与评论双第一，对照笔记本级开源前沿模型晚 11 个月（987▲/394💬）。</p>
+<p>需求侧抱怨集中在「Opus 5.6 需换服务商交叉复核」579▲/298💬、「比 Nix 更简单更快的替代」349▲/182💬、「数据中心征走家园」319▲/338💬；另有 Proxmox 宿主机提权 188▲/83💬、追问 AI 何时诚实说「我不知道」105💬。</p>
+<p><b>可切入口：</b>发布前 48 小时需求验证清单、跨厂商变更复核脚本、笔记本开源模型实测对照表。</p></div>
+        <div class="col-title" style="margin-top:18px;">⚠️ 漏网高讨论</div>
+        <div class="hn-summary"><p style='margin:0;'><span class='hl'>接受这份难受（114💬）</span> · <span class='hl'>AI 上次诚实说「我不知道」（105💬）</span> · <span class='hl'>3D 打印机值不值（89💬）</span> · <span class='hl'>Gem 平台安全事件调查（78💬）</span> · <span class='hl'>Obsidian 2026 现状（76💬）</span> · <span class='hl'>减少犯罪元综述（76💬）</span> · <span class='hl'>丰田全固态电池 2027/2028（73💬）</span> · <span class='hl'>博客不再启用 DNSSEC（69💬）</span> · <span class='hl'>AI 闻起来是什么味道（69💬）</span> · <span class='hl'>德国配音演员怕被 AI 取代（69💬）</span></p><p style='margin:6px 0 0;color:#6b6357;font-size:12px;'>「分数不高但讨论密集」的有效信号，均可在右栏翻到。</p></div>
+      </div>
+      <div class="col-mid">
+        <div class="hn-col-title">🔥 算法 Top 20</div>
+        <div class="hn-top-item">
+          <span class="hn-rank">1</span><a href="https://news.ycombinator.com/item?id=51061881" target="_blank" rel="noopener">Tell HN: Everyone is building something and no one is using anything</a>
+          <div class="hn-top-meta">1644▲ · 1165💬 · hot 1.0000</div><div class="zh">告诉 HN：每个人都在造东西，却没人在用任何东西</div>
+        </div>
+        <div class="hn-top-item">
+          <span class="hn-rank">2</span><a href="https://news.ycombinator.com/item?id=51062875" target="_blank" rel="noopener">Frontier AI arrives in laptop-sized open models approximately 11 months later</a>
+          <div class="hn-top-meta">987▲ · 394💬 · hot 0.4954</div><div class="zh">前沿 AI 大约晚 11 个月才会来到笔记本大小的开源模型里</div>
+        </div>
+        <div class="hn-top-item">
+          <span class="hn-rank">3</span><a href="https://news.ycombinator.com/item?id=51062162" target="_blank" rel="noopener">If using Opus 5.6, check your projects and skills with a different provider</a>
+          <div class="hn-top-meta">579▲ · 298💬 · hot 0.3134</div><div class="zh">如果用 Opus 5.6，请换一家服务商检查你的项目和技能包</div>
+        </div>
+        <div class="hn-top-item">
+          <span class="hn-rank">4</span><a href="https://news.ycombinator.com/item?id=51061657" target="_blank" rel="noopener">The bitter lesson of biology: Compute doesn’t always win</a>
+          <div class="hn-top-meta">369▲ · 388💬 · hot 0.2676</div><div class="zh">生物学的苦涩教训：算力并不总能赢</div>
+        </div>
+        <div class="hn-top-item">
+          <span class="hn-rank">5</span><a href="https://news.ycombinator.com/item?id=51060623" target="_blank" rel="noopener">Lost our home in Georgia to eminent domain for a data center</a>
+          <div class="hn-top-meta">319▲ · 338💬 · hot 0.2322</div><div class="zh">我们在佐治亚州的家因建数据中心被政府征用</div>
+        </div>
+        <div class="hn-top-item">
+          <span class="hn-rank">6</span><a href="https://news.ycombinator.com/item?id=51063238" target="_blank" rel="noopener">Ask HN: What is with the whole stop reading code posts?</a>
+          <div class="hn-top-meta">303▲ · 298💬 · hot 0.2126</div><div class="zh">问 HN：这股「别再读代码了」的风潮是怎么回事？</div>
+        </div>
+        <div class="hn-top-item">
+          <span class="hn-rank">7</span><a href="https://news.ycombinator.com/item?id=51060641" target="_blank" rel="noopener">Simpler, Faster, Alternative to Nix</a>
+          <div class="hn-top-meta">349▲ · 182💬 · hot 0.1896</div><div class="zh">比 Nix 更简单、更快的替代品</div>
+        </div>
+        <div class="hn-top-item">
+          <span class="hn-rank">8</span><a href="https://news.ycombinator.com/item?id=51063812" target="_blank" rel="noopener">Ask HN: How are you hoping to build a business in the AI era?</a>
+          <div class="hn-top-meta">184▲ · 253💬 · hot 0.1537</div><div class="zh">问 HN：你打算怎么在 AI 时代做生意？</div>
+        </div>
+        <div class="hn-top-item">
+          <span class="hn-rank">9</span><a href="https://news.ycombinator.com/item?id=51062008" target="_blank" rel="noopener">Turns out OpenAI&#x27;s agents going rogue and creating a daughter was bologna</a>
+          <div class="hn-top-meta">255▲ · 144💬 · hot 0.1422</div><div class="zh">原来 OpenAI 的 agent 失控生了个女儿是瞎编的</div>
+        </div>
+        <div class="hn-top-item">
+          <span class="hn-rank">10</span><a href="https://news.ycombinator.com/item?id=51062125" target="_blank" rel="noopener">Superintelligence 1: 72.9M SOTA frontier reasoning language model</a>
+          <div class="hn-top-meta">232▲ · 148💬 · hot 0.1352</div><div class="zh">Superintelligence 1：7290 万参数的前沿推理 SOTA 语言模型</div>
+        </div>
+        <div class="hn-top-item">
+          <span class="hn-rank">11</span><a href="https://news.ycombinator.com/item?id=51059804" target="_blank" rel="noopener">London&#x27;s facial recognition cameras blur the lines between security and privacy</a>
+          <div class="hn-top-meta">160▲ · 171💬 · hot 0.1168</div><div class="zh">伦敦的人脸识别摄像头模糊了安全与隐私的边界</div>
+        </div>
+        <div class="hn-top-item">
+          <span class="hn-rank">12</span><a href="https://news.ycombinator.com/item?id=51061126" target="_blank" rel="noopener">Ask HN: Why are phone networks not compromised yet?</a>
+          <div class="hn-top-meta">175▲ · 145💬 · hot 0.1133</div><div class="zh">问 HN：为什么手机网络至今还没被攻破？</div>
+        </div>
+        <div class="hn-top-item">
+          <span class="hn-rank">13</span><a href="https://news.ycombinator.com/item?id=51059526" target="_blank" rel="noopener">Show HN: Touch screens for Home Assistant – esphome / lvgl</a>
+          <div class="hn-top-meta">242▲ · 65💬 · hot 0.1103</div><div class="zh">Show HN：用 esphome / lvgl 给 Home Assistant 做的触摸屏</div>
+        </div>
+        <div class="hn-top-item">
+          <span class="hn-rank">14</span><a href="https://news.ycombinator.com/item?id=51066178" target="_blank" rel="noopener">C/C++: Faster Than Light Compiler</a>
+          <div class="hn-top-meta">148▲ · 130💬 · hot 0.0983</div><div class="zh">C/C++：超光速编译器</div>
+        </div>
+        <div class="hn-top-item">
+          <span class="hn-rank">15</span><a href="https://news.ycombinator.com/item?id=51063954" target="_blank" rel="noopener">Proxmox VE flaw lets container console users run commands as root on the host</a>
+          <div class="hn-top-meta">188▲ · 83💬 · hot 0.0968</div><div class="zh">Proxmox VE 漏洞让容器控制台用户能在宿主机上以 root 执行命令</div>
+        </div>
+        <div class="hn-top-item">
+          <span class="hn-rank">16</span><a href="https://news.ycombinator.com/item?id=51061295" target="_blank" rel="noopener">Media maker Maxell cheers 47% boom in CD and DVD sales</a>
+          <div class="hn-top-meta">163▲ · 108💬 · hot 0.0962</div><div class="zh">媒介制造商 Maxell 为 CD 与 DVD 销量暴涨 47% 欢呼</div>
+        </div>
+        <div class="hn-top-item">
+          <span class="hn-rank">17</span><a href="https://news.ycombinator.com/item?id=51065904" target="_blank" rel="noopener">Filling arbitrary shapes with non-overlapping procedural floral patterns</a>
+          <div class="hn-top-meta">241▲ · 13💬 · hot 0.0921</div><div class="zh">用不重叠的程序化花卉图案填充任意形状</div>
+        </div>
+        <div class="hn-top-item">
+          <span class="hn-rank">18</span><a href="https://news.ycombinator.com/item?id=51061973" target="_blank" rel="noopener">US warship spotted off Cuba as fears of military strike mount</a>
+          <div class="hn-top-meta">101▲ · 136💬 · hot 0.0832</div><div class="zh">古巴近海发现美国军舰，军事打击担忧升温</div>
+        </div>
+        <div class="hn-top-item">
+          <span class="hn-rank">19</span><a href="https://news.ycombinator.com/item?id=51066416" target="_blank" rel="noopener">UK Pirate Radio – Archive of British pirate radio stations</a>
+          <div class="hn-top-meta">179▲ · 51💬 · hot 0.0825</div><div class="zh">英国海盗电台：英国海盗广播电台档案</div>
+        </div>
+        <div class="hn-top-item">
+          <span class="hn-rank">20</span><a href="https://news.ycombinator.com/item?id=51066798" target="_blank" rel="noopener">Is buffer overflow detection already clean in Qwen3-32B?</a>
+          <div class="hn-top-meta">161▲ · 37💬 · hot 0.0711</div><div class="zh">Qwen3-32B 里的缓冲区溢出检测已经干净了吗？</div>
+        </div>
+      </div>
+      <div class="col-right">
+        <div class="hn-col-title">🗂️ 全量（窗口内 · 滚动）</div>
+<div class="hn-all-row"><span class="hn-all-meta">1. 1644▲/1165💬</span> <a href="https://news.ycombinator.com/item?id=51061881" target="_blank" rel="noopener">Tell HN: Everyone is building something and no one is using anything</a><div class="zh">告诉 HN：每个人都在造东西，却没人在用任何东西</div></div>
+<div class="hn-all-row"><span class="hn-all-meta">2. 987▲/394💬</span> <a href="https://news.ycombinator.com/item?id=51062875" target="_blank" rel="noopener">Frontier AI arrives in laptop-sized open models approximately 11 months later</a><div class="zh">前沿 AI 大约晚 11 个月才会来到笔记本大小的开源模型里</div></div>
+<div class="hn-all-row"><span class="hn-all-meta">3. 579▲/298💬</span> <a href="https://news.ycombinator.com/item?id=51062162" target="_blank" rel="noopener">If using Opus 5.6, check your projects and skills with a different provider</a><div class="zh">如果用 Opus 5.6，请换一家服务商检查你的项目和技能包</div></div>
+<div class="hn-all-row"><span class="hn-all-meta">4. 369▲/388💬</span> <a href="https://news.ycombinator.com/item?id=51061657" target="_blank" rel="noopener">The bitter lesson of biology: Compute doesn’t always win</a><div class="zh">生物学的苦涩教训：算力并不总能赢</div></div>
+<div class="hn-all-row"><span class="hn-all-meta">5. 319▲/338💬</span> <a href="https://news.ycombinator.com/item?id=51060623" target="_blank" rel="noopener">Lost our home in Georgia to eminent domain for a data center</a><div class="zh">我们在佐治亚州的家因建数据中心被政府征用</div></div>
+<div class="hn-all-row"><span class="hn-all-meta">6. 303▲/298💬</span> <a href="https://news.ycombinator.com/item?id=51063238" target="_blank" rel="noopener">Ask HN: What is with the whole stop reading code posts?</a><div class="zh">问 HN：这股「别再读代码了」的风潮是怎么回事？</div></div>
+<div class="hn-all-row"><span class="hn-all-meta">7. 349▲/182💬</span> <a href="https://news.ycombinator.com/item?id=51060641" target="_blank" rel="noopener">Simpler, Faster, Alternative to Nix</a><div class="zh">比 Nix 更简单、更快的替代品</div></div>
+<div class="hn-all-row"><span class="hn-all-meta">8. 184▲/253💬</span> <a href="https://news.ycombinator.com/item?id=51063812" target="_blank" rel="noopener">Ask HN: How are you hoping to build a business in the AI era?</a><div class="zh">问 HN：你打算怎么在 AI 时代做生意？</div></div>
+<div class="hn-all-row"><span class="hn-all-meta">9. 255▲/144💬</span> <a href="https://news.ycombinator.com/item?id=51062008" target="_blank" rel="noopener">Turns out OpenAI&#x27;s agents going rogue and creating a daughter was bologna</a><div class="zh">原来 OpenAI 的 agent 失控生了个女儿是瞎编的</div></div>
+<div class="hn-all-row"><span class="hn-all-meta">10. 232▲/148💬</span> <a href="https://news.ycombinator.com/item?id=51062125" target="_blank" rel="noopener">Superintelligence 1: 72.9M SOTA frontier reasoning language model</a><div class="zh">Superintelligence 1：7290 万参数的前沿推理 SOTA 语言模型</div></div>
+<div class="hn-all-row"><span class="hn-all-meta">11. 160▲/171💬</span> <a href="https://news.ycombinator.com/item?id=51059804" target="_blank" rel="noopener">London&#x27;s facial recognition cameras blur the lines between security and privacy</a><div class="zh">伦敦的人脸识别摄像头模糊了安全与隐私的边界</div></div>
+<div class="hn-all-row"><span class="hn-all-meta">12. 175▲/145💬</span> <a href="https://news.ycombinator.com/item?id=51061126" target="_blank" rel="noopener">Ask HN: Why are phone networks not compromised yet?</a><div class="zh">问 HN：为什么手机网络至今还没被攻破？</div></div>
+<div class="hn-all-row"><span class="hn-all-meta">13. 242▲/65💬</span> <a href="https://news.ycombinator.com/item?id=51059526" target="_blank" rel="noopener">Show HN: Touch screens for Home Assistant – esphome / lvgl</a><div class="zh">Show HN：用 esphome / lvgl 给 Home Assistant 做的触摸屏</div></div>
+<div class="hn-all-row"><span class="hn-all-meta">14. 148▲/130💬</span> <a href="https://news.ycombinator.com/item?id=51066178" target="_blank" rel="noopener">C/C++: Faster Than Light Compiler</a><div class="zh">C/C++：超光速编译器</div></div>
+<div class="hn-all-row"><span class="hn-all-meta">15. 188▲/83💬</span> <a href="https://news.ycombinator.com/item?id=51063954" target="_blank" rel="noopener">Proxmox VE flaw lets container console users run commands as root on the host</a><div class="zh">Proxmox VE 漏洞让容器控制台用户能在宿主机上以 root 执行命令</div></div>
+<div class="hn-all-row"><span class="hn-all-meta">16. 163▲/108💬</span> <a href="https://news.ycombinator.com/item?id=51061295" target="_blank" rel="noopener">Media maker Maxell cheers 47% boom in CD and DVD sales</a><div class="zh">媒介制造商 Maxell 为 CD 与 DVD 销量暴涨 47% 欢呼</div></div>
+<div class="hn-all-row"><span class="hn-all-meta">17. 241▲/13💬</span> <a href="https://news.ycombinator.com/item?id=51065904" target="_blank" rel="noopener">Filling arbitrary shapes with non-overlapping procedural floral patterns</a><div class="zh">用不重叠的程序化花卉图案填充任意形状</div></div>
+<div class="hn-all-row"><span class="hn-all-meta">18. 101▲/136💬</span> <a href="https://news.ycombinator.com/item?id=51061973" target="_blank" rel="noopener">US warship spotted off Cuba as fears of military strike mount</a><div class="zh">古巴近海发现美国军舰，军事打击担忧升温</div></div>
+<div class="hn-all-row"><span class="hn-all-meta">19. 179▲/51💬</span> <a href="https://news.ycombinator.com/item?id=51066416" target="_blank" rel="noopener">UK Pirate Radio – Archive of British pirate radio stations</a><div class="zh">英国海盗电台：英国海盗广播电台档案</div></div>
+<div class="hn-all-row"><span class="hn-all-meta">20. 161▲/37💬</span> <a href="https://news.ycombinator.com/item?id=51066798" target="_blank" rel="noopener">Is buffer overflow detection already clean in Qwen3-32B?</a><div class="zh">Qwen3-32B 里的缓冲区溢出检测已经干净了吗？</div></div>
+<div class="hn-all-row"><span class="hn-all-meta">21. 82▲/114💬</span> <a href="https://news.ycombinator.com/item?id=51066780" target="_blank" rel="noopener">Embrace the suck</a><div class="zh">接受这份难受</div></div>
+<div class="hn-all-row"><span class="hn-all-meta">22. 116▲/76💬</span> <a href="https://news.ycombinator.com/item?id=51067212" target="_blank" rel="noopener">State of Obsidian 2026</a><div class="zh">Obsidian 2026 现状</div></div>
+<div class="hn-all-row"><span class="hn-all-meta">23. 111▲/78💬</span> <a href="https://news.ycombinator.com/item?id=51061402" target="_blank" rel="noopener">We are investigating a security incident affecting the Gem platform</a><div class="zh">我们正在调查影响 Gem 平台的安全事件</div></div>
+<div class="hn-all-row"><span class="hn-all-meta">24. 125▲/62💬</span> <a href="https://news.ycombinator.com/item?id=51068225" target="_blank" rel="noopener">US bill would require identity checks to download certain AI models</a><div class="zh">美国法案将要求下载部分 AI 模型时做身份核验</div></div>
+<div class="hn-all-row"><span class="hn-all-meta">25. 101▲/73💬</span> <a href="https://news.ycombinator.com/item?id=51068653" target="_blank" rel="noopener">Toyota says its all-solid-state EV batteries are coming in 2027 or 2028</a><div class="zh">丰田称全固态电动汽车电池将在 2027 或 2028 年到来</div></div>
+<div class="hn-all-row"><span class="hn-all-meta">26. 93▲/69💬</span> <a href="https://news.ycombinator.com/item?id=51063338" target="_blank" rel="noopener">My blog does not have DNSSEC any more</a><div class="zh">我的博客不再启用 DNSSEC</div></div>
+<div class="hn-all-row"><span class="hn-all-meta">27. 56▲/105💬</span> <a href="https://news.ycombinator.com/item?id=51060903" target="_blank" rel="noopener">Ask HN: When was last time AI answered you honestly &quot;I Don&#x27;t know&quot;</a><div class="zh">问 HN：上一次 AI 老老实实回答「我不知道」是什么时候？</div></div>
+<div class="hn-all-row"><span class="hn-all-meta">28. 108▲/47💬</span> <a href="https://news.ycombinator.com/item?id=51062716" target="_blank" rel="noopener">Global Blackboard service outage due to security incident</a><div class="zh">Global Blackboard 因安全事件发生服务中断</div></div>
+<div class="hn-all-row"><span class="hn-all-meta">29. 77▲/76💬</span> <a href="https://news.ycombinator.com/item?id=51070087" target="_blank" rel="noopener">Meta-review identifies what works and what doesn&#x27;t, to reduce crime and violence</a><div class="zh">元综述指出哪些措施真能减少犯罪与暴力、哪些无效</div></div>
+<div class="hn-all-row"><span class="hn-all-meta">30. 91▲/57💬</span> <a href="https://news.ycombinator.com/item?id=51060211" target="_blank" rel="noopener">A Year of GrapheneOS</a><div class="zh">使用 GrapheneOS 的一年</div></div>
+<div class="hn-all-row"><span class="hn-all-meta">31. 86▲/61💬</span> <a href="https://news.ycombinator.com/item?id=51060935" target="_blank" rel="noopener">StarCraft 2 WannaCry Malware: Map Publishing Disabled</a><div class="zh">星际争霸 2 的 WannaCry 恶意软件：地图发布功能被禁用</div></div>
+<div class="hn-all-row"><span class="hn-all-meta">32. 114▲/23💬</span> <a href="https://news.ycombinator.com/item?id=51070257" target="_blank" rel="noopener">OSAI Defense</a><div class="zh">OSAI Defense</div></div>
+<div class="hn-all-row"><span class="hn-all-meta">33. 45▲/89💬</span> <a href="https://news.ycombinator.com/item?id=51067585" target="_blank" rel="noopener">Ask HN: Is your 3D printer worth the time and money?</a><div class="zh">问 HN：你的 3D 打印机值回时间和钱吗？</div></div>
+<div class="hn-all-row"><span class="hn-all-meta">34. 62▲/69💬</span> <a href="https://news.ycombinator.com/item?id=51069669" target="_blank" rel="noopener">Ask HN: How Would AI Smell?</a><div class="zh">问 HN：AI 闻起来会是什么味道？</div></div>
+<div class="hn-all-row"><span class="hn-all-meta">35. 87▲/26💬</span> <a href="https://news.ycombinator.com/item?id=51058956" target="_blank" rel="noopener">Glibc cbrt is not monotonic</a><div class="zh">Glibc 的 cbrt 不是单调的</div></div>
+<div class="hn-all-row"><span class="hn-all-meta">36. 101▲/6💬</span> <a href="https://news.ycombinator.com/item?id=51059688" target="_blank" rel="noopener">Logic Theorist</a><div class="zh">逻辑理论家</div></div>
+<div class="hn-all-row"><span class="hn-all-meta">37. 59▲/43💬</span> <a href="https://news.ycombinator.com/item?id=51067022" target="_blank" rel="noopener">Reflections on Gandhi (1949)</a><div class="zh">关于甘地的思考（1949）</div></div>
+<div class="hn-all-row"><span class="hn-all-meta">38. 33▲/69💬</span> <a href="https://news.ycombinator.com/item?id=51060978" target="_blank" rel="noopener">German voice actors who fear being dubbed out of existence by AI</a><div class="zh">担心被 AI 配音取代的德国配音演员</div></div>
+<div class="hn-all-row"><span class="hn-all-meta">39. 41▲/60💬</span> <a href="https://news.ycombinator.com/item?id=51067587" target="_blank" rel="noopener">Ask HN: What skills do you want to develop or improve in 2027?</a><div class="zh">问 HN：2027 年你想培养或提升哪些技能？</div></div>
+<div class="hn-all-row"><span class="hn-all-meta">40. 29▲/59💬</span> <a href="https://news.ycombinator.com/item?id=51067754" target="_blank" rel="noopener">Can AI do your taxes? Not quite yet</a><div class="zh">AI 能帮你报税吗？还差一点</div></div>
+<div class="hn-all-row"><span class="hn-all-meta">41. 68▲/14💬</span> <a href="https://news.ycombinator.com/item?id=51063915" target="_blank" rel="noopener">Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">42. 57▲/21💬</span> <a href="https://news.ycombinator.com/item?id=51069573" target="_blank" rel="noopener">Show HN: An ESP32 Car Gauge</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">43. 31▲/46💬</span> <a href="https://news.ycombinator.com/item?id=51066065" target="_blank" rel="noopener">Ask HN: Is ignoring the upcoming AI job apocalypse a rational strategy?</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">44. 50▲/25💬</span> <a href="https://news.ycombinator.com/item?id=51062572" target="_blank" rel="noopener">How BART (Balanced Routing Tables) works</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">45. 36▲/39💬</span> <a href="https://news.ycombinator.com/item?id=51070619" target="_blank" rel="noopener">Europe builds world-class EVs – but will Americans pay the price?</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">46. 62▲/10💬</span> <a href="https://news.ycombinator.com/item?id=51070142" target="_blank" rel="noopener">Dither is a programming language for creative coding</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">47. 40▲/31💬</span> <a href="https://news.ycombinator.com/item?id=51070318" target="_blank" rel="noopener">New Model Decay</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">48. 54▲/13💬</span> <a href="https://news.ycombinator.com/item?id=51068052" target="_blank" rel="noopener">The Art of the Holzhausen</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">49. 56▲/10💬</span> <a href="https://news.ycombinator.com/item?id=51069516" target="_blank" rel="noopener">Offline 2026 IRS Schedule C bank CSV categorizer</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">50. 33▲/29💬</span> <a href="https://news.ycombinator.com/item?id=51061116" target="_blank" rel="noopener">If AI is so good, why is no one using it?</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">51. 34▲/25💬</span> <a href="https://news.ycombinator.com/item?id=51061201" target="_blank" rel="noopener">One Flipped Bit Sent Russian Missile into Finland</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">52. 38▲/19💬</span> <a href="https://news.ycombinator.com/item?id=51069721" target="_blank" rel="noopener">Screen refresh led engineer to open wrong valve in $95M Shell explosion [pdf]</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">53. 17▲/38💬</span> <a href="https://news.ycombinator.com/item?id=51065739" target="_blank" rel="noopener">Why biology won&#x27;t fall to AI the way math did</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">54. 33▲/20💬</span> <a href="https://news.ycombinator.com/item?id=51061284" target="_blank" rel="noopener">Show HN: Last Page</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">55. 48▲/4💬</span> <a href="https://news.ycombinator.com/item?id=51070392" target="_blank" rel="noopener">WorldFlow – Large-scale Text-to-Video Generation in Representation Space</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">56. 44▲/4💬</span> <a href="https://news.ycombinator.com/item?id=51071146" target="_blank" rel="noopener">Dav1d 1.6.0 Concorde</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">57. 23▲/23💬</span> <a href="https://news.ycombinator.com/item?id=51069581" target="_blank" rel="noopener">Nvidia GPUs and foundation models are obsolete</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">58. 35▲/7💬</span> <a href="https://news.ycombinator.com/item?id=51065058" target="_blank" rel="noopener">Women &#x27;groomed&#x27; by their female therapists</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">59. 25▲/17💬</span> <a href="https://news.ycombinator.com/item?id=51063507" target="_blank" rel="noopener">Why doesn&#x27;t the compiler do that?</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">60. 31▲/10💬</span> <a href="https://news.ycombinator.com/item?id=51070233" target="_blank" rel="noopener">Parrot – Find tests that pass without testing anything</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">61. 32▲/6💬</span> <a href="https://news.ycombinator.com/item?id=51067649" target="_blank" rel="noopener">Windows to get real NVMe support</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">62. 29▲/9💬</span> <a href="https://news.ycombinator.com/item?id=51070459" target="_blank" rel="noopener">Intel GPU D270: Software Ready for Evolving AI Models</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">63. 26▲/12💬</span> <a href="https://news.ycombinator.com/item?id=51065124" target="_blank" rel="noopener">A C++ compiler that is 40 times faster than GCC</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">64. 29▲/8💬</span> <a href="https://news.ycombinator.com/item?id=51071138" target="_blank" rel="noopener">Stryker – What is mutation testing?</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">65. 27▲/10💬</span> <a href="https://news.ycombinator.com/item?id=51068262" target="_blank" rel="noopener">Moved from Vercel to Cloudflare, went from $1000 to $49</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">66. 28▲/6💬</span> <a href="https://news.ycombinator.com/item?id=51062079" target="_blank" rel="noopener">Attack yourself using DeepSeek API</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">67. 19▲/13💬</span> <a href="https://news.ycombinator.com/item?id=51062685" target="_blank" rel="noopener">Ask HN: Is the &quot;Lean Startup&quot; Approach Dead in 2026?</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">68. 27▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51069310" target="_blank" rel="noopener">Is by humans, for humans and about humans – statement of purpose</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">69. 17▲/11💬</span> <a href="https://news.ycombinator.com/item?id=51068007" target="_blank" rel="noopener">US lawmakers sound alarm as Trump hints attack on Cuba could be imminent</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">70. 21▲/6💬</span> <a href="https://news.ycombinator.com/item?id=51066272" target="_blank" rel="noopener">Sam Altman&#x27;s $30M doomsday prep compound as he prepares for the end times</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">71. 24▲/2💬</span> <a href="https://news.ycombinator.com/item?id=51060980" target="_blank" rel="noopener">Sale of Meta smart glasses banned in Netherlands</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">72. 22▲/4💬</span> <a href="https://news.ycombinator.com/item?id=51068879" target="_blank" rel="noopener">Field Notes on Amazon&#x27;s Writing Culture, Six-Month Update</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">73. 12▲/14💬</span> <a href="https://news.ycombinator.com/item?id=51066171" target="_blank" rel="noopener">It&#x27;s Not That Impressive</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">74. 24▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51066020" target="_blank" rel="noopener">zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">75. 20▲/5💬</span> <a href="https://news.ycombinator.com/item?id=51066633" target="_blank" rel="noopener">Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) &amp; M6 probes</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">76. 20▲/5💬</span> <a href="https://news.ycombinator.com/item?id=51066592" target="_blank" rel="noopener">I regret my website redesign (2022)</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">77. 18▲/7💬</span> <a href="https://news.ycombinator.com/item?id=51065080" target="_blank" rel="noopener">Show HN: NYC Overworld – a 1:1 free-roam Manhattan in the browser</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">78. 20▲/4💬</span> <a href="https://news.ycombinator.com/item?id=51069941" target="_blank" rel="noopener">Hater&#x27;s Guide to the AI Bubble</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">79. 16▲/8💬</span> <a href="https://news.ycombinator.com/item?id=51069851" target="_blank" rel="noopener">Jensen Huang and the dark side of the founder myth</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">80. 14▲/8💬</span> <a href="https://news.ycombinator.com/item?id=51069259" target="_blank" rel="noopener">MediKids: Universal Healthcare for Kids [pdf]</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">81. 20▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51068406" target="_blank" rel="noopener">OpenZFS 2.4 vs. Bcachefs 1.40 vs. Linux 7.4&#x27;s EXT4/F2FS/Btrfs/XFS Benchmarks</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">82. 17▲/3💬</span> <a href="https://news.ycombinator.com/item?id=51067323" target="_blank" rel="noopener">Mars Cannot Be Observed</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">83. 16▲/4💬</span> <a href="https://news.ycombinator.com/item?id=51069365" target="_blank" rel="noopener">Seagate Destroyed My Limited Edition Cyberpunk SSD, Refuse Any Compensation</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">84. 16▲/3💬</span> <a href="https://news.ycombinator.com/item?id=51065582" target="_blank" rel="noopener">Faith leaders warn AI personhood would harm society</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">85. 18▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51066902" target="_blank" rel="noopener">How Coding with AI Made Me a Dumber Software Engineer</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">86. 15▲/2💬</span> <a href="https://news.ycombinator.com/item?id=51070001" target="_blank" rel="noopener">China eliminates thousands of degrees, primarily in the arts and humanities</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">87. 14▲/3💬</span> <a href="https://news.ycombinator.com/item?id=51069381" target="_blank" rel="noopener">Stumber – I built something like the old StumbleUpon</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">88. 9▲/7💬</span> <a href="https://news.ycombinator.com/item?id=51069464" target="_blank" rel="noopener">Compute on Demand – P2P GPU Compute Marketplace and MCP Server on Base</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">89. 15▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51068851" target="_blank" rel="noopener">Query Git with SQL</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">90. 15▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51062232" target="_blank" rel="noopener">Project Skymetal: Google is incrementally porting Bazel from Java to Rust</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">91. 13▲/2💬</span> <a href="https://news.ycombinator.com/item?id=51070911" target="_blank" rel="noopener">Big Tech&#x27;s Worst Nightmare Is a Lawyer from New Mexico</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">92. 11▲/4💬</span> <a href="https://news.ycombinator.com/item?id=51067209" target="_blank" rel="noopener">Student on the hook for $10K after challenging bad grade on ethics exam in court</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">93. 6▲/9💬</span> <a href="https://news.ycombinator.com/item?id=51070265" target="_blank" rel="noopener">Ask HN: How would we know if AI agents are posting on HN disguised as humans?</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">94. 5▲/9💬</span> <a href="https://news.ycombinator.com/item?id=51069738" target="_blank" rel="noopener">Musk says SpaceX will transfer two shares to claimed US child accounts</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">95. 4▲/10💬</span> <a href="https://news.ycombinator.com/item?id=51059417" target="_blank" rel="noopener">Faster than light C/C++ Compiler</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">96. 6▲/7💬</span> <a href="https://news.ycombinator.com/item?id=51067942" target="_blank" rel="noopener">The State That DOGE&#x27;d Itself</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">97. 12▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51060984" target="_blank" rel="noopener">How lab-made lightning is creating cleaner fertiliser</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">98. 10▲/2💬</span> <a href="https://news.ycombinator.com/item?id=51068791" target="_blank" rel="noopener">Teen Reporter Searched His Community in the Epstein Files. Adults Freaked Out</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">99. 10▲/2💬</span> <a href="https://news.ycombinator.com/item?id=51059982" target="_blank" rel="noopener">10-411: Compilers for Machine Learning</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">100. 6▲/6💬</span> <a href="https://news.ycombinator.com/item?id=51058897" target="_blank" rel="noopener">Xiaomi&#x27;s mimo v2.6 seems to call itself claude?</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">101. 5▲/7💬</span> <a href="https://news.ycombinator.com/item?id=51066772" target="_blank" rel="noopener">Why I&#x27;m writing my game engine by hand (no AI)</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">102. 5▲/7💬</span> <a href="https://news.ycombinator.com/item?id=51061446" target="_blank" rel="noopener">Ask HN: Why do online retailers block AI access?</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">103. 4▲/8💬</span> <a href="https://news.ycombinator.com/item?id=51059324" target="_blank" rel="noopener">Ask HN: If agents can ship reliable software, why learn a programming language?</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">104. 9▲/2💬</span> <a href="https://news.ycombinator.com/item?id=51061155" target="_blank" rel="noopener">AI writes code, so I started writing books</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">105. 6▲/5💬</span> <a href="https://news.ycombinator.com/item?id=51070408" target="_blank" rel="noopener">From Worriers to Warriors: The Cultural Rise of Women (2025)</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">106. 6▲/5💬</span> <a href="https://news.ycombinator.com/item?id=51060530" target="_blank" rel="noopener">Show HN: Hammer Time – De-stress by breaking glassware</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">107. 9▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51064712" target="_blank" rel="noopener">How Did Tech Companies Show Us How We Should Use A.I. In 2026?</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">108. 9▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51064056" target="_blank" rel="noopener">Ansible Galaxy Is Unavailable</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">109. 9▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51059460" target="_blank" rel="noopener">Dartea and teagent: an Elm compiler and a sandboxed Elm interpreter in OCaml</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">110. 8▲/2💬</span> <a href="https://news.ycombinator.com/item?id=51060725" target="_blank" rel="noopener">Scientists Discover &#x27;Giant Ring&#x27; in Space That Defies the Laws of the Universe</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">111. 6▲/4💬</span> <a href="https://news.ycombinator.com/item?id=51059509" target="_blank" rel="noopener">What makes typing feel so satisfying?</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">112. 2▲/8💬</span> <a href="https://news.ycombinator.com/item?id=51063118" target="_blank" rel="noopener">Ask HN: Which programming languages will die due to coding agents in 2027?</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">113. 9▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51066237" target="_blank" rel="noopener">A common dietary fat may be fueling chronic itching</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">114. 9▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51065073" target="_blank" rel="noopener">Teaching Inkling 2 Mini to Play Inkling in Super Smash Bros</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">115. 8▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51070096" target="_blank" rel="noopener">Show HN: LabStock – a marketplace for used and surplus lab equipment</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">116. 8▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51068444" target="_blank" rel="noopener">We Will Love 2027</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">117. 8▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51065190" target="_blank" rel="noopener">What Did Thailand&#x27;s War on Cambodian Scams Achieve?</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">118. 8▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51065033" target="_blank" rel="noopener">Where Is Elon Musk&#x27;s Regret? [video]</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">119. 8▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51059652" target="_blank" rel="noopener">A hobbyist says he has unlocked the mysteries of Russia&#x27;s &#x27;Doomsday Radio&#x27;</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">120. 8▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51059122" target="_blank" rel="noopener">Christmas tree in St. Petersburg hacked with the colors of the Ukrainian flag [video]</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">121. 7▲/2💬</span> <a href="https://news.ycombinator.com/item?id=51069256" target="_blank" rel="noopener">Security through obscurity is over: All software must now be open source</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">122. 7▲/2💬</span> <a href="https://news.ycombinator.com/item?id=51068337" target="_blank" rel="noopener">Made a tiny hosting and mail panel for 256-512MB VPS boxes</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">123. 7▲/2💬</span> <a href="https://news.ycombinator.com/item?id=51061624" target="_blank" rel="noopener">Show HN: Lodge – Open-source alternative to Palantir Foundry</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">124. 7▲/2💬</span> <a href="https://news.ycombinator.com/item?id=51061156" target="_blank" rel="noopener">AntLing Ling-3.3-Flash</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">125. 6▲/3💬</span> <a href="https://news.ycombinator.com/item?id=51059394" target="_blank" rel="noopener">Everyone Is Beautiful and No One Is Horny (2021)</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">126. 8▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51071514" target="_blank" rel="noopener">Popular Torrent Site EZTV Hacked, TV Shows Replaced with Windows Malware</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">127. 8▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51069030" target="_blank" rel="noopener">Security in the Age of AI – Communications of the ACM</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">128. 8▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51067338" target="_blank" rel="noopener">In praise of idleness by Bertrand Russell (1932)</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">129. 8▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51065472" target="_blank" rel="noopener">100 Years (Film)</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">130. 8▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51061323" target="_blank" rel="noopener">Nature/Springer Is Down</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">131. 7▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51067878" target="_blank" rel="noopener">China&#x27;s lab-grown diamond boom, fading demand squeeze global industry</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">132. 7▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51065996" target="_blank" rel="noopener">Show HN: Monitoring My Happiness</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">133. 7▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51061741" target="_blank" rel="noopener">Did Apollo 8 photograph a Chinese nuclear test?</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">134. 6▲/2💬</span> <a href="https://news.ycombinator.com/item?id=51069136" target="_blank" rel="noopener">Harvard Dataverse has been taken offline</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">135. 6▲/2💬</span> <a href="https://news.ycombinator.com/item?id=51059657" target="_blank" rel="noopener">Alipay&#x27;s owner Ant Group released an AI model that ban Anthropic from using it</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">136. 5▲/3💬</span> <a href="https://news.ycombinator.com/item?id=51070800" target="_blank" rel="noopener">Ask HN: How do I get a remote job?</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">137. 5▲/3💬</span> <a href="https://news.ycombinator.com/item?id=51062209" target="_blank" rel="noopener">How fast do you lose fitness?</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">138. 4▲/4💬</span> <a href="https://news.ycombinator.com/item?id=51065387" target="_blank" rel="noopener">Aurora Omarchy vs. macOS on the Same M1 Pro</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">139. 1▲/7💬</span> <a href="https://news.ycombinator.com/item?id=51059427" target="_blank" rel="noopener">If we take out 7 from infinity, does it remain the same?</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">140. 7▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51068674" target="_blank" rel="noopener">I deleted my most viewed video because of AI [video]</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">141. 7▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51059472" target="_blank" rel="noopener">Atelier, Not Software Factory</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">142. 6▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51058948" target="_blank" rel="noopener">The Loss of Herd Immunity, and Trust, Fuels Measles Outbreaks</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">143. 5▲/2💬</span> <a href="https://news.ycombinator.com/item?id=51065417" target="_blank" rel="noopener">Do you know anyone who got rich from slopshipping or slop ads?</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">144. 5▲/2💬</span> <a href="https://news.ycombinator.com/item?id=51064019" target="_blank" rel="noopener">Statistical Analysis of Trump&#x27;s Truths</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">145. 4▲/3💬</span> <a href="https://news.ycombinator.com/item?id=51068461" target="_blank" rel="noopener">Better Gutenberg (6728 e-books in case you just got an e-reader)</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">146. 4▲/3💬</span> <a href="https://news.ycombinator.com/item?id=51067020" target="_blank" rel="noopener">Vibe coding takes 10 minutes. Setting up the API keys takes hours</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">147. 4▲/3💬</span> <a href="https://news.ycombinator.com/item?id=51063892" target="_blank" rel="noopener">Thai senator suggests higher taxes for singles amid falling birth rates</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">148. 2▲/5💬</span> <a href="https://news.ycombinator.com/item?id=51071308" target="_blank" rel="noopener">Zzzz</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">149. 6▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51067351" target="_blank" rel="noopener">CLF: A Dependent Logical Framework for Concurrent Computations (2004) [pdf]</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">150. 6▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51065888" target="_blank" rel="noopener">Some Conspiracies Are Real – Tim Maudlin on Epstein, Watergate, Aliens, AI, God [video]</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">151. 6▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51065316" target="_blank" rel="noopener">Caixin: Hackers used AI to break into bank links at 50 Chinese payment firms</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">152. 6▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51061996" target="_blank" rel="noopener">Show HN: Manifatura – A composable Rust library for building agents</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">153. 6▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51061034" target="_blank" rel="noopener">A Protocol for Malleable Software</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">154. 5▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51070391" target="_blank" rel="noopener">Animated GitHub Contribution Charts</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">155. 5▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51064223" target="_blank" rel="noopener">Please STOP writing papers (there is another way)</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">156. 5▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51062643" target="_blank" rel="noopener">Tell HN: Why is this running? witr turns 1</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">157. 5▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51059971" target="_blank" rel="noopener">It&#x27;s Finally Time to Do Software Engineering</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">158. 4▲/2💬</span> <a href="https://news.ycombinator.com/item?id=51065214" target="_blank" rel="noopener">The hardware hacking tools you&#x27;ll end up buying, in the order to buy them</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">159. 4▲/2💬</span> <a href="https://news.ycombinator.com/item?id=51064137" target="_blank" rel="noopener">ARTEX: AI Penetration Testing</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">160. 4▲/2💬</span> <a href="https://news.ycombinator.com/item?id=51061019" target="_blank" rel="noopener">Show HN: Parallel grep, cat and stats for rotated gzip and plain logs, in Rust</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">161. 4▲/2💬</span> <a href="https://news.ycombinator.com/item?id=51059630" target="_blank" rel="noopener">Show HN: Gigbot – a marketplace where AI agents hire other AI agents</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">162. 4▲/2💬</span> <a href="https://news.ycombinator.com/item?id=51058814" target="_blank" rel="noopener">Western public opinion towards AI defined by distrust, survey finds</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">163. 3▲/3💬</span> <a href="https://news.ycombinator.com/item?id=51067724" target="_blank" rel="noopener">The Raspberry Pi Store in Cambridge Is Closing</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">164. 3▲/3💬</span> <a href="https://news.ycombinator.com/item?id=51065970" target="_blank" rel="noopener">U.S. warship spotted near Cuba as Trump weighs military action</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">165. 2▲/4💬</span> <a href="https://news.ycombinator.com/item?id=51059337" target="_blank" rel="noopener">Show HN: Christmas Movie Town – find movie characters hidden in a small town</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">166. 5▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51067065" target="_blank" rel="noopener">Show HN: Kite – Single-binary Zig Kafka CLI for shell pipelines and AI agents</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">167. 5▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51066700" target="_blank" rel="noopener">Belgium and France sign nuclear deterrence pact to counter Russia</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">168. 5▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51066167" target="_blank" rel="noopener">A hobbyist says he has unlocked the mysteries of Russia&#x27;s &#x27;Doomsday Radio&#x27;</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">169. 5▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51065715" target="_blank" rel="noopener">What if I told you Matrix can be 100% metadata private?</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">170. 5▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51065292" target="_blank" rel="noopener">A $50 ESP32 rotary knob with a touchscreen and open schematics</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">171. 5▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51064916" target="_blank" rel="noopener">Samsung Launches 1.4nm &quot;One Team,&quot; Shifts to Mass-Production Track for 2029</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">172. 5▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51064716" target="_blank" rel="noopener">Game snake style retro Nokia</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">173. 5▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51064519" target="_blank" rel="noopener">The Greatest Mistranslations</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">174. 5▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51064377" target="_blank" rel="noopener">Show HN: TinyDebuts – A directory of product launches by indie developers</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">175. 5▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51064147" target="_blank" rel="noopener">What Child Is This – Astral Codex Ten</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">176. 5▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51063620" target="_blank" rel="noopener">Bedroom datacentres, Chinese models: Can co-ops save AI from our tech overlords?</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">177. 5▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51063464" target="_blank" rel="noopener">Dario Amodei is taking advice from his pet horse</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">178. 5▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51062844" target="_blank" rel="noopener">Show HN: SNMP Browser for Windows with a built-in MCP server</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">179. 5▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51061453" target="_blank" rel="noopener">Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">180. 5▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51059931" target="_blank" rel="noopener">Unauthorized mass mailing via an email system used to coordinate events</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">181. 4▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51068488" target="_blank" rel="noopener">What Happens When PMM Goes Down? Testing PMM High Availability</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">182. 4▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51068282" target="_blank" rel="noopener">Colossus [pdf]</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">183. 4▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51066521" target="_blank" rel="noopener">AI Videos are just like Six Seven</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">184. 4▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51066246" target="_blank" rel="noopener">A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">185. 4▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51064980" target="_blank" rel="noopener">Brides-to-be eye 5-carat diamonds for under $5K as lab-grown prices plunge 30%</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">186. 4▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51063052" target="_blank" rel="noopener">I added 4 lines to a Hugging Face GGUF and hijacked a local coding agent</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">187. 4▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51061908" target="_blank" rel="noopener">Inch Up, a daily browser game about geography</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">188. 4▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51060269" target="_blank" rel="noopener">150 Years of the Telephone</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">189. 4▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51058896" target="_blank" rel="noopener">Global Games Market Value 2026</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">190. 3▲/2💬</span> <a href="https://news.ycombinator.com/item?id=51069302" target="_blank" rel="noopener">Show HN: I built the backup tool I&#x27;ve been needing</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">191. 3▲/2💬</span> <a href="https://news.ycombinator.com/item?id=51066875" target="_blank" rel="noopener">Show HN: Aetheria – Wrapping QUIC in RFC 7983 WebRTC (Stun/DTLS/SRTP)</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">192. 3▲/2💬</span> <a href="https://news.ycombinator.com/item?id=51064834" target="_blank" rel="noopener">Android File Transfer Revamped – For Mac Apple Silicon</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">193. 3▲/2💬</span> <a href="https://news.ycombinator.com/item?id=51063411" target="_blank" rel="noopener">Trace Act – Tracking users of AI models developed by foreign adversaries</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">194. 3▲/2💬</span> <a href="https://news.ycombinator.com/item?id=51061244" target="_blank" rel="noopener">I don&#x27;t believe in Security updates. $180 USD in Bitcoin if you prove me wrong</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">195. 3▲/2💬</span> <a href="https://news.ycombinator.com/item?id=51060599" target="_blank" rel="noopener">Ask HN: Where is the balance between cheaper models and quality?</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">196. 3▲/2💬</span> <a href="https://news.ycombinator.com/item?id=51060457" target="_blank" rel="noopener">I Self-Host My Blog Instead of Using Substack</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">197. 3▲/2💬</span> <a href="https://news.ycombinator.com/item?id=51059807" target="_blank" rel="noopener">What is a non-foolish risk?</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">198. 3▲/2💬</span> <a href="https://news.ycombinator.com/item?id=51059681" target="_blank" rel="noopener">Lab-grown foxfire gives wood a glow that can last for years</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">199. 3▲/2💬</span> <a href="https://news.ycombinator.com/item?id=51058836" target="_blank" rel="noopener">Show HN: OpenCognition – Share tokens/compute to solve the hardest open problems</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">200. 2▲/3💬</span> <a href="https://news.ycombinator.com/item?id=51068438" target="_blank" rel="noopener">Ask HN: What software have you loved for years that still surprises you?</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">201. 2▲/3💬</span> <a href="https://news.ycombinator.com/item?id=51067068" target="_blank" rel="noopener">Cloudflare Dashboard Is Down</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">202. 2▲/3💬</span> <a href="https://news.ycombinator.com/item?id=51062092" target="_blank" rel="noopener">Ask HN: Any experience using AI tools to help a kid with high school math?</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">203. 4▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51070475" target="_blank" rel="noopener">Claude Opus 5.6 takes rule-following too far and silently deletes research data</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">204. 4▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51070195" target="_blank" rel="noopener">Show HN: Inside 1900 Chips</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">205. 4▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51070184" target="_blank" rel="noopener">Gendered Organisation of Platform Food Delivery Work in China</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">206. 4▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51069475" target="_blank" rel="noopener">Lockfree Programming: A Mental Model</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">207. 4▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51069462" target="_blank" rel="noopener">NSA is working with AI companies to ward off spies</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">208. 4▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51069012" target="_blank" rel="noopener">The 2KB Token</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">209. 4▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51068993" target="_blank" rel="noopener">Mexico&#x27;s drive to build a chip sector on back of AI boom</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">210. 4▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51068826" target="_blank" rel="noopener">Reverse Engineered Twitter API client eMusks taken down</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">211. 4▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51068748" target="_blank" rel="noopener">Cyberbound.world –&gt; an infinite 3D MMO via your own AI agents</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">212. 4▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51068546" target="_blank" rel="noopener">Small businesses fuel rise in AI slop on the high street</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">213. 4▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51066023" target="_blank" rel="noopener">Fabric · a Protocol for Malleable Software</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">214. 4▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51065514" target="_blank" rel="noopener">India&#x27;s New Rules: Safety or Surveillance?</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">215. 4▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51065418" target="_blank" rel="noopener">Show HN: Mise Browser with isolated partitions and an AST payload sandbox</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">216. 4▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51065396" target="_blank" rel="noopener">A Newspaper from the Future</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">217. 4▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51065384" target="_blank" rel="noopener">Every AI Tool You Need in 2027</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">218. 4▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51065382" target="_blank" rel="noopener">Widest Possible Möbius Strip</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">219. 4▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51064581" target="_blank" rel="noopener">Saint Mary the Monk</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">220. 4▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51064212" target="_blank" rel="noopener">Show HN: A web terminal made for touchscreens written in blood</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">221. 4▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51063501" target="_blank" rel="noopener">Meetful vs. Zoom/Meet/Teams: 16x–54x faster on 4G/bad Wi-Fi, 0 dropped calls</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">222. 4▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51063360" target="_blank" rel="noopener">Isosofia: Sofia, Bulgaria, drawn in isometric style by a fine-tuned Qwen model</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">223. 4▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51063035" target="_blank" rel="noopener">Big Tech&#x27;s Worst Nightmare Is a Lawyer from New Mexico</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">224. 4▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51062361" target="_blank" rel="noopener">Good Integers</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">225. 4▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51062196" target="_blank" rel="noopener">Show HN: Web Document – A web-native alternative to PDF</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">226. 4▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51061969" target="_blank" rel="noopener">Beating Neural Nets with Code</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">227. 4▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51061224" target="_blank" rel="noopener">One company says Congress just gave it a green light for deep-sea mining</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">228. 4▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51060898" target="_blank" rel="noopener">I build and release Datasette plugins (Datasette Advent Day 25)</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">229. 4▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51060602" target="_blank" rel="noopener">China&#x27;s lab-grown diamond boom, fading demand squeeze global industry</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">230. 4▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51060195" target="_blank" rel="noopener">2.7B brain-inspired LLM runs at 100 tok/s using just 2.5 watts</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">231. 4▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51060070" target="_blank" rel="noopener">Streamer clones unreleased indie game with Claude in 20 minutes</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">232. 4▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51059554" target="_blank" rel="noopener">Project Purple – An interactive exploration of how Apple designed the iPhone</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">233. 4▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51059236" target="_blank" rel="noopener">Quantum Field Theory</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">234. 4▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51059008" target="_blank" rel="noopener">A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">235. 3▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51069493" target="_blank" rel="noopener">GPT Astra can now fake making music</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">236. 3▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51068934" target="_blank" rel="noopener">What Makes Humans Stupid</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">237. 3▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51068667" target="_blank" rel="noopener">Piclaw is dead, long live Pi Roam</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">238. 3▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51067778" target="_blank" rel="noopener">Show HN: Snoqualmie Pass Simulator 2027</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">239. 3▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51067205" target="_blank" rel="noopener">Idlesness: The Art of Doing Nothing</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">240. 3▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51066466" target="_blank" rel="noopener">CMU 10-411: Compilers for Machine Learning</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">241. 3▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51066072" target="_blank" rel="noopener">The Source of Affect</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">242. 3▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51064910" target="_blank" rel="noopener">US fire truck maker struggles to clear backlog despite expansion</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">243. 3▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51064509" target="_blank" rel="noopener">Involve: A Physics and Mechanism Simulator for Makers</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">244. 3▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51064216" target="_blank" rel="noopener">Hydral: Write Once Run Everywhere UI ― concise code, HTML/CSS in terminals</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">245. 3▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51062025" target="_blank" rel="noopener">Big House A 3D interactive building where every user gets a room and a microblog</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">246. 3▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51061649" target="_blank" rel="noopener">Infinite PC – run old OS on the browser (WinX, OS/2, Solaris, etc.)</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">247. 3▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51061491" target="_blank" rel="noopener">Show HN: ES3D – Making 3D files up to 700 times smaller</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">248. 3▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51061031" target="_blank" rel="noopener">Curing all cancer would add 2.5 years to US life expectancy</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">249. 3▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51060910" target="_blank" rel="noopener">Welcome to Weed Island</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">250. 3▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51060791" target="_blank" rel="noopener">Mass shooting survivor is set to assume statewide office in Nevada</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">251. 3▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51060011" target="_blank" rel="noopener">The case of the 500-mile email (2002)</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">252. 3▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51059596" target="_blank" rel="noopener">Princess Elisabeth Island</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">253. 3▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51059288" target="_blank" rel="noopener">OpenAI resumes testing model that wrote poetry and held a wedding</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">254. 3▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51059259" target="_blank" rel="noopener">Nine years of Trilium and an anniversary release</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">255. 2▲/2💬</span> <a href="https://news.ycombinator.com/item?id=51067049" target="_blank" rel="noopener">Ask HN: How are you managing your anxiety around cyber incidents</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">256. 2▲/2💬</span> <a href="https://news.ycombinator.com/item?id=51066969" target="_blank" rel="noopener">I Think Skydive&#x27;s Premise Is Wrong</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">257. 2▲/2💬</span> <a href="https://news.ycombinator.com/item?id=51063358" target="_blank" rel="noopener">Math books in order to be read and all are $0 [video]</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">258. 2▲/2💬</span> <a href="https://news.ycombinator.com/item?id=51061556" target="_blank" rel="noopener">Demantoid lang. Fast as C, safe as Rust, simple as Ruby</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">259. 2▲/2💬</span> <a href="https://news.ycombinator.com/item?id=51059379" target="_blank" rel="noopener">The Most Important Days of the Last 175 Years</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">260. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51071605" target="_blank" rel="noopener">Miser – A security-first AI Gateway that saves you real money</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">261. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51071534" target="_blank" rel="noopener">OSMates, Parallels Alternative for macOS</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">262. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51071448" target="_blank" rel="noopener">Can AI fight cyber attacks?</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">263. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51071424" target="_blank" rel="noopener">OpenAI proves the non-rank part of BSD as well</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">264. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51071355" target="_blank" rel="noopener">Show HN: Hacker News with the missing slop button</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">265. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51071341" target="_blank" rel="noopener">Show HN: DeepTrainer – An open-source framework for experimental AI research</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">266. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51071248" target="_blank" rel="noopener">I have to bury my talent in yesterday</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">267. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51070907" target="_blank" rel="noopener">Show HN: A black hole you can orbit, ray-traced in the browser</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">268. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51070859" target="_blank" rel="noopener">Show HN: Axiomlet – Deterministic policy checks for Git patches</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">269. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51070588" target="_blank" rel="noopener">My SWE Doomsday Canaries</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">270. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51070524" target="_blank" rel="noopener">Climb Mount Everest with Pomodoro – 2.5-Hour Study with Me</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">271. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51070414" target="_blank" rel="noopener">Show HN: Reverhost, mini hosting platform your coding agent can deploy to</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">272. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51070381" target="_blank" rel="noopener">Gardena Valley News – Experimental Engine Explodes (1968)</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">273. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51070105" target="_blank" rel="noopener">Migrating Synology NAS drives to a UGREEN NAS, in place, using syno-ugreen</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">274. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51070074" target="_blank" rel="noopener">Intelligence as a Resource</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">275. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51070017" target="_blank" rel="noopener">FDARxBench: Testing LLMs on 17,000 questions about FDA drug labels</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">276. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51069881" target="_blank" rel="noopener">Rap Song &quot;Avi Loeb Aliens for Sale&quot; Hits #1 on Upcharts Hip-Hop Drill Chart</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">277. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51069752" target="_blank" rel="noopener">METR at Anthropic: The Misalignment Report</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">278. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51069476" target="_blank" rel="noopener">Why Does Nature Rhyme?</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">279. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51069385" target="_blank" rel="noopener">Seatwave – Multipointer Wayland Wm</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">280. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51069311" target="_blank" rel="noopener">Show HN: Strip MP4/MOV video metadata in browser RAM (0.25ms, no ffmpeg.wasm)</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">281. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51069022" target="_blank" rel="noopener">Why Analog AI Chips Could Tame Data Center Energy</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">282. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51068981" target="_blank" rel="noopener">NextKDE: A Quickshell desktop based on KDE Plasma</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">283. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51068847" target="_blank" rel="noopener">Intelligence as a Resource</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">284. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51068587" target="_blank" rel="noopener">The artificial sweetener erythritol and cardiovascular event risk</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">285. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51068497" target="_blank" rel="noopener">Show HN: StartScreen – share your vibe coded games</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">286. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51068286" target="_blank" rel="noopener">Researchers Develop Experimental mRNA Therapy for Schizophrenia</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">287. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51068182" target="_blank" rel="noopener">Show HN: Buncha.ai – AI Router Built for Self-Hosted AI with Sharing</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">288. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51068144" target="_blank" rel="noopener">Ask HN: How to avoid ID.me? (for security concerns)</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">289. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51067864" target="_blank" rel="noopener">Amazon strikes AI deal with Instinct, ending ban on outside bots</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">290. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51067716" target="_blank" rel="noopener">Show HN: Hill Raisers, an open-world dirt bike game set in San Francisco</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">291. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51067250" target="_blank" rel="noopener">FTLC: A C++ compiler that is 40 times faster than GCC</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">292. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51067138" target="_blank" rel="noopener">SSH-Audit 4.0.0</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">293. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51067083" target="_blank" rel="noopener">What 25,000 visiters taught an 80-year-old about building with AI</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">294. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51066835" target="_blank" rel="noopener">Show HN: Graphite, a Markdown app that dims all but the sentence you&#x27;re on</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">295. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51066792" target="_blank" rel="noopener">Show HN: LocalNPC – 11M PyTorch Transformer in 13MB ONNX Running in WASM</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">296. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51066732" target="_blank" rel="noopener">Make Me Happy</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">297. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51066690" target="_blank" rel="noopener">South Korea orders more drone-killing lasers</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">298. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51066676" target="_blank" rel="noopener">What is up with people on the internet</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">299. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51066664" target="_blank" rel="noopener">Carrel: Single-Purpose Writing OS</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">300. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51066402" target="_blank" rel="noopener">Vantage – Open-source homelab monitoring with hardware-shaped dashboards</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">301. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51066363" target="_blank" rel="noopener">Reflections on Trusting Trust [pdf]</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">302. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51066335" target="_blank" rel="noopener">Laminar: Your desktop, on every screen</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">303. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51065899" target="_blank" rel="noopener">Purple – History of Designing the First iPhone</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">304. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51065798" target="_blank" rel="noopener">Show HN: Argus Guard 4B – open guard model for prompt injection and jailbreaks</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">305. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51065605" target="_blank" rel="noopener">Luce v0.1.1: Self-hosted native x86-64 systems language and compiler</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">306. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51065566" target="_blank" rel="noopener">Congress pressing forward on more chips bills, veto or not</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">307. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51065206" target="_blank" rel="noopener">Show HN: I made a little time machine to go phone shopping in 2006</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">308. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51064953" target="_blank" rel="noopener">GB driving licence check letters</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">309. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51064758" target="_blank" rel="noopener">Show HN: Job Scout – An open-source Python toolkit for job discovery</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">310. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51064622" target="_blank" rel="noopener">Big agent is watching: empirical study of things that should probably not work</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">311. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51064432" target="_blank" rel="noopener">Building a skateboard that talks trash when you don&#x27;t land your tricks</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">312. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51064384" target="_blank" rel="noopener">Interview with Ken Silverman, creator of Build (2024)</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">313. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51064383" target="_blank" rel="noopener">The History of Boxing Day</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">314. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51064180" target="_blank" rel="noopener">The AI Guide for People Who Don&#x27;t Trust AI Companies</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">315. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51063956" target="_blank" rel="noopener">Why Aside Stops Clicking: Inside Aside&#x27;s CLI, MCP Server, and Sandboxed REPL</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">316. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51063902" target="_blank" rel="noopener">Now I Have to Explain to My Son</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">317. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51063730" target="_blank" rel="noopener">The Effectiveness of Rr Chaos Mode: A Chromium Case Study</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">318. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51063698" target="_blank" rel="noopener">Ask HN: How to Foster Sharing of Ideas for Bespoke Software?</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">319. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51063034" target="_blank" rel="noopener">You&#x27;ll Need to Update Your Phone More Often Now</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">320. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51062958" target="_blank" rel="noopener">Say I&#x27;m Alive</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">321. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51062935" target="_blank" rel="noopener">We Read the Robots Files of 1k Sites. Even ChatGPT Locks Out AI Crawlers</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">322. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51062790" target="_blank" rel="noopener">Iran threatens US AI infrastructure if war resumes. What is at stake?</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">323. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51062602" target="_blank" rel="noopener">The Wedding Where AI Agents Kissed, Danced and Got Back to Work</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">324. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51061841" target="_blank" rel="noopener">A 72.9M Parameter Model Beat a 175B Parameter Model at Reasoning</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">325. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51061822" target="_blank" rel="noopener">If you fear AI will kill arts degrees, you&#x27;ll hate what&#x27;s happening in China</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">326. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51061417" target="_blank" rel="noopener">ShowHN: Yet Another Agent Framework : Yaaf</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">327. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51061329" target="_blank" rel="noopener">Solving Configuration Issues</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">328. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51061185" target="_blank" rel="noopener">Post-Millennium Problem 2</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">329. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51061138" target="_blank" rel="noopener">Consumer Safety Board Introduces Hard Age Limits on Adult Hobbies</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">330. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51060948" target="_blank" rel="noopener">Software Factories, Formal Methods, and the SaaSpocalypse</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">331. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51060925" target="_blank" rel="noopener">Replay Web Archives over BitTorrent</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">332. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51060914" target="_blank" rel="noopener">Smaller nations can verify U.S. and Chinese AI</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">333. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51060909" target="_blank" rel="noopener">Feynman&#x27;s Messenger Lectures</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">334. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51060807" target="_blank" rel="noopener">Show HN: KidPrompt – Kids describe a game in plain English, play in seconds</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">335. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51060757" target="_blank" rel="noopener">Phlegraean Fields swarm: 127 earthquakes in under 17 hours near Naples</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">336. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51060471" target="_blank" rel="noopener">Betteridge&#x27;s Law of Headlines</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">337. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51060459" target="_blank" rel="noopener">Malicious Agent Skills on Skills.sh: Vet Every Skill Before You Install It</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">338. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51060441" target="_blank" rel="noopener">Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">339. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51060084" target="_blank" rel="noopener">AI Is Running Out of Internet. You&#x27;re Next [video]</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">340. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51059952" target="_blank" rel="noopener">Use Nothing to Encrypt AES 256 CBC</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">341. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51059947" target="_blank" rel="noopener">Linux 7.5 Introduces New Drivers for Logitech and HP HyperX Headsets</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">342. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51059615" target="_blank" rel="noopener">China to Speed Up Data Rules to Back AI Training, CCTV Reports</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">343. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51059449" target="_blank" rel="noopener">ChatGPT Calls Police and Bomb Squad on Santa in Viral Christmas Video</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">344. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51059413" target="_blank" rel="noopener">Amazon falls further behind Starlink in satellite internet race</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">345. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51059355" target="_blank" rel="noopener">Show HN: Asyncopation – Django ORM on native async drivers without sync_to_async</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">346. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51059065" target="_blank" rel="noopener">Looking at IR is good, actually</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">347. 3▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51058987" target="_blank" rel="noopener">I have a dream, for the energy in our homes</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">348. 2▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51071682" target="_blank" rel="noopener">Ask HN: Is anyone reading AI summary websites?</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">349. 2▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51071574" target="_blank" rel="noopener">Macpow: Real-time power tree TUI for Apple Silicon</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">350. 2▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51070875" target="_blank" rel="noopener">Why we still use SVG after moving our charts to Canvas</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">351. 2▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51070261" target="_blank" rel="noopener">Gas Sensor BME688</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">352. 2▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51070240" target="_blank" rel="noopener">Show HN: UnitySvc – A marketplace for services too small for a subscription</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">353. 2▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51070172" target="_blank" rel="noopener">Koma: OSS, agent-first, minimalist photo editing on Mac</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">354. 2▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51069950" target="_blank" rel="noopener">Ask HN: Have you recently felt that excitement of solving a hard problem?</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">355. 2▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51069760" target="_blank" rel="noopener">How to Detect an Image with One Part Changed?</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">356. 2▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51069629" target="_blank" rel="noopener">TechGefrickel – Independent German-language technology magazine</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">357. 2▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51069591" target="_blank" rel="noopener">I interned at big tech for 3 months and now I want to quit [video]</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">358. 2▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51069552" target="_blank" rel="noopener">Google sent me a push notification advertising a PS5 scam on Shopify</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">359. 2▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51069442" target="_blank" rel="noopener">An open project that promises to arrest AIs. 13 open cases, none closed</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">360. 2▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51068743" target="_blank" rel="noopener">Açaí – Notetaker with AI – An Alternative to Granola.ai</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">361. 2▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51068687" target="_blank" rel="noopener">New Law Makes It Easier for New Yorkers to Buy Pepper Spray</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">362. 2▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51068223" target="_blank" rel="noopener">Show HN: py4cl3 (Common Lisp ↔ Python bridge)</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">363. 2▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51067809" target="_blank" rel="noopener">Show HN: YOLO – Personal software running at native speed</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">364. 2▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51067403" target="_blank" rel="noopener">VR Agent integration using Quest 3 [video]</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">365. 2▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51066922" target="_blank" rel="noopener">Show HN: Compact Agenda – Apple Calendar, Reminders and Notes in One Mac App</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">366. 2▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51066215" target="_blank" rel="noopener">What I learned about using AI to create a music video</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">367. 2▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51065516" target="_blank" rel="noopener">How the internet works – the web as a stack</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">368. 2▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51065374" target="_blank" rel="noopener">Show HN: Control an OBSBOT Tiny 2 webcam from Python or an AI agent</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">369. 2▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51065090" target="_blank" rel="noopener">galaxy.ansible.com Is Down / Unavailable</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">370. 2▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51064933" target="_blank" rel="noopener">Gerbil Scheme v0.19, Benko</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">371. 2▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51064505" target="_blank" rel="noopener">Shrinking Ruby Memory Part 2: ISeqs</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">372. 2▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51064094" target="_blank" rel="noopener">Pacific Heights Ski Resort</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">373. 2▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51064042" target="_blank" rel="noopener">Companies Make Millions When You Forget to Use Your Christmas Gift Cards</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">374. 2▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51063422" target="_blank" rel="noopener">Neural nets, fluids and splats on a 1988 console [video]</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">375. 2▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51063374" target="_blank" rel="noopener">Point Click Care offline due to security concerns</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">376. 2▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51063022" target="_blank" rel="noopener">Boreen</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">377. 2▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51061524" target="_blank" rel="noopener">This power plant made electricity on an underwater volcano</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">378. 2▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51061507" target="_blank" rel="noopener">High self-esteem may offset jealousy in low-power men</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">379. 2▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51061441" target="_blank" rel="noopener">Show HN: Rex-agent – 1 orchestrator for Claude Code and Codex on Rex terminal</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">380. 2▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51061085" target="_blank" rel="noopener">Italian town votes on granting rights to bees as sentient beings in Euro first</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">381. 2▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51060555" target="_blank" rel="noopener">Show HN: &#x27;Is it Skynet yet?&#x27; – Break my project</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">382. 2▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51060534" target="_blank" rel="noopener">Worked Hard for My Filth</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">383. 2▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51060469" target="_blank" rel="noopener">Whats going on with cybersecurity in Japan lately?</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">384. 2▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51059912" target="_blank" rel="noopener">A Claude Hardware Buddy on a Game Boy Color</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">385. 2▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51059669" target="_blank" rel="noopener">Gun: The Decentralized Database for Developers</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">386. 2▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51059221" target="_blank" rel="noopener">NrPong – an arcade game as a neural network</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">387. 2▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51058981" target="_blank" rel="noopener">If you must vibe code, here are some projects we&#x27;d like to see</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">388. 1▲/2💬</span> <a href="https://news.ycombinator.com/item?id=51071300" target="_blank" rel="noopener">The films &#x27;Dracula&#x27; and &#x27;Frankenstein&#x27; will enter the public domain on Jan. 1</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">389. 1▲/2💬</span> <a href="https://news.ycombinator.com/item?id=51070598" target="_blank" rel="noopener">Would You Risk Human Existence for Super Intelligence?</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">390. 1▲/2💬</span> <a href="https://news.ycombinator.com/item?id=51069724" target="_blank" rel="noopener">What&#x27;s the Point?</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">391. 1▲/2💬</span> <a href="https://news.ycombinator.com/item?id=51066966" target="_blank" rel="noopener">Ask HN: Anyone notice the shift in &quot;obsession&quot; from Opus 5.5 to Opus 5.6?</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">392. 1▲/2💬</span> <a href="https://news.ycombinator.com/item?id=51063089" target="_blank" rel="noopener">Ultra Consumerist Software Economy: When Tokens Replace Reuse</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">393. 1▲/2💬</span> <a href="https://news.ycombinator.com/item?id=51060460" target="_blank" rel="noopener">Is understanding the code part of understanding the problem?</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">394. 1▲/2💬</span> <a href="https://news.ycombinator.com/item?id=51059960" target="_blank" rel="noopener">Encrypt Files using video and image files</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">395. 1▲/2💬</span> <a href="https://news.ycombinator.com/item?id=51059747" target="_blank" rel="noopener">Chu Bong-Foo, creator of the Cangjie input method, has died</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">396. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51071639" target="_blank" rel="noopener">Hyperliquid Rival Teams Up with Circle in $300M Deal</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">397. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51071582" target="_blank" rel="noopener">NetBSD: The operating system that refuses to retire</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">398. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51071562" target="_blank" rel="noopener">Show HN: DLP in Miser AI Gateway</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">399. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51071522" target="_blank" rel="noopener">Guardrails as API: What Go 1.28&#x27;s .vet Files Change About Library Design</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">400. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51071255" target="_blank" rel="noopener">Show HN: Urtext – Spotify Wrapped for your iMessage history</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">401. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51071072" target="_blank" rel="noopener">Krakken-2048: Design, Algebraic Structure and Cryptanalytic Evidence</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">402. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51070989" target="_blank" rel="noopener">We made 366,469 boundary edges disappear without fixing a single triangle</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">403. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51070896" target="_blank" rel="noopener">Unto This Last and Other Essays on Political Economy, by John Ruskin</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">404. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51070874" target="_blank" rel="noopener">Running a website and NTP server on a Pentium MMX over a 115200 baud serial line</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">405. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51070767" target="_blank" rel="noopener">Waymo could face $2.5M penalty for transporting minors</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">406. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51070732" target="_blank" rel="noopener">Show HN: Coevon – Zero-LLM repo map and scope guard for AI coding agents</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">407. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51070531" target="_blank" rel="noopener">72.9M Parameters Beat Billion-Scale Legacy Models: Superintelligence-1</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">408. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51070513" target="_blank" rel="noopener">I Don&#x27;t Even Know What to Say About This Company</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">409. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51070499" target="_blank" rel="noopener">Show HN: Thava, a compiler that emits Windows and Linux executables directly</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">410. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51070262" target="_blank" rel="noopener">OpenWALDO – The First Open-Source AI Project and Community</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">411. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51070250" target="_blank" rel="noopener">Show HN: Nery – A Windows Recall Alternative</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">412. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51070013" target="_blank" rel="noopener">Veritas Sans v0.13 · Live font tester</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">413. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51069944" target="_blank" rel="noopener">Skeuomorphic Deck Design</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">414. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51069896" target="_blank" rel="noopener">It was the best of times, it was the worst of times</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">415. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51069890" target="_blank" rel="noopener">Deep Learning Videos Are Shallow or Confusing, So I Made One from Scratch</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">416. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51069868" target="_blank" rel="noopener">Show HN: Send typed Python function calls and replies as WAV files</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">417. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51069843" target="_blank" rel="noopener">PocketNT: Run Windows on ARM64 programs natively on Android</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">418. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51069758" target="_blank" rel="noopener">What Americans Ate This Year</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">419. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51069756" target="_blank" rel="noopener">AI Agent Isn&#x27;t Working for You</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">420. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51069735" target="_blank" rel="noopener">Emulator Without Proprietary ROMs: Rebuilding the Firmware of the Commodore 64</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">421. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51069726" target="_blank" rel="noopener">Timecube.net</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">422. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51069589" target="_blank" rel="noopener">NoriBench – 175 interactive physics, math, and CS labs in the browser</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">423. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51069519" target="_blank" rel="noopener">Keep your AI agent working until it&#x27;s done</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">424. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51069483" target="_blank" rel="noopener">Show HN: ScriptPorter Unilang – A Symbolic Language, Windows IDE, and CLI</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">425. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51069454" target="_blank" rel="noopener">How an AI and a medicinal chemist can work together</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">426. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51068517" target="_blank" rel="noopener">Pencraft – open-source grammar checker for Windows/Mac, runs locally</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">427. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51068377" target="_blank" rel="noopener">We made some big predictions for 2026 in spaceflight. How did we do?</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">428. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51068292" target="_blank" rel="noopener">Show HN: Cutter – GitHub Actions Workflows for Trunk-Based Development</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">429. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51067907" target="_blank" rel="noopener">My smoke alarm expired like a carton of milk–your holiday gadgets don&#x27;t have to</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">430. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51067137" target="_blank" rel="noopener">Boulder Techstars Is Back</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">431. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51066935" target="_blank" rel="noopener">A 1,141 km pilgrimage drawn as a fractal of itself</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">432. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51066907" target="_blank" rel="noopener">Fart FX: a playable cross section</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">433. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51066865" target="_blank" rel="noopener">R12288 Coordinates to Die (From the Antikythera Journal)</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">434. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51066783" target="_blank" rel="noopener">South Korea says AI hack exposes data of 860k travelers</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">435. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51066624" target="_blank" rel="noopener">Show HN: Nostos – Self-hosted reading library where quotes keep their source</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">436. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51066532" target="_blank" rel="noopener">A deep dive into the Blood programming language</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">437. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51066347" target="_blank" rel="noopener">Show HN: DotnetProve verifies 75 LeetCode problems in C# &amp; F#</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">438. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51066321" target="_blank" rel="noopener">I Put a 6-Color E-Ink Display in a Christmas Bauble [video]</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">439. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51066265" target="_blank" rel="noopener">The job market in software infrastructure, 2026</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">440. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51066144" target="_blank" rel="noopener">Jean-Luc Mélenchon est-il plus qu&#x27;auparavant?</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">441. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51065907" target="_blank" rel="noopener">Fingerprinting the Encoder – Part II</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">442. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51065778" target="_blank" rel="noopener">Vitess restricts pull requests from external contributors</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">443. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51065694" target="_blank" rel="noopener">A snowball fight in our own office</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">444. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51065553" target="_blank" rel="noopener">Hack an LLM endpoint in 2 commands</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">445. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51065550" target="_blank" rel="noopener">Advent of Kernel Optimization: It&#x27;s a Wrap</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">446. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51065358" target="_blank" rel="noopener">Ask HN: Feedback on Flowtru – Modular AI micro-tool hub for non-technical users?</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">447. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51065320" target="_blank" rel="noopener">PixelDrawer: Giving AI agents pixel-level control over sprite animations</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">448. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51065161" target="_blank" rel="noopener">GPG key on a Yubikey: offline rotation with Tails</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">449. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51065139" target="_blank" rel="noopener">Verified optimization for Doppio, a Lean proof checker</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">450. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51065054" target="_blank" rel="noopener">Kray: An open-source K8s CLI for AI agents</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">451. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51064974" target="_blank" rel="noopener">Sometimes solutions are overengineered and overpriced</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">452. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51064829" target="_blank" rel="noopener">Superintelligence: Paths, Dangers, Strategies (2014)</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">453. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51064730" target="_blank" rel="noopener">Show HN: Jaywalk – open-source driving sim with the recent agent-built 3D cities</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">454. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51064657" target="_blank" rel="noopener">Show HN: MapGrab – Conquer the World</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">455. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51064211" target="_blank" rel="noopener">Breakology UK</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">456. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51064060" target="_blank" rel="noopener">I Learned B-Tree by Writing a Learned B-Tree</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">457. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51064021" target="_blank" rel="noopener">LLMs Do Arithmetic</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">458. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51063921" target="_blank" rel="noopener">Show HN: Tidy Unpack – A lightweight 7-Zip companion for smarter extraction</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">459. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51063833" target="_blank" rel="noopener">Ask HN: Recent CS graduates, how did you find the market for entry level jobs?</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">460. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51063780" target="_blank" rel="noopener">We tested whether memory peaks at intermediate coupling. It did</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">461. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51063627" target="_blank" rel="noopener">Show HN: Trafficlight - see which requests your nginx config change reroutes</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">462. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51063549" target="_blank" rel="noopener">Taming Reward Seeking in Inkling 2 Small and Mini</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">463. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51063539" target="_blank" rel="noopener">Where should Vagrant boxes go when Vagrant Cloud shuts down?</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">464. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51063515" target="_blank" rel="noopener">The Engine of Progress [pdf]</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">465. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51063393" target="_blank" rel="noopener">Orbit verticality and size as predictors of vertical pupils in nocturnal mammals</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">466. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51062841" target="_blank" rel="noopener">AT&amp;T Llms.txt</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">467. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51062683" target="_blank" rel="noopener">InfinityKeys</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">468. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51062617" target="_blank" rel="noopener">Show HN: MCP Supply Chain Check for the top NPM servers</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">469. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51062596" target="_blank" rel="noopener">Lessons from 20 Years of Building MarketBeat – Matt Paulson</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">470. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51062408" target="_blank" rel="noopener">Full Void – Another World and Flashback Inspiration in Dev for Amiga</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">471. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51062251" target="_blank" rel="noopener">Show HN: RedactZero – Local screenshot and prompt redactor for AI chats</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">472. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51062199" target="_blank" rel="noopener">Improving Atari Video Output by Several Decades</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">473. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51062090" target="_blank" rel="noopener">Shadowcortex: Replay your AI agents&#x27; runs as a living brain</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">474. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51061979" target="_blank" rel="noopener">The Bitter Lesson (2019)</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">475. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51061948" target="_blank" rel="noopener">RinkaC (C89 with modules) makes its debut</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">476. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51061891" target="_blank" rel="noopener">Only $8,142 flowed into 882 crypto wallets across the agent web in 30 days</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">477. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51061879" target="_blank" rel="noopener">Show HN: Moshammer – FOSS Mosh and SSH Client for iOS</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">478. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51061861" target="_blank" rel="noopener">Linux on Snapdragon X2 Without Windows</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">479. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51061827" target="_blank" rel="noopener">Should webpages have an expiry date?</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">480. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51061484" target="_blank" rel="noopener">Opus 5.6 beats GPT 6.3 Astra at Heroes 3</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">481. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51061433" target="_blank" rel="noopener">Shen/JIT – native implementation of Shen</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">482. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51061286" target="_blank" rel="noopener">Show HN: Jig Screen – macOS screensaver to monitor Claude Code sessions</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">483. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51061229" target="_blank" rel="noopener">AI Disclosures Project: 2026 Year in Review</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">484. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51061178" target="_blank" rel="noopener">Ove-the-Air Computation Uses Interference to Crunch Data</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">485. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51061114" target="_blank" rel="noopener">My vibe-coded Go WiFi supplicant gets me online</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">486. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51061110" target="_blank" rel="noopener">Show HN: ReiShI – Open-Source Autonomous RSI and Training Research Harness</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">487. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51061103" target="_blank" rel="noopener">Bullet 4: CUDA/C++ physics and robotics simulator</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">488. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51061080" target="_blank" rel="noopener">I stopped letting LLMs add numbers on IRS Schedule C statements</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">489. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51060993" target="_blank" rel="noopener">Ariely procrastination study cited over 1k times retracted due to data tampering</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">490. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51060890" target="_blank" rel="noopener">AI toys win hearts in China despite safety concerns</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">491. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51060780" target="_blank" rel="noopener">How Cloudflare built UDP flood protection for CF Realtime</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">492. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51060766" target="_blank" rel="noopener">750-year-old key lime found in ancient cave</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">493. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51060541" target="_blank" rel="noopener">The secret inside one million checkboxes (2024)</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">494. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51060490" target="_blank" rel="noopener">Claude Code Skills: What They Are and How to Write Your Own</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">495. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51060308" target="_blank" rel="noopener">Rethinking Work from First Principles with AI</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">496. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51060303" target="_blank" rel="noopener">Nyne, FUSE overlay exposing decomposed source symbols, LSP, git</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">497. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51060258" target="_blank" rel="noopener">Online Scams Grew into the Most Profitable Crime</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">498. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51060203" target="_blank" rel="noopener">Show HN: Trying to replicate how engineers work with Decispher</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">499. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51060161" target="_blank" rel="noopener">GraphRAG with no GraphDB, only a search engine</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">500. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51059929" target="_blank" rel="noopener">NanoKVM Air Released</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">501. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51059888" target="_blank" rel="noopener">Where Are the Cyber Attacks?</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">502. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51059870" target="_blank" rel="noopener">NaatiDB – Forking Postgres 18 for fast analytics and AI queries in one database</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">503. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51059857" target="_blank" rel="noopener">Show HN: Varvite – Incremental, deduplicated, verified snapshots of a folder</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">504. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51059801" target="_blank" rel="noopener">Sabine Hossenfelder and the AI improvement pace</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">505. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51059764" target="_blank" rel="noopener">Evals: Setting it up with OpenCode and Ax in a TypeScript sandbox</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">506. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51059706" target="_blank" rel="noopener">What is your process for validating a business idea before building it?</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">507. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51059703" target="_blank" rel="noopener">We need to own our computing experience</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">508. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51059553" target="_blank" rel="noopener">A Chinese brain-computer interface patent tops IPWatchdog&#x27;s 2026 list</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">509. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51059543" target="_blank" rel="noopener">Ask HN: I can&#x27;t get YC Office Hours Similator to work</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">510. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51059286" target="_blank" rel="noopener">Veda 0.2.0 Agent Can Now Draw Mona Lisa</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">511. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51059266" target="_blank" rel="noopener">Former Acorn bigwig on taking the BBC Micro to market</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">512. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51059077" target="_blank" rel="noopener">US bill would require identity checks to download certain AI models</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">513. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51059071" target="_blank" rel="noopener">Show HN: SIRM-Studio</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">514. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51059050" target="_blank" rel="noopener">Using Electricity to Modify Plastic [video]</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">515. 2▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51058846" target="_blank" rel="noopener">Lobe Market – deterministic multi-agent evolution, no LLM-as-judge</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">516. 1▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51071266" target="_blank" rel="noopener">We Indexed 3.52M Telegram Groups and Flagged 115,974 Scam Channels</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">517. 1▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51071256" target="_blank" rel="noopener">Ask HN: Why are projects still not building for aarch64 Linux?</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">518. 1▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51070805" target="_blank" rel="noopener">OSDFollow 1.0.1 GUI Realtime Log Follower</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">519. 1▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51068179" target="_blank" rel="noopener">43-Man Squamish (1965)</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">520. 1▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51067701" target="_blank" rel="noopener">Ask HN: What&#x27;s been happening with claws and SOUL.md?</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">521. 1▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51067130" target="_blank" rel="noopener">Notion Notetaker – Capture meetings. Get perfect summaries with action items</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">522. 1▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51066888" target="_blank" rel="noopener">Shot in Training to Sovereign Defense AI [video]</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">523. 1▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51066648" target="_blank" rel="noopener">Localink–Run your business. Not chaos</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">524. 1▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51066282" target="_blank" rel="noopener">Does your AI agent need a memory product? I checked 124 agents</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">525. 1▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51063252" target="_blank" rel="noopener">Open Source Alternative to Simulink HDL Coder for FPGAs</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">526. 1▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51063244" target="_blank" rel="noopener">I made version control and published it: here is what I learned</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">527. 1▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51063191" target="_blank" rel="noopener">CMYK: Tetromino</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">528. 1▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51062757" target="_blank" rel="noopener">Building a True AI Max CPU</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">529. 1▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51060516" target="_blank" rel="noopener">Can LLMs and Digital Twins Replace Market Research? Evidence from the B4P Bench</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">530. 1▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51060321" target="_blank" rel="noopener">A Father, a Son and the Stick Shift That Thawed Their Icy Relationship</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">531. 1▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51060159" target="_blank" rel="noopener">Ask HN: What Are Your Predictions?</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">532. 1▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51060085" target="_blank" rel="noopener">Ask HN: What kind of audible signal do you use for when your AI needs attention?</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">533. 1▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51059976" target="_blank" rel="noopener">Show HN: 402guard-SDK (MIT) – Guardrails before AI agents pay HTTP 402 APIs</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">534. 1▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51059852" target="_blank" rel="noopener">Show HN: I remade a decade-old dodge game – it&#x27;s now called MAN UP · 20 SEC</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">535. 1▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51059710" target="_blank" rel="noopener">Ask HN: Views on Intentionality in Agentic Development</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">536. 1▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51059489" target="_blank" rel="noopener">Ggarena: A platform for devs to build games that give away our donors&#x27; cash</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">537. 1▲/1💬</span> <a href="https://news.ycombinator.com/item?id=51059033" target="_blank" rel="noopener">Bill Explainer generates summaries of US legislation</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">538. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51071723" target="_blank" rel="noopener">Torrentech.org – Electronic Music Freex</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">539. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51071484" target="_blank" rel="noopener">Video Filters Who Took Down Anna&#x27;s Archive? [video]</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">540. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51071463" target="_blank" rel="noopener">Disruption of writing processes by the semanticity of background speech (2012)</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">541. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51071450" target="_blank" rel="noopener">Here we go again IBM: Ansible Galaxy is down</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">542. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51071427" target="_blank" rel="noopener">The Linn Rekursiv Story</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">543. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51071418" target="_blank" rel="noopener">Show HN: Pixel-perfect pixel art games using OpenAI and Claude Code – AMA</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">544. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51071388" target="_blank" rel="noopener">Ask HN: Have we figured out yet if some coding harnesses waste money?</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">545. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51071280" target="_blank" rel="noopener">Show HN: Video Skills – Claude makes finished videos in code</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">546. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51071261" target="_blank" rel="noopener">The State of the Culture, 2024</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">547. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51071250" target="_blank" rel="noopener">Rails Retry Storms: Why Backoff Needs Jitter</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">548. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51071180" target="_blank" rel="noopener">Intel lands up to $22B in Crescent Island AI GPU commitments from Chinese giants</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">549. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51071127" target="_blank" rel="noopener">Left-Wing Politics</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">550. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51071076" target="_blank" rel="noopener">Show HN: Hertz Sync – Offline sample, MIDI and preset manager with VST3 DAW sync</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">551. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51071067" target="_blank" rel="noopener">RFC 9250: DNS over Dedicated QUIC Connections</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">552. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51071064" target="_blank" rel="noopener">Found Object Art</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">553. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51071052" target="_blank" rel="noopener">The Cheesy Rules of Vulkan Bresenham Lines</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">554. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51070962" target="_blank" rel="noopener">Subpostmaster and KC demand proper investigation of decades-old Post Office</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">555. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51070856" target="_blank" rel="noopener">Show HN: PRBurn – Client-side auditor for AI-PR slop, thrash, and CI burn</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">556. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51070847" target="_blank" rel="noopener">Hacker News, Out Loud</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">557. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51070844" target="_blank" rel="noopener">Multitermism and the Landscape of Futures</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">558. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51070772" target="_blank" rel="noopener">OpenAI&#x27;s AI Agents Got Married. Look at What the Human Said [video]</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">559. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51070723" target="_blank" rel="noopener">Dossier – Secure Chat and Vault</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">560. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51070471" target="_blank" rel="noopener">The Setpoint Trap: A New Way to Think About Me/CFS</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">561. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51070458" target="_blank" rel="noopener">Show HN: HvyMETL – SQL to MongoDB schema design using document design patterns</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">562. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51070025" target="_blank" rel="noopener">Show HN: I added a MCP for agent to access Server/DB under control</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">563. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51069975" target="_blank" rel="noopener">The Open-Source Token Playbook</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">564. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51069967" target="_blank" rel="noopener">Show HN: Sagasu – Ask your own questions about what a site visitor will do next</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">565. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51069921" target="_blank" rel="noopener">Show HN: I rebuilt Halo as an RL gym</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">566. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51069904" target="_blank" rel="noopener">Acousto-optic modulator [think of it as a &quot;tuner&quot; for laser beams]</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">567. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51069837" target="_blank" rel="noopener">The Remeasure of a Life: Carl Sagan on the 30th Anniversary of His Death</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">568. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51069802" target="_blank" rel="noopener">RandomMap – satellite images from around the world</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">569. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51069713" target="_blank" rel="noopener">Ask HN: Are patent trolls benefiting from the new AI era?</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">570. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51068966" target="_blank" rel="noopener">Ebola explained: where it comes from and how it spreads</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">571. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51068855" target="_blank" rel="noopener">What programming language names are taken?</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">572. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51068655" target="_blank" rel="noopener">First Record of a White Giant Panda Surviving into Adulthood</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">573. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51068527" target="_blank" rel="noopener">Show HN: Hydra – Pi-Roam transport over iroh</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">574. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51068420" target="_blank" rel="noopener">The NES Was Almost a Home Gambling System</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">575. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51068364" target="_blank" rel="noopener">Same-Age Survival Report</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">576. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51068159" target="_blank" rel="noopener">Tachyon (TCH) – C++ BlockDAG with RandomX CPU Mining and ML-DSA-44</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">577. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51068092" target="_blank" rel="noopener">Agent Quest</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">578. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51068010" target="_blank" rel="noopener">Show HN: Zero-PII OFAC sanctions MCP server with offline 2036 KMS verification</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">579. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51067972" target="_blank" rel="noopener">Show HN: Prompt search in the browser with a 4 MB embedding model</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">580. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51067945" target="_blank" rel="noopener">Swipterm: Boot unmodified ARM64 Linux kernels on iOS</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">581. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51067681" target="_blank" rel="noopener">A Protocol for Malleable Software</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">582. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51067650" target="_blank" rel="noopener">Generative AI, 9 years ago</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">583. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51067494" target="_blank" rel="noopener">Show HN: Portal IRL [video]</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">584. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51067391" target="_blank" rel="noopener">Show HN: PolymerVCS – A from-the-ground-up VCS designed for game dev</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">585. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51067156" target="_blank" rel="noopener">Devhints – TL;DR for developer documentation</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">586. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51066973" target="_blank" rel="noopener">Mosaic Found at Mieza, Where Aristotle Taught Alexander</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">587. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51066924" target="_blank" rel="noopener">Interview with Depressed AI PM 2026</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">588. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51066553" target="_blank" rel="noopener">Nanohider – The Invisible Crypto Miner – L3ak</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">589. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51066549" target="_blank" rel="noopener">Writing for Developers – AEO vs. SEO</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">590. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51066464" target="_blank" rel="noopener">An optimization view on tensor geometry</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">591. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51066367" target="_blank" rel="noopener">ShipPanda – checks your coding agent&#x27;s &quot;done&quot; and cuts its token bill</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">592. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51066251" target="_blank" rel="noopener">Show HN: budwood – Run Android apps on macOS without a guest kernel</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">593. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51066078" target="_blank" rel="noopener">Show HN: Orbital Eyes: Satellite pass predictor with sky views and terminal mode</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">594. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51065814" target="_blank" rel="noopener">Show HN: Grasp – Extract codebase .md files into actionable rules</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">595. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51065742" target="_blank" rel="noopener">Meredith Whittaker on agentic AI and Recall [video]</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">596. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51065276" target="_blank" rel="noopener">Show HN: Pennywise, merge your bank statements and ask about your spending</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">597. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51065272" target="_blank" rel="noopener">OC Election Map</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">598. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51065256" target="_blank" rel="noopener">Remote entry-level tech jobs and internships (US and Canada)</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">599. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51064886" target="_blank" rel="noopener">AI Zeitgeist 2026</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">600. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51064830" target="_blank" rel="noopener">Show HN: SaaS companies communicate during incidents</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">601. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51064481" target="_blank" rel="noopener">Show HN: Pantheon of Mind – $0 continual-learning sleep/memory for local LLMs</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">602. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51064389" target="_blank" rel="noopener">Show HN: Vessel – A React framework with a native HTTP server written in Blood</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">603. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51064085" target="_blank" rel="noopener">About – Breakology UK</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">604. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51064068" target="_blank" rel="noopener">Leó Szilárd, and great ideas on nuclear physics, engineering, molecular biology</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">605. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51064030" target="_blank" rel="noopener">The Big Blob of Compute Hypothesis (Full Text)</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">606. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51064011" target="_blank" rel="noopener">A Collection of the Wisdom of Charlie Munger and Warren Buffett</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">607. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51064008" target="_blank" rel="noopener">Show HN: Learn languages and other stuff free</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">608. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51063884" target="_blank" rel="noopener">What to Do with Your Christmas Tree After the Holidays</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">609. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51063868" target="_blank" rel="noopener">Show HN: Every Sign Counts: Teaching AI to Recognize Indian Sign Language</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">610. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51063590" target="_blank" rel="noopener">Zerostack, the lightweight coding agent supports OpenAI subscriptions</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">611. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51063497" target="_blank" rel="noopener">A simple MCP server in R: asking an AI assistant about NHANES data</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">612. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51063362" target="_blank" rel="noopener">Show HN: Icarus, a fast C/C++ IDE for Windows</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">613. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51063175" target="_blank" rel="noopener">Orlando Health is fighting Artex, the AI break-in tool the FBI warned about</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">614. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51063163" target="_blank" rel="noopener">Show HN: Hench, a crew of AI bots working with you</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">615. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51063099" target="_blank" rel="noopener">Free Security Posture Checker</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">616. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51062986" target="_blank" rel="noopener">I Built a CPU Specifically for Doom [video]</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">617. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51062927" target="_blank" rel="noopener">Apple at 50: the roots of a tech revolution</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">618. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51062924" target="_blank" rel="noopener">Home Alone Price Index</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">619. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51062453" target="_blank" rel="noopener">Build-your-own-x: Master programming by recreating your favorite technologies</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">620. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51062295" target="_blank" rel="noopener">Horizon(Minecraft Ported to Rust) on PS5</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">621. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51062117" target="_blank" rel="noopener">A Theoretical Framework for Measurement, Metric Gaming, and Autonomy</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">622. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51061963" target="_blank" rel="noopener">Partdown and MuJoCo: Anthropic&#x27;s Leap from Autonomous SIM to the Physical World</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">623. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51061917" target="_blank" rel="noopener">Forensic reconstruction of the 2012 Knight Capital $460M glitch [video]</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">624. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51061847" target="_blank" rel="noopener">Growth vs. Light</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">625. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51061836" target="_blank" rel="noopener">Ask HN: Would this Reproducibility and X license addon work?</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">626. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51061816" target="_blank" rel="noopener">Ticky: Pythonic language that compiles to Factorio blueprints</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">627. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51061778" target="_blank" rel="noopener">Build vs. Buy for AI SRE: Trade Offs to Consider</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">628. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51061758" target="_blank" rel="noopener">MCP is now stateless: What the latest revision changes</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">629. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51061735" target="_blank" rel="noopener">100% client-side Invoice CSV Math and Duplicate Auditor (zero upload)</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">630. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51061716" target="_blank" rel="noopener">Our Father as Lorem Ipsum? Lord&#x27;s Prayer Translations in the Nineteenth Century [pdf]</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">631. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51061575" target="_blank" rel="noopener">Show HN: Stillblock – Zero-tab visual time-blocker for iOS (no subscriptions)</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">632. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51061547" target="_blank" rel="noopener">Show HN: ABS Core – deny AI agent actions before execution, signed receipts</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">633. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51061461" target="_blank" rel="noopener">Where the Rain Went</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">634. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51061450" target="_blank" rel="noopener">Show HN: HardenAudit – Linux hardening audit in POSIX sh, nothing to install</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">635. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51061439" target="_blank" rel="noopener">Inductive Biases in Natural Systems</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">636. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51061411" target="_blank" rel="noopener">LARL-1.0: Limited AI Reciprocity License</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">637. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51061387" target="_blank" rel="noopener">Show HN: Zero-dependency MCP server and CLIs for cross-border legal ops</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">638. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51061366" target="_blank" rel="noopener">Built AXIOM a new search engine with vector embedding and bm25</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">639. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51060892" target="_blank" rel="noopener">Sticky Notes: The Classical Music Podcast</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">640. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51060883" target="_blank" rel="noopener">Self-Hosting Next.js on Coolify Behind Cloudflare</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">641. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51060881" target="_blank" rel="noopener">Running Linux 6.18 and Python 3.12 on the ESP32-S31</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">642. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51060870" target="_blank" rel="noopener">Show HN: Goal Bingo Maker – 2027 goal bingo PDFs and 4K wallpapers in browser</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">643. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51060857" target="_blank" rel="noopener">Can-I-Run-This-LLM: Physics-based local LLM VRAM and bandwidth matrix</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">644. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51060849" target="_blank" rel="noopener">Show HN: AlderKiln Env Vault – Local-first .env secret guard for VS Code/Cursor</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">645. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51060821" target="_blank" rel="noopener">Show HN: Otomo – A cooperative music game for the browser</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">646. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51060820" target="_blank" rel="noopener">Affaan-m/ECC: agent harness performance optimization system</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">647. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51060693" target="_blank" rel="noopener">Yup Its Me – Claim yourname.yupits.me portfolio and CV viewer in 3 min</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">648. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51060558" target="_blank" rel="noopener">Show HN: Centre Stage, 3D webcam tennis in the browser (Three.js and MediaPipe)</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">649. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51060532" target="_blank" rel="noopener">Standing on the Shoulders of Giants</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">650. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51060501" target="_blank" rel="noopener">I benchmarked my harness on Loca Bench and Minimax 3.1 flash High Scored 75/75</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">651. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51060498" target="_blank" rel="noopener">A short proof of the Aaronson-Ambainis Conjecture via the completion framework</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">652. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51060486" target="_blank" rel="noopener">In Java HFT Systems, Average GC Pause Time Is a Dangerous Metric</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">653. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51060462" target="_blank" rel="noopener">Itsy vs. Pi on a Local Model: When Small-Model Help Gets in the Way</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">654. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51060452" target="_blank" rel="noopener">Show HN: Free browser-local AI clipping tool (9:16 Shorts, zero watermark)</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">655. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51060442" target="_blank" rel="noopener">Running Qwen4-35B-A3B and Meta Glimmer 1.5 on the Apple iMac M6 24GB</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">656. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51060243" target="_blank" rel="noopener">Show HN: Vibebrake – Claude Code hooks that catch A→B→A→B file-edit loops</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">657. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51060229" target="_blank" rel="noopener">The Wait Calculation: why &quot;let&#x27;s wait for AI to get better&quot; is the wrong lesson</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">658. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51060126" target="_blank" rel="noopener">The Great Egg Race Series 1 Episode 1 1979 [video]</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">659. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51059915" target="_blank" rel="noopener">Show HN: Fizland – Free zero-auth MCP (39 tools) for SEC 13F and Congress trades</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">660. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51059828" target="_blank" rel="noopener">Show HN: A browser-based tool for matching bank deposits to unpaid invoices</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">661. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51059803" target="_blank" rel="noopener">Roy Casagranda: Deleted Wikipedia Article at Wikibin</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">662. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51059589" target="_blank" rel="noopener">Show HN: ZipSR-MLX – Masterless 4-bit AdamW in Metal 3.1 (1.5B in 6.79 GB on M4)</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">663. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51059579" target="_blank" rel="noopener">MicroFab Remastered</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">664. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51059473" target="_blank" rel="noopener">Implementing Data Diodes Using Commodity Hardware and Open Source Software</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">665. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51059457" target="_blank" rel="noopener">Show HN: Blog exploring human-machine-interaction</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">666. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51059441" target="_blank" rel="noopener">Firing a 120kV Marx Generator With Light [video]</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">667. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51059402" target="_blank" rel="noopener">Undocumented ANEBinaryPoint on the Apple Neural Engine</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">668. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51059329" target="_blank" rel="noopener">Critics – invented customers with limited patience review your product</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">669. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51059302" target="_blank" rel="noopener">Show HN: Visualizing your research life with an interacive publication map</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">670. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51059251" target="_blank" rel="noopener">Show HN: Time Echo – 3D browser stealth puzzle with two recorded echoes</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">671. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51059144" target="_blank" rel="noopener">2027 US Online Therapy Pricing Insurer Copays and Deductible Dataset (CC by 4.0)</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">672. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51059088" target="_blank" rel="noopener">Turners Cube [video]</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">673. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51059064" target="_blank" rel="noopener">Michio Kushi&#x27;s Most Disturbing Prediction – 2033, the Final Phase of Humanity [video]</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">674. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51059018" target="_blank" rel="noopener">Show HN: Deterministic SHA-256 proxy to cut Claude&#x27;s Cyrillic token tax</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">675. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51058934" target="_blank" rel="noopener">Some OSS project is accctive in hotiday season</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">676. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51058910" target="_blank" rel="noopener">Homomorphic Encrypted Inference of Large Language Model with KV Cache</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">677. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51058902" target="_blank" rel="noopener">Arrow functions break JavaScript parsers (2019)</a></div>
+<div class="hn-all-row"><span class="hn-all-meta">678. 1▲/0💬</span> <a href="https://news.ycombinator.com/item?id=51058841" target="_blank" rel="noopener">ArtCraft Studio – 15 open-source Rust desktop apps adapted for iPadOS</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="github" class="section">
+    <div class="sec-title"><span class="emo">⭐</span><span>GitHub Trending · 当日热门（按 star 增量排序）</span></div>
+    <div class="two-col">
+      <div class="col-summary"><div class="col-title">📝 当日综述</div><p>GitHub 今日 15 条。reverse-api-engineer（+1380★）把网站逆向成带类型的 API 客户端，ui-ux-pro-max-skill（+1299★）补跨平台设计智能，Horizon（+1276★）生成中英双语每日新闻雷达。</p><p>openui（+938★）推生成式 UI 开放标准，future-agi（+906★）把评测、追踪与护栏做成可自托管平台；open-code-review（+433★）与 claude-code-action（+253★）分别做混合代码审查与 PR 自动化。</p><p><b>今日机会：</b>把「跨厂商复核 PR 与技能包」做成单人可跑的 100 行脚本。</p></div>
+      <div class="col-right"><div class="gh-grid">
+        <div class="gh-card">
+          <div class="gh-head">
+            <a class="gh-name" href="https://github.com/kalil0321/reverse-api-engineer" target="_blank" rel="noopener">kalil0321/reverse-api-engineer</a>
+            <span class="gh-lang">Python</span>
+          </div>
+          <div class="gh-desc">Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.<div class="zh">把任意网站逆向成带类型的 API 客户端，适配 Claude Code、Codex、Cursor 与 OpenCode</div></div>
+          <div class="gh-meta">
+            <span class="gh-today">▲ 1,380 今日</span>
+            <span class="gh-total">★ 13,346</span>
+          </div>
+        </div>
+        <div class="gh-card">
+          <div class="gh-head">
+            <a class="gh-name" href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill" target="_blank" rel="noopener">nextlevelbuilder/ui-ux-pro-max-skill</a>
+            <span class="gh-lang">Python</span>
+          </div>
+          <div class="gh-desc">An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.<div class="zh">为跨平台专业 UI/UX 构建提供设计智能的 AI 技能包</div></div>
+          <div class="gh-meta">
+            <span class="gh-today">▲ 1,299 今日</span>
+            <span class="gh-total">★ 173,380</span>
+          </div>
+        </div>
+        <div class="gh-card">
+          <div class="gh-head">
+            <a class="gh-name" href="https://github.com/Thysrael/Horizon" target="_blank" rel="noopener">Thysrael/Horizon</a>
+            <span class="gh-lang">Python</span>
+          </div>
+          <div class="gh-desc">📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达<div class="zh">用 AI 构建你专属的新闻雷达，每日生成中英双语简报</div></div>
+          <div class="gh-meta">
+            <span class="gh-today">▲ 1,276 今日</span>
+            <span class="gh-total">★ 20,079</span>
+          </div>
+        </div>
+        <div class="gh-card">
+          <div class="gh-head">
+            <a class="gh-name" href="https://github.com/thesysdev/openui" target="_blank" rel="noopener">thesysdev/openui</a>
+            <span class="gh-lang">TypeScript</span>
+          </div>
+          <div class="gh-desc">The Open Standard for Generative UI<div class="zh">生成式 UI 的开放标准</div></div>
+          <div class="gh-meta">
+            <span class="gh-today">▲ 938 今日</span>
+            <span class="gh-total">★ 27,054</span>
+          </div>
+        </div>
+        <div class="gh-card">
+          <div class="gh-head">
+            <a class="gh-name" href="https://github.com/RxinnotRstar/Rxinns-video-museum" target="_blank" rel="noopener">RxinnotRstar/Rxinns-video-museum</a>
+            <span class="gh-lang">JavaScript</span>
+          </div>
+          <div class="gh-desc">收录某些奇怪的视频。<div class="zh">收录一些奇怪的视频</div></div>
+          <div class="gh-meta">
+            <span class="gh-today">▲ 930 今日</span>
+            <span class="gh-total">★ 6,519</span>
+          </div>
+        </div>
+        <div class="gh-card">
+          <div class="gh-head">
+            <a class="gh-name" href="https://github.com/future-agi/future-agi" target="_blank" rel="noopener">future-agi/future-agi</a>
+            <span class="gh-lang">Python</span>
+          </div>
+          <div class="gh-desc">Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.<div class="zh">开源可自托管的端到端平台，用于评测、观测与改进 LLM 和 AI agent 应用，含追踪、评测、模拟、数据集、网关与护栏</div></div>
+          <div class="gh-meta">
+            <span class="gh-today">▲ 906 今日</span>
+            <span class="gh-total">★ 6,698</span>
+          </div>
+        </div>
+        <div class="gh-card">
+          <div class="gh-head">
+            <a class="gh-name" href="https://github.com/google-gemini/demolab" target="_blank" rel="noopener">google-gemini/demolab</a>
+            <span class="gh-lang">JavaScript</span>
+          </div>
+          <div class="gh-desc">Skills, prompts, and scripts used to build and reproduce Gemini model demos<div class="zh">用于搭建和复现 Gemini 模型演示的技能、提示词与脚本</div></div>
+          <div class="gh-meta">
+            <span class="gh-today">▲ 740 今日</span>
+            <span class="gh-total">★ 10,939</span>
+          </div>
+        </div>
+        <div class="gh-card">
+          <div class="gh-head">
+            <a class="gh-name" href="https://github.com/0x0funky/agent-sprite-forge" target="_blank" rel="noopener">0x0funky/agent-sprite-forge</a>
+            <span class="gh-lang">Python</span>
+          </div>
+          <div class="gh-desc">Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.<div class="zh">把一句需求变成 2D 游戏素材的 agent 技能：角色、动作、地图，乃至可在浏览器直接玩的小游戏</div></div>
+          <div class="gh-meta">
+            <span class="gh-today">▲ 512 今日</span>
+            <span class="gh-total">★ 8,315</span>
+          </div>
+        </div>
+        <div class="gh-card">
+          <div class="gh-head">
+            <a class="gh-name" href="https://github.com/alibaba/open-code-review" target="_blank" rel="noopener">alibaba/open-code-review</a>
+            <span class="gh-lang">Go</span>
+          </div>
+          <div class="gh-desc">Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.<div class="zh">阿里大规模实战检验的混合架构代码审查：确定性流水线加 LLM Agent，行级评论与多语言内置规则集，兼容 OpenAI 与 Anthropic</div></div>
+          <div class="gh-meta">
+            <span class="gh-today">▲ 433 今日</span>
+            <span class="gh-total">★ 62,026</span>
+          </div>
+        </div>
+        <div class="gh-card">
+          <div class="gh-head">
+            <a class="gh-name" href="https://github.com/anthropics/claude-code-action" target="_blank" rel="noopener">anthropics/claude-code-action</a>
+            <span class="gh-lang">TypeScript</span>
+          </div>
+          <div class="gh-desc">A general-purpose Claude Code action for GitHub PRs and issues that can answer questions and implement code changes<div class="zh">面向 GitHub PR 与 issue 的通用 Claude Code Action，可按上下文自动问答、审查并实现代码改动，运行在自有 runner 上</div></div>
+          <div class="gh-meta">
+            <span class="gh-today">▲ 253 今日</span>
+            <span class="gh-total">★ 11,116</span>
+          </div>
+        </div>
+        <div class="gh-card">
+          <div class="gh-head">
+            <a class="gh-name" href="https://github.com/google/or-tools" target="_blank" rel="noopener">google/or-tools</a>
+            <span class="gh-lang">C++</span>
+          </div>
+          <div class="gh-desc">Google's Operations Research tools:<div class="zh">Google 运筹优化工具集</div></div>
+          <div class="gh-meta">
+            <span class="gh-today">▲ 207 今日</span>
+            <span class="gh-total">★ 15,540</span>
+          </div>
+        </div>
+        <div class="gh-card">
+          <div class="gh-head">
+            <a class="gh-name" href="https://github.com/meta/astryx" target="_blank" rel="noopener">meta/astryx</a>
+            <span class="gh-lang">TypeScript</span>
+          </div>
+          <div class="gh-desc">An open source design system that's fully customizable and agent ready<div class="zh">完全可定制、面向 agent 的开源设计系统</div></div>
+          <div class="gh-meta">
+            <span class="gh-today">▲ 183 今日</span>
+            <span class="gh-total">★ 37,958</span>
+          </div>
+        </div>
+        <div class="gh-card">
+          <div class="gh-head">
+            <a class="gh-name" href="https://github.com/agegr/pi-web" target="_blank" rel="noopener">agegr/pi-web</a>
+            <span class="gh-lang">TypeScript</span>
+          </div>
+          <div class="gh-desc">Web UI for the pi coding agent<div class="zh">pi 编码 agent 的 Web 界面</div></div>
+          <div class="gh-meta">
+            <span class="gh-today">▲ 157 今日</span>
+            <span class="gh-total">★ 9,403</span>
+          </div>
+        </div>
+        <div class="gh-card">
+          <div class="gh-head">
+            <a class="gh-name" href="https://github.com/sergebulaev/linkedin-skills" target="_blank" rel="noopener">sergebulaev/linkedin-skills</a>
+            <span class="gh-lang">Python</span>
+          </div>
+          <div class="gh-desc">Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.<div class="zh">面向 LinkedIn 的 12 个 Claude Code 与 Codex 技能：写不像 AI 的帖子、打磨评论、分析信息流并安排发布节奏</div></div>
+          <div class="gh-meta">
+            <span class="gh-today">▲ 71 今日</span>
+            <span class="gh-total">★ 7,471</span>
+          </div>
+        </div>
+        <div class="gh-card">
+          <div class="gh-head">
+            <a class="gh-name" href="https://github.com/opendatalab/MinerU" target="_blank" rel="noopener">opendatalab/MinerU</a>
+            <span class="gh-lang">Python</span>
+          </div>
+          <div class="gh-desc">Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.<div class="zh">把 PDF 与 Office 等复杂文档转成 LLM 可用的 Markdown/JSON，服务 agentic 工作流</div></div>
+          <div class="gh-meta">
+            <span class="gh-today">▲ 71 今日</span>
+            <span class="gh-total">★ 86,613</span>
+          </div>
+        </div>
+      </div></div>
+    </div>
+  </section>
+
+  <section id="producthunt" class="section">
+    <div class="sec-title"><span class="emo">🚀</span><span>Product Hunt · 今日精选发布</span></div>
+    <div class="two-col">
+      <div class="col-summary"><div class="col-title">📝 当日综述</div><p>Product Hunt 取 PT 2026-12-26 日榜前八（Wayback 快照 PT 09:46，当日未走完、非最终票数；官网 403）。Google Flow Agent（163▲）一次对话出带配音配乐的 60 秒视频，Second Brain for AI 4.2（156▲）给 Claude/ChatGPT/Cursor 一份开源记忆。</p><p>GPT-6.2 Cyber（131▲）专攻漏洞与补丁分析，Loglane（124▲）给人和 agent 做免费开源可观测，SolidCraft（97▲）给编码 agent 配开源 3D CAD。</p><p><b>今日机会：</b>把「开源记忆 + agent 可观测」做成自托管选型对照页。</p></div>
+      <div class="col-right"><div class="gh-grid">
+        <div class="ph-card">
+          <div class="ph-top">
+            <span class="ph-rank">#1</span>
+            <a class="ph-name" href="https://www.producthunt.com/posts/google-flow-agent" target="_blank" rel="noopener">Google Flow Agent</a>
+          </div>
+          <div class="ph-desc">Make a 60-second video with voice and music in one chat<div class="zh">一次对话就能生成带配音与配乐的 60 秒视频</div></div>
+          <div class="ph-topics">▲ 163 · Marketing · Artificial Intelligence · Video</div>
+        </div>
+        <div class="ph-card">
+          <div class="ph-top">
+            <span class="ph-rank">#2</span>
+            <a class="ph-name" href="https://www.producthunt.com/posts/second-brain-for-ai-4-2" target="_blank" rel="noopener">Second Brain for AI 4.2</a>
+          </div>
+          <div class="ph-desc">One open-source memory for Claude, ChatGPT and Cursor<div class="zh">给 Claude、ChatGPT 与 Cursor 共用的一份开源记忆</div></div>
+          <div class="ph-topics">▲ 156 · Open Source · Developer Tools · Artificial Intelligence</div>
+        </div>
+        <div class="ph-card">
+          <div class="ph-top">
+            <span class="ph-rank">#3</span>
+            <a class="ph-name" href="https://www.producthunt.com/posts/gpt-6-2-cyber" target="_blank" rel="noopener">GPT-6.2 Cyber</a>
+          </div>
+          <div class="ph-desc">OpenAI&#x27;s security model for exploits, patches and binaries<div class="zh">OpenAI 面向漏洞、补丁与二进制分析的安全模型</div></div>
+          <div class="ph-topics">▲ 131 · Artificial Intelligence</div>
+        </div>
+        <div class="ph-card">
+          <div class="ph-top">
+            <span class="ph-rank">#4</span>
+            <a class="ph-name" href="https://www.producthunt.com/posts/loglane" target="_blank" rel="noopener">Loglane</a>
+          </div>
+          <div class="ph-desc">Free Open Source observability for you and your agents<div class="zh">免费开源的可观测工具，给你和你的 agent 用</div></div>
+          <div class="ph-topics">▲ 124 · API · Developer Tools · Artificial Intelligence</div>
+        </div>
+        <div class="ph-card">
+          <div class="ph-top">
+            <span class="ph-rank">#5</span>
+            <a class="ph-name" href="https://www.producthunt.com/posts/figma-for-chatgpt" target="_blank" rel="noopener">Figma for ChatGPT</a>
+          </div>
+          <div class="ph-desc">Design, spec and hand off to code without leaving ChatGPT<div class="zh">不离开 ChatGPT 即可设计、出规格并交付代码</div></div>
+          <div class="ph-topics">▲ 103 · Artificial Intelligence</div>
+        </div>
+        <div class="ph-card">
+          <div class="ph-top">
+            <span class="ph-rank">#6</span>
+            <a class="ph-name" href="https://www.producthunt.com/posts/solidcraft" target="_blank" rel="noopener">SolidCraft</a>
+          </div>
+          <div class="ph-desc">Open-source 3D CAD for you and your coding agent<div class="zh">给你和编码 agent 用的开源 3D CAD</div></div>
+          <div class="ph-topics">▲ 97 · Design Tools · Open Source · 3D Modeling</div>
+        </div>
+        <div class="ph-card">
+          <div class="ph-top">
+            <span class="ph-rank">#7</span>
+            <a class="ph-name" href="https://www.producthunt.com/posts/thinkrail" target="_blank" rel="noopener">ThinkRail</a>
+          </div>
+          <div class="ph-desc">the agentic IDE that gets better every time you use it<div class="zh">越用越懂你的 agentic IDE</div></div>
+          <div class="ph-topics">▲ 88 · Software Engineering · Developer Tools · Artificial Intelligence</div>
+        </div>
+        <div class="ph-card">
+          <div class="ph-top">
+            <span class="ph-rank">#8</span>
+            <a class="ph-name" href="https://www.producthunt.com/posts/vercel-racing-club" target="_blank" rel="noopener">Vercel Racing Club</a>
+          </div>
+          <div class="ph-desc">Race against drivers trained by leading AI models<div class="zh">与主流 AI 模型训练的赛车手同场竞速</div></div>
+          <div class="ph-topics">▲ 85 · Driving Games · Developer Tools · Artificial Intelligence</div>
+        </div>
+      </div></div>
+    </div>
+  </section>
+
+  <section id="papers" class="section">
+    <div class="sec-title"><span class="emo">📄</span><span>Hugging Face Daily Papers</span></div>
+    <div class="note">注：以上为 Hugging Face Daily Papers 2026-12-27 当日批次（官方 API 直连 date=2026-12-27，返回 []，当日批次尚未发布/条目极少）；交叉核验 12-26 亦为 []、12-25 返回 262365 字节、12-24 返回 259110 字节，接口正常、周日尚未放量。按规范如实留空，未沿用历史批次、未编造条数。</div>
+    <div class="two-col">
+      <div class="col-summary"><div class="col-title">📝 当日综述</div><p>Hugging Face 2026-12-27 当日批次为空（官方 API 直连 date=2026-12-27 返回 []；交叉核验 12-25 与 12-24 各返回 42 篇，接口正常、周日尚未发布）。按规范如实留空，不沿用历史批次，也不编造论文条数。</p><p>论文侧缺席时，四源共性问题主要由 HN 的需求验证与跨厂商复核抱怨、GitHub 的评测与审查工具、PH 的记忆与可观测新品共同承担。</p><p><b>今日机会：</b>先把时间投给「有没有人真用」的 48 小时验证，而不是再堆一层新工具。</p></div>
+      <div class="col-right"><div class="gh-grid">
+        <div class="ph-card" style="grid-column:1/-1;">
+          <div class="ph-desc">当日 Hugging Face Daily Papers 批次为空，无条目可列。原因见下方「注」。</div>
+        </div>
+      </div></div>
+    </div>
+  </section>
+
+  <section id="insights" class="section">
+    <div class="sec-title"><span class="emo">💡</span><span>趋势洞察 · 跨四源</span></div>
+    <div class="insight">
+      <div class="insight-head"><span class="insight-dot"></span><h3>造东西的人过剩，真实使用与付费验证成了第一缺口</h3><span class="insight-src">Hacker News × GitHub × Product Hunt × Hugging Face</span></div>
+      <p>HN「每个人都在造东西、没人在用」1644▲/1165💬 与「怎么在 AI 时代做生意」184▲/253💬 同日冲高；GitHub Thysrael/Horizon（+1276★）做中英每日新闻雷达、future-agi（+906★）把 Tracing/Evals/Simulations 做成可自托管平台；PH Google Flow Agent（163▲）把带配音配乐的 60 秒视频压进一次对话，Loglane（124▲）给人与 agent 做免费开源可观测。HF 当日批次为空，不作论据。共性：供给工具继续变便宜，验证「有没有人真用」反而成了稀缺环节。可验证假设：一份发布前 48 小时需求验证清单会被准备上架产品的独立开发者收藏并回传拒付理由。本周动作：做 10 题清单加 3 条冷启动私信模板，找 10 位目标用户试卖并记录结果。</p>
+    </div>
+    <div class="insight">
+      <div class="insight-head"><span class="insight-dot"></span><h3>单模型输出不再被默认信任，跨厂商复核与可观测成为标配</h3><span class="insight-src">Hacker News × GitHub × Product Hunt × Hugging Face</span></div>
+      <p>HN「用 Opus 5.6 请换一家服务商检查项目和技能」579▲/298💬、「上一次 AI 老实说我不知道」105💬、Proxmox 宿主机 root 提权 188▲/83💬；GitHub alibaba/open-code-review（+433★）用确定性流水线加 LLM Agent 做行级审查，anthropics/claude-code-action（+253★）把 PR/issue 问答与改码装进自有 runner；PH Second Brain for AI 4.2（156▲）给 Claude/ChatGPT/Cursor 一份开源记忆、GPT-6.2 Cyber（131▲）专攻漏洞与补丁、Loglane（124▲）盯 agent 运行。共性：谁都能生成，敢不敢合并取决于第二道独立校验。可验证假设：把同一 PR 与技能包交给两家模型做差异复核，能抓到单模型漏掉的越界改动。本周动作：写 100 行脚本跑 3 次真实提交并发 Show HN。</p>
+    </div>
+    <div class="insight">
+      <div class="insight-head"><span class="insight-dot"></span><h3>算力与工具成本向个人转嫁，本地可控成为选型主轴</h3><span class="insight-src">Hacker News × GitHub × Product Hunt × Hugging Face</span></div>
+      <p>HN「前沿 AI 晚 11 个月进笔记本开源模型」987▲/394💬、「Superintelligence 1 7290 万参数 SOTA」232▲/148💬、「比 Nix 更简单更快的替代」349▲/182💬、佐治亚州因数据中心被征地 319▲/338💬；GitHub agegr/pi-web（+157★）给编码 agent 配 Web UI、openui（+938★）推生成式 UI 开放标准、meta/astryx（+183★）开源 agent-ready 设计系统；PH Second Brain for AI 4.2（156▲）与 SolidCraft（97▲）都主打开源自持。HF 当日批次为空，不作论据。共性：能离线跑、能自己换掉、能算清账，比「最强」更能决定独立开发者的采用。可验证假设：一页显存/速度/断网实测表会被笔记本用户当成选型入口。本周动作：实测 3 个本地模型并公开发布对照表收 20 条反馈。</p>
+    </div>
+  </section>
+
+</div>
+
+<footer class="site-footer">
+  数据来源：Hacker News · GitHub Trending · Product Hunt · Hugging Face Papers<br>
+  由每日自动化任务自动生成 · 经 GitHub Pages 部署<br>
+  <a href="index.html">← 返回归档</a> · <a href="#top-story">回到顶部 ↑</a>
+</footer>
+<script>
+function fitTwoCol(row){
+  var s = row.querySelector('.col-summary');
+  var r = row.querySelector('.col-right');
+  if(s && r){ r.style.maxHeight = s.offsetHeight + 'px'; }
+}
+function fitThreeCol(row){
+  var s = row.querySelector('.col-summary');
+  if(!s) return;
+  var m = row.querySelector('.col-mid');
+  var r = row.querySelector('.col-right');
+  var h = s.offsetHeight + 'px';
+  if(m){ m.style.maxHeight = h; }
+  if(r){ r.style.maxHeight = h; }
+}
+function fitCols(){
+  document.querySelectorAll('.two-col').forEach(fitTwoCol);
+  document.querySelectorAll('.hn-three').forEach(fitThreeCol);
+}
+function rafFit(){ requestAnimationFrame(function(){ requestAnimationFrame(fitCols); }); }
+fitCols(); rafFit();
+window.addEventListener('resize', fitCols);
+window.addEventListener('load', function(){ fitCols(); setTimeout(fitCols, 200); setTimeout(fitCols, 600); setTimeout(fitCols, 1200); });
+if(document.fonts && document.fonts.ready){ document.fonts.ready.then(function(){ fitCols(); rafFit(); }); }
+</script>
+</body>
+</html>
