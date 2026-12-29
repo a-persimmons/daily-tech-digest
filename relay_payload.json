@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-28",
-  "date_label": "2026-12-28 · 星期一",
-  "url": "http://blog.codingforjoy.com/daily-tech-digest/%E4%BB%8A%E6%97%A5%E6%8A%80%E6%9C%AF%E7%83%AD%E7%82%B9%E9%80%9F%E8%A7%88_2026-12-28.html",
-  "summary": [
-    "Claude Desktop 木马争议 1172▲/327💬：先做只读 skill 扫描器，检查网络外发、Shell 与凭证访问，跑 20 个公开技能包并发布风险报告。",
-    "日本年度词「被 AI 抢走工作」548▲/269💬：做 3 岗位 × 10 条招聘 JD × 5 个任务案例的人类保留工作对照表，2 天可完成。",
-    "Agent-Reach +1913★、Second Brain 219▲、Loglane 148▲：用统一脚本比较 5 个 agent 工具的上网、记忆、日志与停用边界，发布自托管对照表。"
-  ]
+ "date": "2026-12-29",
+ "date_label": "2026-12-29 · 星期二",
+ "url": "http://blog.codingforjoy.com/daily-tech-digest/%E4%BB%8A%E6%97%A5%E6%8A%80%E6%9C%AF%E7%83%AD%E7%82%B9%E9%80%9F%E8%A7%88_2026-12-29.html",
+ "summary": [
+  "Claude 隐藏设备检查帖 923▲/320💬 叠加封号争议 1971▲/571💬：2 天写个离线 CLI，自查本地配置、隐藏检查与可导出数据清单，发 Show HN。",
+  "PH Conjuro 218▲ 直击自由职业者漏开票：1 天写脚本把日历 ICS 与任务 CSV 合成「本周未开票清单」，跑两周挂落地页收 20 个 waitlist。",
+  "man-pages 断粮 774▲/363💬 与 Ansible 仓库被攻破 550▲/143💬：2 天做依赖维护度与安全公告周报生成器，一页 Markdown 发给 Show HN。"
+ ]
 }
