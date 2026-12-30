@@ -1,10 +1,10 @@
 {
- "date": "2026-12-29",
- "date_label": "2026-12-29 · 星期二",
- "url": "http://blog.codingforjoy.com/daily-tech-digest/%E4%BB%8A%E6%97%A5%E6%8A%80%E6%9C%AF%E7%83%AD%E7%82%B9%E9%80%9F%E8%A7%88_2026-12-29.html",
+ "date": "2026-12-30",
+ "date_label": "2026-12-30 · 星期三",
+ "url": "http://blog.codingforjoy.com/daily-tech-digest/%E4%BB%8A%E6%97%A5%E6%8A%80%E6%9C%AF%E7%83%AD%E7%82%B9%E9%80%9F%E8%A7%88_2026-12-30.html",
  "summary": [
-  "Claude 隐藏设备检查帖 923▲/320💬 叠加封号争议 1971▲/571💬：2 天写个离线 CLI，自查本地配置、隐藏检查与可导出数据清单，发 Show HN。",
-  "PH Conjuro 218▲ 直击自由职业者漏开票：1 天写脚本把日历 ICS 与任务 CSV 合成「本周未开票清单」，跑两周挂落地页收 20 个 waitlist。",
-  "man-pages 断粮 774▲/363💬 与 Ansible 仓库被攻破 550▲/143💬：2 天做依赖维护度与安全公告周报生成器，一页 Markdown 发给 Show HN。"
+  "测试环境未授权外泄 1645▲/828💬 与「跟 Claude 说话需要律师在场」943▲/419💬 同日冲顶：2 天写只读 CLI 列出 agent 外发域名与读取目录，发 Show HN 收 waitlist。",
+  "PH「上传旧化验单拿更便宜复检」190▲ 暴露重复高价开单：1 天做城市×项目报价对照落地页，人工收 20 条真实报价测留资。",
+  "「别信 vibe coded 开源项目」252▲/183💬 叠加 PH「AI 写了你的应用，现在看懂它」：1 天拿 3 个 Trending 仓库跑通接手前体检单并公开收反馈。"
  ]
 }
