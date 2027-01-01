@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-31",
-  "date_label": "2026-12-31 · 星期四",
-  "url": "http://blog.codingforjoy.com/daily-tech-digest/%E4%BB%8A%E6%97%A5%E6%8A%80%E6%9C%AF%E7%83%AD%E7%82%B9%E9%80%9F%E8%A7%88_2026-12-31.html",
+  "date": "2027-01-01",
+  "date_label": "2027-01-01 · 星期五",
+  "url": "http://blog.codingforjoy.com/daily-tech-digest/%E4%BB%8A%E6%97%A5%E6%8A%80%E6%9C%AF%E7%83%AD%E7%82%B9%E9%80%9F%E8%A7%88_2027-01-01.html",
   "summary": [
-    "加州拟保障「找真人」权利（565▲/293💬）+ Claude 隐私诉讼，可做人工转接留证浏览器扩展：自动记录转接次数与等待时长并导出 PDF，2 天原型收 30 个 waitlist。",
-    "PH「Left on README」143▲ 与「workflou」135▲ 同日上榜，可做 AI 编码花销与行为一页体检单：解析本地会话 JSONL 输出 token/费用/改动文件，1 天发 Show HN。",
-    "IBM 终止咨询部门多数岗位签证担保（332▲/272💬），可做 20 家公司工签担保变动追踪表：人工核查招聘页字段做成可搜索静态表 + 邮件提醒，发社群测留资。"
+    "ChatGPT Desktop 关掉训练与分析仍上传本地代码 1390▲/484💬：1 天抓包实测 3 款桌面客户端，出一页断网验证对照表发 Show HN。",
+    "PH StarVessel 显示每次请求装了什么、Lucebox 把编码 agent 放桌下盒子：2 天写只读脚本解析本地会话，输出文件/token/费用透视页。",
+    "Ask HN「Claude 替代品」313▲/187💬 + Opus 5.6 拒绝玩笑 386▲/152💬：1 天用自有 20 条提示词跑 3 家备选模型，发一页迁移体检表收订阅。"
   ]
 }
