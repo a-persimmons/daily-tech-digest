@@ -1,10 +1,10 @@
 {
-  "date": "2027-01-01",
-  "date_label": "2027-01-01 · 星期五",
-  "url": "http://blog.codingforjoy.com/daily-tech-digest/%E4%BB%8A%E6%97%A5%E6%8A%80%E6%9C%AF%E7%83%AD%E7%82%B9%E9%80%9F%E8%A7%88_2027-01-01.html",
+  "date": "2027-01-02",
+  "date_label": "2027-01-02 · 星期六",
+  "url": "http://blog.codingforjoy.com/daily-tech-digest/%E4%BB%8A%E6%97%A5%E6%8A%80%E6%9C%AF%E7%83%AD%E7%82%B9%E9%80%9F%E8%A7%88_2027-01-02.html",
   "summary": [
-    "ChatGPT Desktop 关掉训练与分析仍上传本地代码 1390▲/484💬：1 天抓包实测 3 款桌面客户端，出一页断网验证对照表发 Show HN。",
-    "PH StarVessel 显示每次请求装了什么、Lucebox 把编码 agent 放桌下盒子：2 天写只读脚本解析本地会话，输出文件/token/费用透视页。",
-    "Ask HN「Claude 替代品」313▲/187💬 + Opus 5.6 拒绝玩笑 386▲/152💬：1 天用自有 20 条提示词跑 3 家备选模型，发一页迁移体检表收订阅。"
+    "AI 锁定退出体检表：Ask HN 避免锁定 505▲/455💬 + Anthropic 邮箱改不了 424▲/287💬，1 天只读导出 2 家服务会话与设置成一页清单发 Show HN。",
+    "多 agent 排队与人工交接看板：PH Metal 153▲ 并行 + Grumbo 129▲ 催人回去 + Graphify 113▲ 共享上下文，2 天解析本机会话输出「等我/完成/失败」三态页收 waitlist。",
+    "发布前真需求证据与去 AI 味体检单：HN Show HN 挫败 371▲/220💬 + 瓶颈是需求 581▲/506💬 + PH Skope 257▲，1 天给 3 个待发项目逐项打分并公开模板。"
   ]
 }
